@@ -32,4 +32,21 @@
   5. ICICI Prudential places inline subtotal values on blank-ISIN section header rows (`Equity & Equity Related Instruments`, `Money Market Instruments`, `Treasury Bills`, `Others`); caught immediately by `validate_isin_rules` raising `ValidationError`, and fixed by classifying known section-header labels as `section_header_with_subtotal`.
   6. HDFC places section headers (`EQUITY & EQUITY RELATED`, `Equity`, etc.) inside the `ISIN` column (`col[1]`) while leaving the `Name Of the Instrument` column blank; caught when reviewing the Step 3 validation report (`asset_types` showing `other` and 7 `unparseable_weight` exclusions), and fixed by checking `not ISIN_PATTERN.match(isin_raw)` before section-header detection.
 
+## Phase 3 — Calculation Engine & Verification Trace
+- **What was asked:**
+  - Build pure calculation modules `src/cashflows.py`, `src/exposure.py`, `src/overlap.py`, and `src/performance.py` implementing the exact formulas in PRD section 5 (no Streamlit imports).
+  - Implement all PRD section 9 acceptance tests plus edge cases (short history, missing dates, zero variance, sells) in `pytest`.
+  - Print a hand-checkable trace for two stocks' look-through exposure, one overlap pair, and one fund's XIRR with an Excel-ready cash flow CSV, then stop.
+- **What was built:**
+  - `src/cashflows.py`: 36-instalment SIP builder anchored to the latest common monthly NAV instalment (`2024-01`..`2026-12`), valuation at latest common NAV date (`2026-12-09`), transaction CSV parser with unit-balance checks on sells, 365-day XIRR solver (`scipy.optimize.brentq` with bracket scan), and blended category-matched benchmark XIRR.
+  - `src/exposure.py`: look-through exposure ($e_s = \sum w_f h_{fs}$), rupee values, contributing funds, sector/market-cap/asset-type breakdowns, top-10 concentration, and effective number of stocks ($1/\sum p_s^2$ over `domestic_equity` + `foreign_equity`).
+  - `src/overlap.py`: pairwise equity overlap ($\sum \min(h_{As}, h_{Bs})$), 10×10 symmetric overlap matrix, common-stock drilldown, and similarity ranking.
+  - `src/performance.py`: common-date inner-join alignment (excluding weekend-only NAV rows before metric calculations), 1/3/5Y CAGR (365.25 day count), rolling 1Y returns, volatility, Sharpe, Sortino, beta, alpha, tracking error, and max drawdown with `"Not enough data"` (`None`) handling for insufficient history.
+  - `tests/test_calc.py`: 7 tests covering all PRD section 9 acceptance tests, edge cases, and live 10-fund integration; total suite at 24 passing tests.
+  - Generated hand-checkable trace on live data (HDFC Bank & ICICI Bank look-through exposures, top overlap pair, and `icici_lc` 36-month SIP XIRR with Excel-ready cash flow CSV).
+- **What went wrong & how it was caught:**
+  - `test_edge_case_short_history_zero_variance_and_weekend_alignment` initially asserted `sortino_fund is None` for a constant-NAV (zero-variance) fund at `rf = 0.06`; `pytest` failed with `-15.87450786638754 is None` because under the PRD formula $\min(0 - r_f/252, 0) = -r_f/252 \neq 0$, yielding $(0 - r_f)/(r_f/\sqrt{252}) = -\sqrt{252}$. Updated the test to verify $-\sqrt{252}$ when $r_f > 0$ and `None` when downside deviation is zero ($r_f = 0$ or all returns $\ge r_f/252$).
+  - Replaced `pd.Timedelta(days=...)` with `datetime.timedelta(days=...)` in `src/performance.py` to eliminate NumPy 2.5 timedelta `DeprecationWarning`s.
+
+
 
