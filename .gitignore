@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets & environment
+.env
+*.env
+.streamlit/secrets.toml
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Raw downloaded data (user-supplied)
+data/raw/holdings/*.xlsx
+data/raw/holdings/*.xls
+data/raw/amfi_marketcap.xlsx
+data/raw/tri/*.csv
+data/clean/nav/*.csv
+data/clean/nav/*.parquet
+

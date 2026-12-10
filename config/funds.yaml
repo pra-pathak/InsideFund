@@ -1,0 +1,99 @@
+# Mutual Fund Look-Through Analyzer configuration
+# Source of truth: PRD.md
+
+mfapi_base_url: "https://api.mfapi.in"
+
+# User sets current 91-day Indian T-bill yield as a decimal (e.g. 0.065 for 6.5%).
+# Kept null until explicitly configured by the user (no hard-coded financial values).
+risk_free_rate: null
+
+defaults:
+  sip_amount_inr: 10000
+  sip_months: 36
+  risk_window_years: 3
+
+llm:
+  provider: "google-genai"
+  model: "gemini-2.5-flash"
+
+funds:
+  - fund_id: "icici_lc"
+    scheme_name: "ICICI Prudential Large Cap Fund"
+    amfi_code: 120586
+    amfi_scheme_name: "ICICI Prudential Large Cap Fund (erstwhile Bluechip Fund) - Direct Plan - Growth"
+    category: "Large cap"
+    benchmark_name: "Nifty 100"
+    benchmark_id: "nifty_100"
+
+  - fund_id: "nippon_lc"
+    scheme_name: "Nippon India Large Cap Fund"
+    amfi_code: 118632
+    amfi_scheme_name: "Nippon India Large Cap Fund - Direct Plan - Growth Option"
+    category: "Large cap"
+    benchmark_name: "Nifty 100"
+    benchmark_id: "nifty_100"
+
+  - fund_id: "ppfas_fc"
+    scheme_name: "Parag Parikh Flexi Cap Fund"
+    amfi_code: 122639
+    amfi_scheme_name: "Parag Parikh Flexi Cap Fund - Direct Plan - Growth"
+    category: "Flexi cap"
+    benchmark_name: "Nifty 500"
+    benchmark_id: "nifty_500"
+
+  - fund_id: "hdfc_fc"
+    scheme_name: "HDFC Flexi Cap Fund"
+    amfi_code: 118955
+    amfi_scheme_name: "HDFC Flexi Cap Fund - Direct Plan - Growth Option"
+    category: "Flexi cap"
+    benchmark_name: "Nifty 500"
+    benchmark_id: "nifty_500"
+
+  - fund_id: "hdfc_mc"
+    scheme_name: "HDFC Mid Cap Fund"
+    amfi_code: 118989
+    amfi_scheme_name: "HDFC Mid Cap Fund - Direct Plan - Growth Option"
+    category: "Mid cap"
+    benchmark_name: "Nifty Midcap 150"
+    benchmark_id: "nifty_midcap_150"
+
+  - fund_id: "nippon_mc"
+    scheme_name: "Nippon India Growth Mid Cap Fund"
+    amfi_code: 118668
+    amfi_scheme_name: "Nippon India Growth Mid Cap Fund - Direct Plan - Growth Option"
+    category: "Mid cap"
+    benchmark_name: "Nifty Midcap 150"
+    benchmark_id: "nifty_midcap_150"
+
+  - fund_id: "nippon_sc"
+    scheme_name: "Nippon India Small Cap Fund"
+    amfi_code: 118778
+    amfi_scheme_name: "Nippon India Small Cap Fund - Direct Plan - Growth Option"
+    category: "Small cap"
+    benchmark_name: "Nifty Smallcap 250"
+    benchmark_id: "nifty_smallcap_250"
+
+  - fund_id: "sbi_sc"
+    scheme_name: "SBI Small Cap Fund"
+    amfi_code: 125497
+    amfi_scheme_name: "SBI SMALL CAP FUND - Direct Plan - Growth"
+    category: "Small cap"
+    benchmark_name: "Nifty Smallcap 250"
+    benchmark_id: "nifty_smallcap_250"
+
+  - fund_id: "sbi_elss"
+    scheme_name: "SBI ELSS Tax Saver Fund"
+    amfi_code: 119723
+    amfi_scheme_name: "SBI ELSS Tax Saver Fund - Direct Plan - Growth"
+    category: "ELSS"
+    benchmark_name: "Nifty 500"
+    benchmark_id: "nifty_500"
+
+  - fund_id: "hdfc_n50"
+    scheme_name: "HDFC Nifty 50 Index Fund"
+    amfi_code: 119063
+    amfi_scheme_name: "HDFC Nifty 50 Index Fund - Direct Plan - Growth Option"
+    category: "Index"
+    benchmark_name: "Nifty 50"
+    benchmark_id: "nifty_50"
+
