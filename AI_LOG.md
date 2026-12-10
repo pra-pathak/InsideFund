@@ -9,6 +9,7 @@
   - Created `requirements.txt`, `.gitignore`, `config/funds.yaml`, `src/__init__.py`, `src/nav.py`, `tests/__init__.py`, `tests/test_nav.py`, and directory placeholders under `data/raw/` and `data/clean/nav/`.
   - Implemented `src/nav.py` (pure Python, no Streamlit imports) with `mfapi.in` scheme search, Direct-Growth selection, exponential-backoff HTTP retries, CSV disk caching in `data/clean/nav/`, and a per-fund history/gap report (`analyze_nav_gaps`, `build_nav_report`).
   - Cached live NAVs for all 10 funds from `api.mfapi.in` and ran 8 unit tests in `tests/test_nav.py` (all passed).
+  - Updated `parse_nav_dataframe` to log exact dropped-row counts, dates, and reasons (`invalid_date`, `invalid_nav`, `non_positive_nav`, `duplicate_date`) with a dedicated `caplog` unit test (9 tests passing).
 - **What went wrong & how it was caught:**
   1. `PRD.md`, `AGENTS.md`, and `PROMPTS.md` were still inside `files/` rather than the project root; caught by `read_file` returning `file does not exist` and `Get-ChildItem` listing `files/`, then resolved by moving all three files to the project root.
   2. Searching `api.mfapi.in/mf/search?q=Nippon+India+Growth` returned 15 results without the Direct Plan - Growth option (API result cap); caught by inspecting the live search output (`dg=0`), then resolved by querying `"Nippon India Growth Mid Cap"` which returned `118668`.

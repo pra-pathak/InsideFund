@@ -5,6 +5,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 import logging
+import math
 from pathlib import Path
 import time
 from typing import Any
@@ -201,32 +202,50 @@ def parse_nav_dataframe(payload: dict[str, Any], fund_id: str) -> pd.DataFrame:
     """Parse raw mfapi.in NAV JSON into a clean ascending DataFrame [fund_id, date, nav]."""
     rows = payload.get("data", [])
     records: list[dict[str, Any]] = []
-    skipped = 0
+    dropped: list[tuple[str, str]] = []
 
     for row in rows:
         raw_date = row.get("date")
         raw_nav = row.get("nav")
         try:
             parsed_date = pd.to_datetime(raw_date, format="%d-%m-%Y", errors="raise")
+            if pd.isna(parsed_date):
+                raise ValueError("NaT date")
+        except (TypeError, ValueError):
+            dropped.append((str(raw_date), "invalid_date"))
+            continue
+
+        date_str = parsed_date.strftime("%Y-%m-%d")
+        try:
             nav_val = float(raw_nav)
         except (TypeError, ValueError):
-            skipped += 1
+            dropped.append((date_str, "invalid_nav"))
             continue
-        if pd.isna(parsed_date) or nav_val <= 0:
-            skipped += 1
+
+        if not math.isfinite(nav_val) or nav_val <= 0:
+            dropped.append((date_str, "non_positive_nav"))
             continue
+
         records.append({"fund_id": fund_id, "date": parsed_date.normalize(), "nav": nav_val})
 
-    if skipped:
-        logger.warning("Fund %s: skipped %d invalid/non-positive NAV rows", fund_id, skipped)
-
     if not records:
+        if dropped:
+            summary = ", ".join(f"{d} ({r})" for d, r in dropped)
+            logger.warning("Fund %s: dropped %d NAV row(s): %s", fund_id, len(dropped), summary)
         raise ValueError(f"Fund {fund_id}: zero valid NAV rows parsed")
 
-    df = pd.DataFrame(records)
-    df = df.sort_values("date", ascending=True)
-    df = df.drop_duplicates(subset=["date"], keep="last").reset_index(drop=True)
-    return df[["fund_id", "date", "nav"]]
+    df = pd.DataFrame(records).sort_values("date", ascending=True, kind="mergesort")
+    dup_mask = df.duplicated(subset=["date"], keep="last")
+    if dup_mask.any():
+        for dup_date in df.loc[dup_mask, "date"]:
+            dropped.append((dup_date.strftime("%Y-%m-%d"), "duplicate_date"))
+        df = df.loc[~dup_mask]
+
+    if dropped:
+        summary = ", ".join(f"{d} ({r})" for d, r in dropped)
+        logger.warning("Fund %s: dropped %d NAV row(s): %s", fund_id, len(dropped), summary)
+
+    return df.reset_index(drop=True)[["fund_id", "date", "nav"]]
 
 
 def _is_cache_fresh(cache_path: Path, max_age_hours: float | None) -> bool:

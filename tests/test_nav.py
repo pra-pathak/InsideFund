@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import logging
 from pathlib import Path
 from typing import Any
 from unittest.mock import MagicMock
@@ -104,6 +105,33 @@ def test_parse_nav_dataframe_sorts_dedups_and_filters_bad_rows() -> None:
     assert len(df) == 2
     assert df["date"].dt.strftime("%Y-%m-%d").tolist() == ["2025-01-01", "2025-01-03"]
     assert df["nav"].tolist() == [100.25, 105.5]
+
+
+def test_parse_nav_dataframe_logs_dropped_count_dates_and_reasons(
+    caplog: pytest.LogCaptureFixture,
+) -> None:
+    payload = {
+        "status": "SUCCESS",
+        "data": [
+            {"date": "01-01-2025", "nav": "100.0"},
+            {"date": "01-01-2025", "nav": "100.25"},
+            {"date": "02-01-2025", "nav": "0"},
+            {"date": "03-01-2025", "nav": "not-a-number"},
+            {"date": "bad-date", "nav": "101.0"},
+            {"date": "05-01-2025", "nav": "105.5"},
+        ],
+    }
+    with caplog.at_level(logging.WARNING, logger="src.nav"):
+        df = parse_nav_dataframe(payload, fund_id="test_fund")
+
+    assert len(df) == 2
+    assert len(caplog.records) == 1
+    msg = caplog.records[0].getMessage()
+    assert "dropped 4 NAV row(s)" in msg
+    assert "2025-01-02 (non_positive_nav)" in msg
+    assert "2025-01-03 (invalid_nav)" in msg
+    assert "bad-date (invalid_date)" in msg
+    assert "2025-01-01 (duplicate_date)" in msg
 
 
 def test_get_nav_history_uses_cache_and_respects_force_refresh(tmp_path: Path) -> None:
