@@ -1,0 +1,135 @@
+# Per-AMC holdings ingestion, AMFI market-cap, and TRI benchmark layouts.
+# Schemes are matched by name (never by sheet index).
+
+amfi:
+  path: "data/raw/amfi_marketcap.xlsx"
+  sheet_name: "FINAL"
+  header_row: 2  # 1-indexed Excel row
+  rank_column: "Sr. No."
+  company_column: "Company name"
+  isin_column: "ISIN"
+  category_column: "Categorization as per SEBI Circular dated Oct 6, 2017"
+
+tri:
+  dir: "data/raw/tri"
+  date_column: "Date"
+  value_column: "Total Returns Index"
+  date_formats:
+    - "%d %b %Y"
+    - "%Y-%m-%d"
+    - "%d-%m-%Y"
+  gap_threshold_days: 7
+
+small_weight_tokens:
+  - "$0.00%"
+  - "^"
+  - "#"
+
+amc_layouts:
+  hdfc:
+    multi_scheme: false
+    header_search_max_rows: 15
+    grand_total_markers:
+      - "grand total"
+      - "total net assets"
+    as_of_date_patterns:
+      - "portfolio\\s+as\\s+on\\s+([0-9]{1,2}-[A-Za-z]{3}-[0-9]{4})"
+      - "as\\s+on\\s+([A-Za-z]+\\s+[0-9]{1,2},?\\s*[0-9]{4})"
+
+  icici:
+    multi_scheme: false
+    header_search_max_rows: 15
+    grand_total_markers:
+      - "total net assets"
+      - "grand total"
+    as_of_date_patterns:
+      - "portfolio\\s+as\\s+on\\s+([A-Za-z]{3,9}\\s+[0-9]{1,2},\\s*[0-9]{4})"
+
+  ppfas:
+    multi_scheme: false
+    header_search_max_rows: 15
+    grand_total_markers:
+      - "grand total"
+      - "total net assets"
+    as_of_date_patterns:
+      - "as\\s+on\\s+([A-Za-z]+\\s+[0-9]{1,2},?\\s*[0-9]{4})"
+
+  nippon:
+    multi_scheme: true
+    index_sheet: "Index"
+    index_sheet_col: 0
+    index_name_col: 1
+    header_search_max_rows: 15
+    grand_total_markers:
+      - "grand total"
+      - "total net assets"
+    as_of_date_patterns:
+      - "as\\s+on\\s+([A-Za-z]+\\s+[0-9]{1,2},?\\s*[0-9]{4})"
+
+  sbi:
+    multi_scheme: true
+    index_sheet: "Index"
+    index_sheet_col: 1
+    index_name_col: 2
+    header_search_max_rows: 15
+    grand_total_markers:
+      - "grand total (aum)"
+      - "grand total"
+    as_of_date_patterns:
+      - "portfolio\\s+statement\\s+as\\s+on"
+
+fund_sources:
+  icici_lc:
+    amc: "icici"
+    raw_file: "data/raw/holdings/icici_lc.xlsx"
+    scheme_name_aliases:
+      - "ICICI Prudential Large Cap Fund"
+  nippon_lc:
+    amc: "nippon"
+    raw_file: "data/raw/holdings/nippon_lc.xlsx"
+    scheme_name_aliases:
+      - "NIPPON INDIA LARGE CAP FUND"
+      - "Nippon India Large Cap Fund"
+  ppfas_fc:
+    amc: "ppfas"
+    raw_file: "data/raw/holdings/ppfas_fc.xlsx"
+    scheme_name_aliases:
+      - "Parag Parikh Flexi Cap Fund"
+  hdfc_fc:
+    amc: "hdfc"
+    raw_file: "data/raw/holdings/hdfc_fc.xlsx"
+    scheme_name_aliases:
+      - "HDFC Flexi Cap Fund"
+  hdfc_mc:
+    amc: "hdfc"
+    raw_file: "data/raw/holdings/hdfc_mc.xlsx"
+    scheme_name_aliases:
+      - "HDFC Mid Cap Fund"
+  nippon_mc:
+    amc: "nippon"
+    raw_file: "data/raw/holdings/nippon_mc.xlsx"
+    scheme_name_aliases:
+      - "Nippon India Growth Mid Cap Fund"
+  nippon_sc:
+    amc: "nippon"
+    raw_file: "data/raw/holdings/nippon_sc.xlsx"
+    scheme_name_aliases:
+      - "NIPPON INDIA SMALL CAP FUND"
+      - "Nippon India Small Cap Fund"
+  sbi_sc:
+    amc: "sbi"
+    raw_file: "data/raw/holdings/sbi_sc.xlsx"
+    scheme_name_aliases:
+      - "SBI Smallcap Fund"
+      - "SBI Small Cap Fund"
+  sbi_elss:
+    amc: "sbi"
+    raw_file: "data/raw/holdings/sbi_elss.xlsx"
+    scheme_name_aliases:
+      - "SBI ELSS Tax Saver Fund"
+  hdfc_n50:
+    amc: "hdfc"
+    raw_file: "data/raw/holdings/hdfc_n50.xlsx"
+    scheme_name_aliases:
+      - "HDFC Nifty 50 Index Fund"
+

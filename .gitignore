@@ -22,11 +22,15 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Raw downloaded data (user-supplied)
+# Raw & clean generated data
 data/raw/holdings/*.xlsx
 data/raw/holdings/*.xls
 data/raw/amfi_marketcap.xlsx
 data/raw/tri/*.csv
 data/clean/nav/*.csv
 data/clean/nav/*.parquet
+data/clean/tri/*.csv
+data/clean/holdings.csv
+data/clean/holdings.parquet
+data/clean/excluded_rows.csv
 
