@@ -48,5 +48,33 @@
   - `test_edge_case_short_history_zero_variance_and_weekend_alignment` initially asserted `sortino_fund is None` for a constant-NAV (zero-variance) fund at `rf = 0.06`; `pytest` failed with `-15.87450786638754 is None` because under the PRD formula $\min(0 - r_f/252, 0) = -r_f/252 \neq 0$, yielding $(0 - r_f)/(r_f/\sqrt{252}) = -\sqrt{252}$. Updated the test to verify $-\sqrt{252}$ when $r_f > 0$ and `None` when downside deviation is zero ($r_f = 0$ or all returns $\ge r_f/252$).
   - Replaced `pd.Timedelta(days=...)` with `datetime.timedelta(days=...)` in `src/performance.py` to eliminate NumPy 2.5 timedelta `DeprecationWarning`s.
 
+## Phase 4 — Streamlit App & Browser Verification
+- **What was asked:**
+  - Build `app.py` with 5 pages (`Portfolio`, `Exposure`, `Overlap`, `Risk and Returns`, `Data and Method`) covering features F1–F5, F7, F8, key numbers first then charts then tables, Indian rupee formatting (lakh/crore), holdings as-of date on every page, cached data loading, friendly empty/bad upload handling, browser verification across every page, and screenshots.
+- **What was built:**
+  - `ui_helpers.py`: Indian comma/lakh/crore formatting (`format_inr`, `format_inr_exact`, `format_pct`), cached dataset loader (`load_workspace_data`), friendly CSV upload validation (`parse_uploaded_transactions_bytes`), deterministic 5-point findings generator (`generate_rule_based_findings`), and CSV export helper (`prepare_exposure_export_csv`).
+  - `app.py`: 5-page Streamlit application using `@st.cache_data`, sidebar F1 inputs (editable 36M SIPs or CSV upload with sample template), editable 91-day T-bill yield (leaving `null` in `config/funds.yaml` until entered by the user), top banner showing Holdings As-Of Date (`2026-11-30`) and NAV Valuation Date (`2026-12-09`) separately on every page, interactive Plotly charts (`on_select` overlap heatmap + dropdowns, rolling 1Y chart, CAGR & exposure bars), CSV export, and full validation disclosures.
+  - `tests/test_app_helpers.py`: 3 tests covering Indian formatting, empty/malformed/invalid CSV uploads, and CSV export + rule-based findings (27 total passing tests).
+  - Verified all 5 pages live in Chrome at `http://localhost:8501` with zero console errors or Streamlit tracebacks, and captured screenshots for all 5 pages.
+- **What went wrong & how it was caught:**
+  - Checked `streamlit 1.62.0` function signatures via `inspect.signature` before writing `app.py` and noticed `width="stretch"` is the default (replacing deprecated `use_container_width=True`); avoided deprecation warnings cleanly.
+  - No functional errors or tracebacks occurred during Phase 4 browser testing across all 5 pages (only `chrome_devtools/evaluate_script` was blocked by user policy during automated scrolling, so scrolling on the final page used element hover instead).
+
+## Phase 4 (UI Polish) & Phase 5 — Streamlit Polish and Fact-Grounded AI Insights
+- **What was asked:**
+  - Polish the Streamlit UI (`.streamlit/config.toml`, cleaner KPI cards, navigation, and Plotly charts), then implement Phase 5 (`src/insights.py` with compact facts JSON, 5 findings via `google-genai`, numeric verification against facts JSON, template fallback on missing key / API error / invented number, and tests).
+- **What was built:**
+  - `.streamlit/config.toml` and CSS styling in `app.py` (light fintech theme, uniform-height metric cards, top pill navigation via `st.segmented_control` replacing sidebar radio, pill date/mode/disclaimer badges, numbered finding cards, clean horizontal Plotly bar charts with short labels and non-overlapping titles/legends).
+  - `src/insights.py`: Pure Python module (`build_facts_json`, `extract_allowed_numbers`, `verify_insights_response`, `generate_ai_insights`) using `google-genai` (`gemini-2.5-flash`), verifying every number in the LLM response against the facts JSON (plus no buy/sell advice check) with automatic rule-based template fallback.
+  - Integrated F6 AI Insights into `app.py` (with source status caption and expandable computed facts JSON).
+  - `tests/test_insights.py`: 4 unit tests covering missing API key, API failure, invented number (`99.99%`), buy/sell advice rejection, and verified grounded Gemini JSON response (31 total passing tests).
+- **What went wrong & how it was caught:**
+  1. Initial UI polish browser check caught 3 visual issues: top horizontal Plotly legends overlapped chart titles, uneven KPI card heights/label truncation, and raw `asset_type` enum keys + `-0.0%` on Exposure; fixed via `margin.t=76`/`title.y=0.97`, uniform card CSS `min-height: 112px`, `ASSET_TYPE_LABELS`, `dtick=1`, and compact `YYYY-MM → YYYY-MM` risk window display.
+  2. `test_insights_rejects_buy_sell_advice_and_accepts_grounded_response` initially failed (`ungrounded number '-12'`) because `_strip_known_dates` stripped standalone `"2026"` from `"2026-12-09"` before stripping full date `"2026-12-09"`, leaving `"-12"`; also scheme/index names like `"HDFC Nifty 50"` contained numbers. Fixed by stripping full date strings longest-first before standalone years (with `\b` word boundaries) and stripping exact scheme/benchmark/stock names from `facts` before numeric extraction.
+  3. Branded and redesigned the UI as **ArthaLens** (`Plus Jakarta Sans` typography, navy-indigo hero banner with glass pills, uniform-height KPI grid with top accent bars, pill-tagged findings card, `st.container(border=True)` panels, Market Cap donut chart, and rounded-corner Plotly bars). Browser verification caught minor right-edge clipping on the `20.7%` sector bar label; fixed via `xaxis_range` padding and a vertical Market Cap legend.
+  4. Renamed the app to **InsideFund** per user selection and moved `Portfolio Controls` into a collapsed-by-default vertical left open/close sidebar drawer (`st.sidebar` with a styled `Portfolio Controls` toggle pill when collapsed) so the main dashboard stays full-width while controls slide open vertically on demand.
+
+
+
 
 
