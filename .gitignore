@@ -22,15 +22,9 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Raw & clean generated data
+# Raw AMC/AMFI/TRI files (clean generated artifacts under data/clean/ remain tracked for Cloud deployment)
 data/raw/holdings/*.xlsx
 data/raw/holdings/*.xls
 data/raw/amfi_marketcap.xlsx
 data/raw/tri/*.csv
-data/clean/nav/*.csv
-data/clean/nav/*.parquet
-data/clean/tri/*.csv
-data/clean/holdings.csv
-data/clean/holdings.parquet
-data/clean/excluded_rows.csv
 

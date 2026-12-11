@@ -74,6 +74,34 @@
   3. Branded and redesigned the UI as **ArthaLens** (`Plus Jakarta Sans` typography, navy-indigo hero banner with glass pills, uniform-height KPI grid with top accent bars, pill-tagged findings card, `st.container(border=True)` panels, Market Cap donut chart, and rounded-corner Plotly bars). Browser verification caught minor right-edge clipping on the `20.7%` sector bar label; fixed via `xaxis_range` padding and a vertical Market Cap legend.
   4. Renamed the app to **InsideFund** per user selection and moved `Portfolio Controls` into a collapsed-by-default vertical left open/close sidebar drawer (`st.sidebar` with a styled `Portfolio Controls` toggle pill when collapsed) so the main dashboard stays full-width while controls slide open vertically on demand.
 
+## Phase 6 — Sceptical Analyst Review
+- **What was asked:**
+  - Act as a sceptical fund analyst trying to break the app across formulas, date alignment, ISIN joins, rounding, labels/disclosures, and Cloud readiness; report issues by severity with evidence and fix safe non-formula defects.
+- **What was checked & found:**
+  1. **[High] Cloud deployment blocker & version mismatch:** `.gitignore` excluded all files under `data/clean/` (`1.44 MB` across 20 files), which would cause `FileNotFoundError` on Streamlit Community Cloud; and `requirements.txt` pinned `streamlit>=1.35.0` despite `app.py` requiring `st.segmented_control` / `width="stretch"` (`>=1.50.0`).
+  2. **[Medium] Decimal carry rounding defect:** `ui_helpers.format_inr_exact(99.996, decimals=2)` split `whole = int(val)` before rounding fractional digits, returning `₹99.00` instead of `₹100.00`.
+  3. **[Medium] Benchmark name stripping gap in AI verifier:** `src/insights.py` `_strip_known_dates_and_names` expected `"benchmark_name"` in `performance_vs_benchmarks.funds`, but `build_facts_json` omitted it, causing benchmark numbers (e.g., `150`, `250`, `500`) in AI prose to trigger false rejections.
+  4. **[Low] Minor label/hard-coding polish:** `generate_rule_based_findings` omitted `Foreign/Unclassified` and residual non-equity in finding #4 (`97.1%` sum instead of `100.0%`), Overlap heatmap lacked an explicit caption stating diagonals equal each fund's total equity weight, and `app.py` hard-coded `"2026-06-30"` for the AMFI list date instead of reading `config/ingestion.yaml`.
+  - Verified all PRD §5 formulas on live data (`Portfolio XIRR 8.1467%` vs `Blended Bench XIRR 7.0673%`; `78.3` effective stocks across `488` equity stocks; `66.82%` top overlap; `HDFC Nifty 50` tracking error `0.03%`, `beta 1.00`), confirmed `27` domestic equity `Unclassified` rows (`0.67%` portfolio weight) and `ppfas_fc`'s single missing alignment date (`2023-12-20`, `735` vs `736` obs), and kept all PRD formulas untouched.
+- **What was built / fixed:**
+  - Unignored `data/clean/` in `.gitignore` while keeping `data/raw/` and `.streamlit/secrets.toml` ignored; updated `requirements.txt` to `streamlit>=1.50.0`.
+  - Fixed integer sub-unit rounding in `ui_helpers.format_inr_exact`, updated template finding #4 to reconcile all market-cap and non-equity buckets cleanly, and loaded `amfi.as_of_date` from `config/ingestion.yaml`.
+  - Added optional `fund_benchmarks` parameter to `build_facts_json` (`src/insights.py`) and passed it from `app.py`.
+  - Added an Overlap heatmap diagonal explanation caption in `app.py` and regression assertions in `tests/test_app_helpers.py` and `tests/test_insights.py`.
+- **What went wrong & how it was caught:**
+  - `test_prepare_exposure_export_csv_and_findings` failed immediately after updating finding #4 because the synthetic test fixture omitted a `"Non-Equity"` row from `market_cap_exposure`; fixed `ui_helpers.py` to derive `non_eq_w` directly from `asset_type_exposure` (`~asset_type.isin({'domestic_equity', 'foreign_equity'})`) so both real and minimal synthetic inputs behave consistently.
+
+## Phase 7 — Ship Deliverables, Secret Scan, and One-Page Memo
+- **What was asked:**
+  - Write `README.md`, complete `AI_LOG.md`, prepare for Streamlit Community Cloud (including a full secret scan and deployment steps), and draft the one-page memo (`MEMO.md`) per `PRD.md` section 10 using only real observed outputs.
+- **What was built:**
+  - `README.md`: Architecture, 10-fund universe table, local setup & run steps, offline data refresh workflow, PRD §5 formulas summary, limitations/disclosures, and Streamlit Community Cloud deployment guide.
+  - `MEMO.md`: One-page executive memo grounded in live `2026-11-30` holdings and `2026-12-09` NAV outputs.
+  - Ran a repository-wide secret scan (confirming zero `.streamlit/secrets.toml`, zero `.env`, and zero API keys committed) and full `pytest -v` verification.
+- **What went wrong & how it was caught:**
+  - No defects occurred in Phase 7 documentation generation or secret scanning; every metric quoted in `MEMO.md` was verified against fresh Python calculation runs prior to writing.
+
+
 
 
 

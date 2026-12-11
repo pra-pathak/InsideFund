@@ -84,6 +84,7 @@ def _sample_facts() -> dict[str, Any]:
         holdings_as_of="2026-11-30",
         valuation_date="2026-12-09",
         rf_decimal=0.056,
+        fund_benchmarks={"hdfc_fc": "Nifty 500 TRI"},
     )
 
 
@@ -158,7 +159,7 @@ def test_insights_rejects_buy_sell_advice_and_accepts_grounded_response() -> Non
     valid_payload = {
         "findings": [
             "As of 2026-12-09, net invested ₹36.00 L grew to ₹40.51 L, delivering 8.15% XIRR vs 7.07% blended benchmark.",
-            "HDFC Flexi Cap Fund delivered 12.62% XIRR compared with 4.93% for SBI ELSS Tax Saver Fund.",
+            "HDFC Flexi Cap Fund delivered 12.62% XIRR (vs Nifty 500 TRI) compared with 4.93% for SBI ELSS Tax Saver Fund.",
             "Top-10 concentration stands at 25.84% across 78.3 effective stocks, led by HDFC Bank Ltd. at 5.65%.",
             "Portfolio exposure is 52.5% Large Cap and 20.8% Mid Cap, with 3.5% in cash.",
             "ICICI Pru Large Cap and HDFC Nifty 50 show the highest pairwise equity overlap at 66.82%.",

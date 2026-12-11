@@ -1,0 +1,1021 @@
+fund_id,as_of_date,isin,instrument_name,industry,asset_type,weight,market_cap,amfi_rank
+icici_lc,2026-11-30,INE090A01021,ICICI Bank Ltd.,Banks,domestic_equity,0.101577493657,Large Cap,5
+icici_lc,2026-11-30,INE040A01034,HDFC Bank Ltd.,Banks,domestic_equity,0.0995826405234,Large Cap,2
+icici_lc,2026-11-30,INE002A01018,Reliance Industries Ltd.,Petroleum Products,domestic_equity,0.0513716843277,Large Cap,1
+icici_lc,2026-11-30,INE238A01034,Axis Bank Ltd.,Banks,domestic_equity,0.0428311547877,Large Cap,15
+icici_lc,2026-11-30,INE018A01030,Larsen & Toubro Ltd.,Construction,domestic_equity,0.0365468609549,Large Cap,8
+icici_lc,2026-11-30,INE397D01024,Bharti Airtel Ltd.,Telecom - Services,domestic_equity,0.0313129124465,Large Cap,3
+icici_lc,2026-11-30,INE481G01011,Ultratech Cement Ltd.,Cement & Cement Products,domestic_equity,0.0311893087599,Large Cap,22
+icici_lc,2026-11-30,INE101A01026,Mahindra & Mahindra Ltd.,Automobiles,domestic_equity,0.0265232806366,Large Cap,14
+icici_lc,2026-11-30,INE585B01010,Maruti Suzuki India Ltd.,Automobiles,domestic_equity,0.0255582886478,Large Cap,12
+icici_lc,2026-11-30,INE0J1Y01017,Life Insurance Corporation of India,Insurance,domestic_equity,0.0243180947579,Large Cap,11
+icici_lc,2026-11-30,INE237A01036,Kotak Mahindra Bank Ltd.,Banks,domestic_equity,0.0220407192532,Large Cap,16
+icici_lc,2026-11-30,INE009A01021,Infosys Ltd.,It - Software,domestic_equity,0.0194299614274,Large Cap,9
+icici_lc,2026-11-30,INE044A01036,Sun Pharmaceutical Industries Ltd.,Pharmaceuticals & Biotechnology,domestic_equity,0.0193841183279,Large Cap,13
+icici_lc,2026-11-30,INE733E01010,NTPC Ltd.,Power,domestic_equity,0.017983292071,Large Cap,20
+icici_lc,2026-11-30,INE081A01020,Tata Steel Ltd.,Ferrous Metals,domestic_equity,0.0156384930081,Large Cap,36
+icici_lc,2026-11-30,INE154A01025,ITC Ltd.,Diversified Fmcg,domestic_equity,0.0149112419382,Large Cap,17
+icici_lc,2026-11-30,INE062A01020,State Bank Of India,Banks,domestic_equity,0.0134032322983,Large Cap,4
+icici_lc,2026-11-30,INE021A01026,Asian Paints Ltd.,Consumer Durables,domestic_equity,0.013287455424,Large Cap,38
+icici_lc,2026-11-30,INE646L01027,Interglobe Aviation Ltd.,Transport Services,domestic_equity,0.0120773984638,Large Cap,48
+icici_lc,2026-11-30,INE030A01027,Hindustan Unilever Ltd.,Diversified Fmcg,domestic_equity,0.0119573618643,Large Cap,10
+icici_lc,2026-11-30,INE192R01011,Avenue Supermarts Ltd.,Retailing,domestic_equity,0.0115038880102,Large Cap,33
+icici_lc,2026-11-30,INE795G01014,HDFC Life Insurance Company Ltd.,Insurance,domestic_equity,0.0113597631237,Large Cap,65
+icici_lc,2026-11-30,INE854D01024,United Spirits Ltd.,Beverages,domestic_equity,0.0110798059027,Mid Cap,113
+icici_lc,2026-11-30,INE070A01015,Shree Cements Ltd.,Cement & Cement Products,domestic_equity,0.0108548035568,Mid Cap,120
+icici_lc,2026-11-30,INE298A01020,Cummins India Ltd.,Industrial Products,domestic_equity,0.0105400317093,Large Cap,72
+icici_lc,2026-11-30,INE271C01023,DLF Ltd.,Realty,domestic_equity,0.0105098613419,Large Cap,56
+icici_lc,2026-11-30,INE127D01025,HDFC Asset Management Company Ltd.,Capital Markets,domestic_equity,0.0103954279471,Large Cap,96
+icici_lc,2026-11-30,INE089A01031,Dr. Reddy's Laboratories Ltd.,Pharmaceuticals & Biotechnology,domestic_equity,0.0103155989988,Mid Cap,104
+icici_lc,2026-11-30,INE669C01036,Tech Mahindra Ltd.,It - Software,domestic_equity,0.0100074239337,Large Cap,59
+icici_lc,2026-11-30,INE066F01020,Hindustan Aeronautics Ltd.,Aerospace & Defense,domestic_equity,0.0100044085688,Large Cap,29
+icici_lc,2026-11-30,INE726G01019,ICICI Prudential Life Insurance Company Ltd.,Insurance,domestic_equity,0.0098561636788,Mid Cap,128
+icici_lc,2026-11-30,INE027H01010,MAX Healthcare Institute Ltd,Healthcare Services,domestic_equity,0.0098110944235,Mid Cap,111
+icici_lc,2026-11-30,INE849A01020,Trent Ltd.,Retailing,domestic_equity,0.0093510834973,Large Cap,60
+icici_lc,2026-11-30,INE123W01016,SBI Life Insurance Company Ltd.,Insurance,domestic_equity,0.0091892628974,Large Cap,45
+icici_lc,2026-11-30,INE213A01029,Oil & Natural Gas Corporation Ltd.,Oil,domestic_equity,0.0088731881735,Large Cap,24
+icici_lc,2026-11-30,INE216A01030,Britannia Industries Ltd.,Food Products,domestic_equity,0.0083226159885,Large Cap,71
+icici_lc,2026-11-30,INE066A01021,Eicher Motors Ltd.,Automobiles,domestic_equity,0.0070982882916,Large Cap,43
+icici_lc,2026-11-30,INE494B01023,TVS Motor Company Ltd.,Automobiles,domestic_equity,0.0069898354699,Large Cap,49
+icici_lc,2026-11-30,INE752E01010,Power Grid Corporation Of India Ltd.,Power,domestic_equity,0.0069578988749,Large Cap,32
+icici_lc,2026-11-30,INE059A01026,Cipla Ltd.,Pharmaceuticals & Biotechnology,domestic_equity,0.006893622044,Large Cap,99
+icici_lc,2026-11-30,INE003A01024,Siemens Ltd.,Electrical Equipment,domestic_equity,0.0064291232995,Large Cap,86
+icici_lc,2026-11-30,INE765G01017,ICICI Lombard General Insurance Company Ltd.,Insurance,domestic_equity,0.0061684035091,Mid Cap,122
+icici_lc,2026-11-30,INE029A01011,Bharat Petroleum Corporation Ltd.,Petroleum Products,domestic_equity,0.0060533742066,Large Cap,62
+icici_lc,2026-11-30,INE263A01024,Bharat Electronics Ltd.,Aerospace & Defense,domestic_equity,0.0059390267944,Large Cap,25
+icici_lc,2026-11-30,INE0V6F01027,Hyundai Motor India Ltd.,Automobiles,domestic_equity,0.0055926013783,Large Cap,51
+icici_lc,2026-11-30,INE1TAE01010,Tata Motors Ltd.,"Agricultural, Commercial & Construction Vehicles",domestic_equity,0.0054682835577,Large Cap,54
+icici_lc,2026-11-30,INE918I01026,Bajaj Finserv Ltd.,Finance,domestic_equity,0.0054422128923,Large Cap,27
+icici_lc,2026-11-30,INE118H01025,BSE Ltd.,Capital Markets,domestic_equity,0.005434667912,Large Cap,74
+icici_lc,2026-11-30,INE663F01032,Info Edge (India) Ltd.,Retailing,domestic_equity,0.0053088907743,Mid Cap,154
+icici_lc,2026-11-30,INE758T01015,Eternal Ltd.,Retailing,domestic_equity,0.0052784003603,Large Cap,37
+icici_lc,2026-11-30,INE102D01028,Godrej Consumer Products Ltd.,Personal Products,domestic_equity,0.0048118451967,Large Cap,93
+icici_lc,2026-11-30,INE1CDF01017,Vedanta Aluminium Metal Ltd.,Non - Ferrous Metals,domestic_equity,0.0046482213488,Large Cap,47
+icici_lc,2026-11-30,INE296A01032,Bajaj Finance Ltd.,Finance,domestic_equity,0.0046242811432,Large Cap,7
+icici_lc,2026-11-30,INE267A01025,Hindustan Zinc Ltd.,Non - Ferrous Metals,domestic_equity,0.0045012458976,Large Cap,35
+icici_lc,2026-11-30,INE155A01022,Tata Motors Passenger Vehicles Ltd.,Automobiles,domestic_equity,0.0045001484242,Large Cap,79
+icici_lc,2026-11-30,INE038A01020,Hindalco Industries Ltd.,Non - Ferrous Metals,domestic_equity,0.0044661960131,Large Cap,39
+icici_lc,2026-11-30,INE047A01021,Grasim Industries Ltd.,Cement & Cement Products,domestic_equity,0.0043145942159,Large Cap,44
+icici_lc,2026-11-30,INE111A01025,Container Corporation Of India Ltd.,Transport Services,domestic_equity,0.0042936454911,Mid Cap,234
+icici_lc,2026-11-30,INE00H001014,Swiggy Ltd,Retailing,domestic_equity,0.0041574931098,Mid Cap,133
+icici_lc,2026-11-30,INE761H01022,Page Industries Ltd.,Textiles & Apparels,domestic_equity,0.0039658365196,Mid Cap,227
+icici_lc,2026-11-30,INE179A01014,Procter & Gamble Hygiene and Health Care Ltd.,Personal Products,domestic_equity,0.0037128265096,Mid Cap,246
+icici_lc,2026-11-30,INE176B01034,Havells India Ltd.,Consumer Durables,domestic_equity,0.003676552566,Mid Cap,132
+icici_lc,2026-11-30,INE749A01030,Jindal Steel Ltd.,Ferrous Metals,domestic_equity,0.0035008003833,Large Cap,87
+icici_lc,2026-11-30,INE376G01013,Biocon Ltd.,Pharmaceuticals & Biotechnology,domestic_equity,0.0034598009749,Mid Cap,173
+icici_lc,2026-11-30,INE721A01047,Shriram Finance Ltd.,Finance,domestic_equity,0.003436503251,Large Cap,42
+icici_lc,2026-11-30,INE721I01024,National Stock Exchange of India Ltd.,Capital Markets,domestic_equity,0.0033207705623,Unclassified,
+icici_lc,2026-11-30,INE414G01012,Muthoot Finance Ltd.,Finance,domestic_equity,0.003244057292,Large Cap,67
+icici_lc,2026-11-30,INE423A01024,Adani Enterprises Ltd.,Metals & Minerals Trading,domestic_equity,0.0028045197975,Large Cap,28
+icici_lc,2026-11-30,INE455K01017,Polycab India Ltd.,Industrial Products,domestic_equity,0.0023170206858,Large Cap,82
+icici_lc,2026-11-30,INE117A01022,ABB India Ltd.,Electrical Equipment,domestic_equity,0.0022361038177,Large Cap,76
+icici_lc,2026-11-30,INE274J01014,Oil India Ltd.,Oil,domestic_equity,0.001916961184,Mid Cap,140
+icici_lc,2026-11-30,INE200A01026,Ge Vernova T&D India Ltd.,Electrical Equipment,domestic_equity,0.0017499840116,Mid Cap,109
+icici_lc,2026-11-30,INE0BJO01010,Jio Platforms Ltd.,Telecom - Services,domestic_equity,0.0007464670049,Unclassified,
+icici_lc,2026-11-30,INE195A01028,Supreme Industries Ltd.,Industrial Products,domestic_equity,0.0004967088121,Mid Cap,202
+icici_lc,2026-11-30,INE093A01041,Hexaware Technologies Ltd.,It - Software,domestic_equity,0.0004473093734,Small Cap,254
+icici_lc,2026-11-30,IN002026X248,91 Days Treasury Bills,SOV,debt,0.002549404406,Non-Equity,
+icici_lc,2026-11-30,IN002025Z377,364 Days Treasury Bills,SOV,debt,0.0021227774499,Non-Equity,
+icici_lc,2026-11-30,IN002026X305,91 Days Treasury Bills,SOV,debt,0.0007691855399,Non-Equity,
+icici_lc,2026-11-30,IN002026X222,91 Days Treasury Bills,SOV,debt,0.0007401831039,Non-Equity,
+icici_lc,2026-11-30,IN002026X255,91 Days Treasury Bills,SOV,debt,0.0006307104321,Non-Equity,
+icici_lc,2026-11-30,IN002026X263,91 Days Treasury Bills,SOV,debt,0.0003447332292,Non-Equity,
+icici_lc,2026-11-30,IN002026Y139,182 Days Treasury Bills,SOV,debt,8.32109337e-05,Non-Equity,
+icici_lc,2026-11-30,IN002026X271,91 Days Treasury Bills,SOV,debt,8.31213684e-05,Non-Equity,
+icici_lc,2026-11-30,IN002026X289,91 Days Treasury Bills,SOV,debt,8.30318031e-05,Non-Equity,
+icici_lc,2026-11-30,IN002025Z419,364 Days Treasury Bills,SOV,debt,8.30186669e-05,Non-Equity,
+icici_lc,2026-11-30,IN002026X230,91 Days Treasury Bills,SOV,debt,5.96289893e-05,Non-Equity,
+icici_lc,2026-11-30,,Interglobe Aviation Ltd. (Covered Call) $$,Transport Services,derivative,-7.991612521575824e-06,Non-Equity,
+icici_lc,2026-11-30,,Hindustan Unilever Ltd. (Covered Call) $$,Diversified Fmcg,derivative,-1.5118621417087557e-05,Non-Equity,
+icici_lc,2026-11-30,,TREPS,,cash,0.0302736278387,Non-Equity,
+icici_lc,2026-11-30,,Cash Margin - Derivatives,,cash,0.0013775669704,Non-Equity,
+icici_lc,2026-11-30,,Net Current Assets,,cash,0.0015189712194954752,Non-Equity,
+nippon_lc,2026-11-30,INE040A01034,HDFC Bank Limited,Banks,domestic_equity,0.0983,Large Cap,2
+nippon_lc,2026-11-30,INE090A01021,ICICI Bank Limited,Banks,domestic_equity,0.0626,Large Cap,5
+nippon_lc,2026-11-30,INE238A01034,Axis Bank Limited,Banks,domestic_equity,0.0549,Large Cap,15
+nippon_lc,2026-11-30,INE002A01018,Reliance Industries Limited,Petroleum Products,domestic_equity,0.0454,Large Cap,1
+nippon_lc,2026-11-30,INE062A01020,State Bank of India,Banks,domestic_equity,0.0395,Large Cap,4
+nippon_lc,2026-11-30,INE154A01025,ITC Limited,Diversified FMCG,domestic_equity,0.0395,Large Cap,17
+nippon_lc,2026-11-30,INE296A01032,Bajaj Finance Limited,Finance,domestic_equity,0.0374,Large Cap,7
+nippon_lc,2026-11-30,INE018A01030,Larsen & Toubro Limited,Construction,domestic_equity,0.0365,Large Cap,8
+nippon_lc,2026-11-30,INE009A01021,Infosys Limited,IT - Software,domestic_equity,0.0347,Large Cap,9
+nippon_lc,2026-11-30,INE467B01029,Tata Consultancy Services Limited,IT - Software,domestic_equity,0.0325,Large Cap,6
+nippon_lc,2026-11-30,INE030A01027,Hindustan Unilever Limited,Diversified FMCG,domestic_equity,0.029,Large Cap,10
+nippon_lc,2026-11-30,INE101A01026,Mahindra & Mahindra Limited,Automobiles,domestic_equity,0.0256,Large Cap,14
+nippon_lc,2026-11-30,INE237A01036,Kotak Mahindra Bank Limited,Banks,domestic_equity,0.025,Large Cap,16
+nippon_lc,2026-11-30,INE192R01011,Avenue Supermarts Limited,Retailing,domestic_equity,0.0244,Large Cap,33
+nippon_lc,2026-11-30,INE758T01015,Eternal Limited,Retailing,domestic_equity,0.0215,Large Cap,37
+nippon_lc,2026-11-30,INE044A01036,Sun Pharmaceutical Industries Limited,Pharmaceuticals & Biotechnology,domestic_equity,0.0205,Large Cap,13
+nippon_lc,2026-11-30,INE775A01035,Samvardhana Motherson International Limited,Auto Components,domestic_equity,0.0181,Large Cap,77
+nippon_lc,2026-11-30,INE733E01010,NTPC Limited,Power,domestic_equity,0.017,Large Cap,20
+nippon_lc,2026-11-30,INE361B01024,Divi's Laboratories Limited,Pharmaceuticals & Biotechnology,domestic_equity,0.0154,Large Cap,50
+nippon_lc,2026-11-30,INE849A01020,Trent Limited,Retailing,domestic_equity,0.0136,Large Cap,60
+nippon_lc,2026-11-30,INE795G01014,HDFC Life Insurance Company Limited,Insurance,domestic_equity,0.0132,Large Cap,65
+nippon_lc,2026-11-30,INE200A01026,GE Vernova T&D India Limited,Electrical Equipment,domestic_equity,0.0118,Mid Cap,109
+nippon_lc,2026-11-30,INE245A01021,Tata Power Company Limited,Power,domestic_equity,0.011,Large Cap,81
+nippon_lc,2026-11-30,INE123W01016,SBI Life Insurance Company Limited,Insurance,domestic_equity,0.0107,Large Cap,45
+nippon_lc,2026-11-30,INE059A01026,Cipla Limited,Pharmaceuticals & Biotechnology,domestic_equity,0.01,Large Cap,99
+nippon_lc,2026-11-30,INE585B01010,Maruti Suzuki India Limited,Automobiles,domestic_equity,0.0094,Large Cap,12
+nippon_lc,2026-11-30,INE860A01027,HCL Technologies Limited,IT - Software,domestic_equity,0.0094,Large Cap,19
+nippon_lc,2026-11-30,INE669C01036,Tech Mahindra Limited,IT - Software,domestic_equity,0.0093,Large Cap,59
+nippon_lc,2026-11-30,INE089A01031,Dr. Reddy's Laboratories Limited,Pharmaceuticals & Biotechnology,domestic_equity,0.0092,Mid Cap,104
+nippon_lc,2026-11-30,INE117A01022,ABB India Limited,Electrical Equipment,domestic_equity,0.009,Large Cap,76
+nippon_lc,2026-11-30,INE634S01028,Mankind Pharma Limited,Pharmaceuticals & Biotechnology,domestic_equity,0.009,Mid Cap,119
+nippon_lc,2026-11-30,INE917I01010,Bajaj Auto Limited,Automobiles,domestic_equity,0.0089,Large Cap,31
+nippon_lc,2026-11-30,INE070A01015,Shree Cement Limited,Cement & Cement Products,domestic_equity,0.0089,Mid Cap,120
+nippon_lc,2026-11-30,INE121A01024,Cholamandalam Investment and Finance Company Ltd,Finance,domestic_equity,0.0087,Large Cap,70
+nippon_lc,2026-11-30,INE192A01025,Tata Consumer Products Limited,Agricultural Food & other Products,domestic_equity,0.0085,Large Cap,94
+nippon_lc,2026-11-30,INE102D01028,Godrej Consumer Products Limited,Personal Products,domestic_equity,0.0082,Large Cap,93
+nippon_lc,2026-11-30,INE0VDM01015,Meesho Ltd,Retailing,domestic_equity,0.008,Mid Cap,139
+nippon_lc,2026-11-30,INE427F01016,Chalet Hotels Limited,Leisure Services,domestic_equity,0.0073,Small Cap,378
+nippon_lc,2026-11-30,INE326A01037,Lupin Limited,Pharmaceuticals & Biotechnology,domestic_equity,0.0071,Mid Cap,105
+nippon_lc,2026-11-30,INE00H001014,Swiggy Limited,Retailing,domestic_equity,0.0069,Mid Cap,133
+nippon_lc,2026-11-30,INE066F01020,Hindustan Aeronautics Limited,Aerospace & Defense,domestic_equity,0.0068,Large Cap,29
+nippon_lc,2026-11-30,INE797F01020,Jubilant Foodworks Limited,Leisure Services,domestic_equity,0.0065,Small Cap,258
+nippon_lc,2026-11-30,INE854D01024,United Spirits Limited,Beverages,domestic_equity,0.0064,Mid Cap,113
+nippon_lc,2026-11-30,INE003A01024,Siemens Limited,Electrical Equipment,domestic_equity,0.0062,Large Cap,86
+nippon_lc,2026-11-30,INE1NPP01017,Siemens Energy India Limited,Electrical Equipment,domestic_equity,0.0059,Mid Cap,102
+nippon_lc,2026-11-30,INE01EA01019,Vishal Mega Mart Limited,Retailing,domestic_equity,0.0059,Mid Cap,189
+nippon_lc,2026-11-30,INE686F01025,United Breweries Limited,Beverages,domestic_equity,0.0058,Mid Cap,228
+nippon_lc,2026-11-30,INE053A01029,The Indian Hotels Company Limited,Leisure Services,domestic_equity,0.0057,Mid Cap,115
+nippon_lc,2026-11-30,INE322A01010,Gillette India Limited,Personal Products,domestic_equity,0.0053,Small Cap,295
+nippon_lc,2026-11-30,INE0ONG01011,NTPC Green Energy Limited,Power,domestic_equity,0.0053,Mid Cap,131
+nippon_lc,2026-11-30,INE1CDF01017,Vedanta Aluminium Metal Limited,Non - Ferrous Metals,domestic_equity,0.0051,Large Cap,47
+nippon_lc,2026-11-30,INE935N01020,Dixon Technologies (India) Limited,Consumer Durables,domestic_equity,0.005,Mid Cap,159
+nippon_lc,2026-11-30,INE417T01026,PB Fintech Limited,Financial Technology (Fintech),domestic_equity,0.005,Mid Cap,144
+nippon_lc,2026-11-30,INE259A01022,Colgate Palmolive (India) Limited,Personal Products,domestic_equity,0.0049,Mid Cap,185
+nippon_lc,2026-11-30,INE200M01039,Varun Beverages Limited,Beverages,domestic_equity,0.0044,Large Cap,52
+nippon_lc,2026-11-30,INE324D01010,LG Electronics India Ltd,Consumer Durables,domestic_equity,0.0042,Mid Cap,108
+nippon_lc,2026-11-30,INE018E01016,SBI Cards and Payment Services Limited,Finance,domestic_equity,0.0042,Mid Cap,161
+nippon_lc,2026-11-30,INE230A01023,EIH Limited,Leisure Services,domestic_equity,0.0037,Small Cap,344
+nippon_lc,2026-11-30,INE872J01023,Devyani International Limited,Leisure Services,domestic_equity,0.0035,Small Cap,438
+nippon_lc,2026-11-30,INE016A01026,Dabur India Limited,Personal Products,domestic_equity,0.0034,Mid Cap,130
+nippon_lc,2026-11-30,INE692A01016,Union Bank of India,Banks,domestic_equity,0.0032,Large Cap,75
+nippon_lc,2026-11-30,INE0BJO01010,Jio Platforms Limited,Telecom - Services,domestic_equity,0.0028,Unclassified,
+nippon_lc,2026-11-30,INE180A01020,Max Financial Services Limited,Insurance,domestic_equity,0.0026,Mid Cap,180
+nippon_lc,2026-11-30,INE473A01011,Linde India Limited,Chemicals & Petrochemicals,domestic_equity,0.0025,Mid Cap,178
+nippon_lc,2026-11-30,INE191H01014,PVR INOX Limited,Entertainment,domestic_equity,0.0023,Small Cap,569
+nippon_lc,2026-11-30,INE721I01024,National Stock Exchange Of India Ltd,Capital Markets,domestic_equity,0.0015,Unclassified,
+nippon_lc,2026-11-30,,Triparty Repo,,cash,0.0051,Non-Equity,
+nippon_lc,2026-11-30,,Cash Margin - CCIL,,cash,3.569268324635713e-05,Non-Equity,
+nippon_lc,2026-11-30,,Net Current Assets,,cash,0.0009,Non-Equity,
+ppfas_fc,2026-11-30,INE040A01034,HDFC Bank Limited,Banks,domestic_equity,0.0859,Large Cap,2
+ppfas_fc,2026-11-30,INE090A01021,ICICI Bank Limited,Banks,domestic_equity,0.06,Large Cap,5
+ppfas_fc,2026-11-30,INE154A01025,ITC Limited,Diversified FMCG,domestic_equity,0.0583,Large Cap,17
+ppfas_fc,2026-11-30,INE752E01010,Power Grid Corporation of India Limited,Power,domestic_equity,0.054,Large Cap,32
+ppfas_fc,2026-11-30,INE118A01012,Bajaj Holdings & Investment Limited,Finance,domestic_equity,0.0519,Large Cap,91
+ppfas_fc,2026-11-30,INE522F01014,Coal India Limited,Consumable Fuels,domestic_equity,0.0497,Large Cap,30
+ppfas_fc,2026-11-30,INE237A01036,Kotak Mahindra Bank Limited,Banks,domestic_equity,0.049,Large Cap,16
+ppfas_fc,2026-11-30,INE101A01026,Mahindra & Mahindra Limited,Automobiles,domestic_equity,0.0436,Large Cap,14
+ppfas_fc,2026-11-30,INE860A01027,HCL Technologies Limited,IT - Software,domestic_equity,0.0414,Large Cap,19
+ppfas_fc,2026-11-30,INE271C01023,DLF Limited,Realty,domestic_equity,0.0387,Large Cap,56
+ppfas_fc,2026-11-30,INE397D01024,Bharti Airtel Limited,Telecom - Services,domestic_equity,0.0319,Large Cap,3
+ppfas_fc,2026-11-30,INE009A01021,Infosys Limited,IT - Software,domestic_equity,0.0313,Large Cap,9
+ppfas_fc,2026-11-30,INE238A01034,Axis Bank Limited,Banks,domestic_equity,0.029,Large Cap,15
+ppfas_fc,2026-11-30,INE467B01029,Tata Consultancy Services Limited,IT - Software,domestic_equity,0.0285,Large Cap,6
+ppfas_fc,2026-11-30,INE585B01010,Maruti Suzuki India Limited,Automobiles,domestic_equity,0.0275,Large Cap,12
+ppfas_fc,2026-11-30,INE010B01027,Zydus Lifesciences Limited,Pharmaceuticals & Biotechnology,domestic_equity,0.014,Mid Cap,114
+ppfas_fc,2026-11-30,INE059A01026,Cipla Limited,Pharmaceuticals & Biotechnology,domestic_equity,0.0129,Large Cap,99
+ppfas_fc,2026-11-30,INE089A01031,Dr. Reddy's Laboratories Limited,Pharmaceuticals & Biotechnology,domestic_equity,0.0123,Mid Cap,104
+ppfas_fc,2026-11-30,INE203G01027,Indraprastha Gas Limited,Gas,domestic_equity,0.0116,Small Cap,317
+ppfas_fc,2026-11-30,INE347G01014,Petronet LNG Limited,Gas,domestic_equity,0.0094,Mid Cap,214
+ppfas_fc,2026-11-30,INE768C01028,Zydus Wellness Limited,Food Products,domestic_equity,0.0062,Small Cap,434
+ppfas_fc,2026-11-30,INE022Q01020,Indian Energy Exchange Limited,Capital Markets,domestic_equity,0.0057,Small Cap,516
+ppfas_fc,2026-11-30,INE121J01017,Indus Towers Limited,Telecom - Services,domestic_equity,0.005,Large Cap,92
+ppfas_fc,2026-11-30,INE126A01031,EID Parry India Limited,Food Products,domestic_equity,0.0049,Small Cap,426
+ppfas_fc,2026-11-30,INE002S01010,Mahanagar Gas Limited,Gas,domestic_equity,0.0039,Small Cap,530
+ppfas_fc,2026-11-30,INE410P01011,Narayana Hrudayalaya Limited,Healthcare Services,domestic_equity,0.0025,Mid Cap,235
+ppfas_fc,2026-11-30,INE736A01011,Central Depository Services (India) Limited,Capital Markets,domestic_equity,0.0021,Small Cap,291
+ppfas_fc,2026-11-30,INE536H01010,CIE Automotive India Limited,Auto Components,domestic_equity,0.0019,Small Cap,383
+ppfas_fc,2026-11-30,INE212H01026,AIA Engineering Limited,Industrial Products,domestic_equity,0.0017,Mid Cap,233
+ppfas_fc,2026-11-30,INE925R01014,CMS Info System Limited,Commercial Services & Supplies,domestic_equity,0.0012,Small Cap,777
+ppfas_fc,2026-11-30,INE288A01013,Maharashtra Scooters Limited,Finance,domestic_equity,0.0011,Small Cap,433
+ppfas_fc,2026-11-30,INE725G01011,ICRA Limited,Capital Markets,domestic_equity,0.0008,Small Cap,756
+ppfas_fc,2026-11-30,INE317F01035,Nesco Limited,Commercial Services & Supplies,domestic_equity,0.0004,Small Cap,624
+ppfas_fc,2026-11-30,INE277A01016,Swaraj Engines Limited,Industrial Products,domestic_equity,0.0001,Small Cap,818
+ppfas_fc,2026-11-30,INE002A01018,Reliance Industries Limited,Petroleum Products,domestic_equity,0.003,Large Cap,1
+ppfas_fc,2026-11-30,INE296A01032,Bajaj Finance Limited,Finance,domestic_equity,0.0023,Large Cap,7
+ppfas_fc,2026-11-30,INE062A01020,State Bank of India,Banks,domestic_equity,0.0009,Large Cap,4
+ppfas_fc,2026-11-30,INE476A01022,Canara Bank,Banks,domestic_equity,0.0009,Large Cap,80
+ppfas_fc,2026-11-30,INE044A01036,Sun Pharmaceutical Industries Limited,Pharmaceuticals & Biotechnology,domestic_equity,0.0008,Large Cap,13
+ppfas_fc,2026-11-30,INE361B01024,Divi's Laboratories Limited,Pharmaceuticals & Biotechnology,domestic_equity,0.0008,Large Cap,50
+ppfas_fc,2026-11-30,INE280A01028,Titan Company Limited,Consumer Durables,domestic_equity,0.0007,Large Cap,18
+ppfas_fc,2026-11-30,INE481G01011,UltraTech Cement Limited,Cement & Cement Products,domestic_equity,0.0006,Large Cap,22
+ppfas_fc,2026-11-30,INE030A01027,Hindustan Unilever Limited,Diversified FMCG,domestic_equity,0.0004,Large Cap,10
+ppfas_fc,2026-11-30,INE213A01029,Oil & Natural Gas Corporation Limited,Oil,domestic_equity,0.0004,Large Cap,24
+ppfas_fc,2026-11-30,INE038A01020,Hindalco Industries Limited,Non - Ferrous Metals,domestic_equity,0.0004,Large Cap,39
+ppfas_fc,2026-11-30,INE494B01023,TVS Motor Company Limited,Automobiles,domestic_equity,0.0003,Large Cap,49
+ppfas_fc,2026-11-30,INE095A01012,IndusInd Bank Limited,Banks,domestic_equity,0.0003,Mid Cap,152
+ppfas_fc,2026-11-30,INE081A01020,Tata Steel Limited,Ferrous Metals,domestic_equity,0.0002,Large Cap,36
+ppfas_fc,2026-11-30,INE066A01021,Eicher Motors Limited,Automobiles,domestic_equity,0.0001,Large Cap,43
+ppfas_fc,2026-11-30,INE066F01020,Hindustan Aeronautics Limited,Aerospace & Defense,domestic_equity,0.0001,Large Cap,29
+ppfas_fc,2026-11-30,INE918I01026,Bajaj Finserv Limited,Finance,domestic_equity,0.0001,Large Cap,27
+ppfas_fc,2026-11-30,INE019A01038,JSW Steel Limited,Ferrous Metals,domestic_equity,0.0001,Large Cap,26
+ppfas_fc,2026-11-30,INE092T01019,IDFC First Bank Limited,Banks,domestic_equity,3.7285356687759874e-05,Mid Cap,167
+ppfas_fc,2026-11-30,INE047A01021,Grasim Industries Limited,Cement & Cement Products,domestic_equity,3.057338590600606e-05,Large Cap,44
+ppfas_fc,2026-11-30,INE263A01024,Bharat Electronics Limited,Aerospace & Defense,domestic_equity,2.752687906463827e-05,Large Cap,25
+ppfas_fc,2026-11-30,INE192A01025,Tata Consumer Products Limited,Agricultural Food & other Products,domestic_equity,1.0601497191984448e-05,Large Cap,94
+ppfas_fc,2026-11-30,INE208A01029,Ashok Leyland Limited,"Agricultural, Commercial & Construction Vehicles",domestic_equity,4.710263523528821e-07,Mid Cap,107
+ppfas_fc,2026-11-30,INE041025011,Embassy Office Parks REIT,Realty,reit_invit,0.0217,Non-Equity,
+ppfas_fc,2026-11-30,INE1JAR25012,Knowledge Realty Trust,Realty,reit_invit,0.0191,Non-Equity,
+ppfas_fc,2026-11-30,INE0FDU25010,Brookfield India Real Estate Trust,Realty,reit_invit,0.0136,Non-Equity,
+ppfas_fc,2026-11-30,US02079K3059,Alphabet Inc A,"Computer Software: Programming, Data Processing ##",foreign_equity,0.0319,Foreign,
+ppfas_fc,2026-11-30,US64110L1061,Netflix Inc,Movies & Entertainment ##,foreign_equity,0.0301,Foreign,
+ppfas_fc,2026-11-30,US0231351067,Amazon Com Inc,Catalog/Specialty Distribution ##,foreign_equity,0.0206,Foreign,
+ppfas_fc,2026-11-30,US5949181045,Microsoft Corp,Computer Software: Prepackaged Software ##,foreign_equity,0.0117,Foreign,
+ppfas_fc,2026-11-30,INE261F16AE9,National Bank For Agriculture and Rural Development (19/01/2027),ICRA A1+,debt,0.0015,Non-Equity,
+ppfas_fc,2026-11-30,INE160A16WH1,Punjab National Bank (24/02/2027),CRISIL A1+,debt,0.0015,Non-Equity,
+ppfas_fc,2026-11-30,INE261F16AD1,National Bank For Agriculture and Rural Development (14/01/2027),CRISIL A1+,debt,0.0014,Non-Equity,
+ppfas_fc,2026-11-30,INE160A16VX0,Punjab National Bank (02/12/2026) #,CRISIL A1+,debt,0.0012,Non-Equity,
+ppfas_fc,2026-11-30,INE090AD6279,ICICI Bank Limited (27/01/2027),ICRA A1+,debt,0.0012,Non-Equity,
+ppfas_fc,2026-11-30,INE261F16AF6,National Bank For Agriculture and Rural Development (22/01/2027),ICRA A1+,debt,0.0009,Non-Equity,
+ppfas_fc,2026-11-30,INE261F16AH2,National Bank For Agriculture and Rural Development (28/01/2027) #,CRISIL A1+,debt,0.0009,Non-Equity,
+ppfas_fc,2026-11-30,INE237AD6109,Kotak Mahindra Bank Limited (18/12/2026) #,CRISIL A1+,debt,0.0007,Non-Equity,
+ppfas_fc,2026-11-30,INE476A16F78,Canara Bank (18/12/2026),CRISIL A1+,debt,0.0006,Non-Equity,
+ppfas_fc,2026-11-30,INE237AD6117,Kotak Mahindra Bank Limited (08/01/2027),CRISIL A1+,debt,0.0006,Non-Equity,
+ppfas_fc,2026-11-30,INE160A16WC2,Punjab National Bank (15/01/2027),CRISIL A1+,debt,0.0006,Non-Equity,
+ppfas_fc,2026-11-30,INE692A16NI0,Union Bank of India (15/01/2027),ICRA A1+,debt,0.0006,Non-Equity,
+ppfas_fc,2026-11-30,INE562A16QG2,Indian Bank (22/01/2027),CRISIL A1+,debt,0.0006,Non-Equity,
+ppfas_fc,2026-11-30,INE040A16IK8,HDFC Bank Limited (22/01/2027),CARE A1+,debt,0.0006,Non-Equity,
+ppfas_fc,2026-11-30,INE028A16NE6,Bank of Baroda (01/02/2027),CARE A1+,debt,0.0006,Non-Equity,
+ppfas_fc,2026-11-30,INE028A16LF7,Bank of Baroda (04/02/2027),CARE A1+,debt,0.0006,Non-Equity,
+ppfas_fc,2026-11-30,INE028A16LH3,Bank of Baroda (05/02/2027),CARE A1+,debt,0.0006,Non-Equity,
+ppfas_fc,2026-11-30,INE692A16NQ3,Union Bank of India (20/01/2027),ICRA A1+,debt,0.0003,Non-Equity,
+ppfas_fc,2026-11-30,INE160A16UE2,Punjab National Bank (05/02/2027),CRISIL A1+,debt,0.0003,Non-Equity,
+ppfas_fc,2026-11-30,INE556F16CE8,Small Industries Dev Bank of India (11/06/2027),CRISIL A1+,debt,0.0003,Non-Equity,
+ppfas_fc,2026-11-30,INE028A16MQ2,Bank of Baroda (07/12/2026) #,IND A1+,debt,0.0002,Non-Equity,
+ppfas_fc,2026-11-30,INE692A16NX9,Union Bank of India (24/02/2027),ICRA A1+,debt,0.0002,Non-Equity,
+ppfas_fc,2026-11-30,INE476A16K22,Canara Bank (29/06/2027),CRISIL A1+,debt,0.0001,Non-Equity,
+ppfas_fc,2026-11-30,INE238AD6CV9,Axis Bank Limited (10/09/2027),CRISIL A1+,debt,0.0001,Non-Equity,
+ppfas_fc,2026-11-30,INE514E14TQ3,Export Import Bank of India (14/12/2026) #,CRISIL A1+,debt,0.0028,Non-Equity,
+ppfas_fc,2026-11-30,INE514E14TW1,Export Import Bank of India (10/12/2026),CRISIL A1+,debt,0.0015,Non-Equity,
+ppfas_fc,2026-11-30,INE028E14YC4,Kotak Securities Limited (03/12/2026) #,CRISIL A1+,debt,0.0006,Non-Equity,
+ppfas_fc,2026-11-30,INE763G14N50,ICICI Securities Limited (07/12/2026),CRISIL A1+,debt,0.0006,Non-Equity,
+ppfas_fc,2026-11-30,INE242A14ZC6,Indian Oil Corporation Limited (08/12/2026),CRISIL A1+,debt,0.0006,Non-Equity,
+ppfas_fc,2026-11-30,INE029A14BY2,Bharat Petroleum Corporation Limited (11/12/2026),CRISIL A1+,debt,0.0006,Non-Equity,
+ppfas_fc,2026-11-30,INE763G14N92,ICICI Securities Limited (11/12/2026),CRISIL A1+,debt,0.0006,Non-Equity,
+ppfas_fc,2026-11-30,INE261F14QK7,National Bank For Agriculture and Rural Development (05/01/2027),ICRA A1+,debt,0.0006,Non-Equity,
+ppfas_fc,2026-11-30,INE020B14755,REC Limited (20/01/2027),CRISIL A1+,debt,0.0006,Non-Equity,
+ppfas_fc,2026-11-30,INE660A14ZE5,Sundaram Finance Limited (17/08/2027),CRISIL A1+,debt,0.0006,Non-Equity,
+ppfas_fc,2026-11-30,INE094A14KW1,Hindustan Petroleum Corporation Limited (16/12/2026),CRISIL A1+,debt,0.0003,Non-Equity,
+ppfas_fc,2026-11-30,INE296A14K48,Bajaj Finance Limited (27/08/2027),CRISIL A1+,debt,0.0001,Non-Equity,
+ppfas_fc,2026-11-30,IN002026Y279,182 Days Tbill (MD 08/04/2027),Sovereign,debt,0.0013,Non-Equity,
+ppfas_fc,2026-11-30,IN002025Z419,364 Days Tbill (MD 15/01/2027),Sovereign,debt,0.0013,Non-Equity,
+ppfas_fc,2026-11-30,IN002026Z243,364 Days Tbill (MD 16/09/2027),Sovereign,debt,0.0008,Non-Equity,
+ppfas_fc,2026-11-30,IN002026Z136,364 Days Tbill (MD 01/07/2027),Sovereign,debt,0.0007,Non-Equity,
+ppfas_fc,2026-11-30,INF879O01068,Parag Parikh Liquid Fund- Direct Plan- Growth,,other,0.0036,Non-Equity,
+ppfas_fc,2026-11-30,,TRP_011226,,cash,0.0288,Non-Equity,
+ppfas_fc,2026-11-30,,Net Receivables / (Payables),,cash,-0.0017000000000000001,Non-Equity,
+hdfc_fc,2026-11-30,INE090A01021,ICICI Bank Ltd.,Banks,domestic_equity,0.0964,Large Cap,5
+hdfc_fc,2026-11-30,INE040A01034,HDFC Bank Ltd.£,Banks,domestic_equity,0.06709999999999999,Large Cap,2
+hdfc_fc,2026-11-30,INE238A01034,Axis Bank Ltd.,Banks,domestic_equity,0.055099999999999996,Large Cap,15
+hdfc_fc,2026-11-30,INE062A01020,State Bank of India,Banks,domestic_equity,0.0406,Large Cap,4
+hdfc_fc,2026-11-30,INE237A01036,Kotak Mahindra Bank Limited,Banks,domestic_equity,0.0361,Large Cap,16
+hdfc_fc,2026-11-30,INE758T01015,Eternal Limited,Retailing,domestic_equity,0.036000000000000004,Large Cap,37
+hdfc_fc,2026-11-30,INE123W01016,SBI Life Insurance Company Ltd.,Insurance,domestic_equity,0.031400000000000004,Large Cap,45
+hdfc_fc,2026-11-30,INE646L01027,InterGlobe Aviation Ltd.,Transport Services,domestic_equity,0.030299999999999997,Large Cap,48
+hdfc_fc,2026-11-30,INE018A01030,Larsen and Toubro Ltd.,Construction,domestic_equity,0.0298,Large Cap,8
+hdfc_fc,2026-11-30,INE397D01024,Bharti Airtel Ltd.,Telecom - Services,domestic_equity,0.029500000000000002,Large Cap,3
+hdfc_fc,2026-11-30,INE585B01010,Maruti Suzuki India Limited,Automobiles,domestic_equity,0.0265,Large Cap,12
+hdfc_fc,2026-11-30,INE860A01027,HCL Technologies Ltd.,IT - Software,domestic_equity,0.0241,Large Cap,19
+hdfc_fc,2026-11-30,INE059A01026,Cipla Ltd.,Pharmaceuticals & Biotechnology,domestic_equity,0.0232,Large Cap,99
+hdfc_fc,2026-11-30,INE066A01021,Eicher Motors Ltd.,Automobiles,domestic_equity,0.0225,Large Cap,43
+hdfc_fc,2026-11-30,INE027H01010,Max Healthcare Institute Limited,Healthcare Services,domestic_equity,0.0197,Mid Cap,111
+hdfc_fc,2026-11-30,INE752E01010,Power Grid Corporation of India Ltd.,Power,domestic_equity,0.019,Large Cap,32
+hdfc_fc,2026-11-30,INE361B01024,Divis Laboratories Ltd.,Pharmaceuticals & Biotechnology,domestic_equity,0.0159,Large Cap,50
+hdfc_fc,2026-11-30,INE002A01018,Reliance Industries Ltd.,Petroleum Products,domestic_equity,0.015300000000000001,Large Cap,1
+hdfc_fc,2026-11-30,INE262H01021,Persistent Systems Limited,IT - Software,domestic_equity,0.0148,Mid Cap,129
+hdfc_fc,2026-11-30,INE0V6F01027,Hyundai Motor India Limited,Automobiles,domestic_equity,0.0143,Large Cap,51
+hdfc_fc,2026-11-30,INE019A01038,JSW Steel Ltd.,Ferrous Metals,domestic_equity,0.0134,Large Cap,26
+hdfc_fc,2026-11-30,INE323A01026,Bosch Limited,Auto Components,domestic_equity,0.0123,Mid Cap,101
+hdfc_fc,2026-11-30,INE417T01026,PB Fintech Limited,Financial Technology (Fintech),domestic_equity,0.0113,Mid Cap,144
+hdfc_fc,2026-11-30,INE0DK501011,Piramal Pharma Limited,Pharmaceuticals & Biotechnology,domestic_equity,0.0111,Small Cap,331
+hdfc_fc,2026-11-30,INE437A01024,Apollo Hospitals Enterprise Ltd.,Healthcare Services,domestic_equity,0.0109,Large Cap,97
+hdfc_fc,2026-11-30,INE494B01023,TVS Motor Company Ltd.,Automobiles,domestic_equity,0.010700000000000001,Large Cap,49
+hdfc_fc,2026-11-30,INE481G01011,UltraTech Cement Limited,Cement & Cement Products,domestic_equity,0.009899999999999999,Large Cap,22
+hdfc_fc,2026-11-30,INE326A01037,Lupin Ltd.,Pharmaceuticals & Biotechnology,domestic_equity,0.009300000000000001,Mid Cap,105
+hdfc_fc,2026-11-30,INE956O01016,LENSKART SOLUTIONS LIMITED,Retailing,domestic_equity,0.0083,Mid Cap,125
+hdfc_fc,2026-11-30,INE914M01019,Aster DM Quality Care Limited,Healthcare Services,domestic_equity,0.0075,Mid Cap,244
+hdfc_fc,2026-11-30,INE118H01025,Bombay Stock Exchange Limited (BSE),Capital Markets,domestic_equity,0.0075,Large Cap,74
+hdfc_fc,2026-11-30,INE216A01030,Britannia Industries Ltd.,Food Products,domestic_equity,0.0074,Large Cap,71
+hdfc_fc,2026-11-30,INE665L01035,Varroc Engineering Limited,Auto Components,domestic_equity,0.0074,Small Cap,606
+hdfc_fc,2026-11-30,INE263A01024,Bharat Electronics Ltd.,Aerospace & Defense,domestic_equity,0.0068000000000000005,Large Cap,25
+hdfc_fc,2026-11-30,INE081A01020,Tata Steel Ltd.,Ferrous Metals,domestic_equity,0.0068000000000000005,Large Cap,36
+hdfc_fc,2026-11-30,INE854D01024,United Spirits Limited,Beverages,domestic_equity,0.0068000000000000005,Mid Cap,113
+hdfc_fc,2026-11-30,INE388Y01029,Fsn Ecommerce Ventures Limited (Nykaa),Retailing,domestic_equity,0.0066,Mid Cap,141
+hdfc_fc,2026-11-30,INE600L01024,Dr. Lal Path Labs Ltd,Healthcare Services,domestic_equity,0.0062,Small Cap,309
+hdfc_fc,2026-11-30,INE0CZ201020,Anthem Biosciences Limited,Pharmaceuticals & Biotechnology,domestic_equity,0.006,Mid Cap,226
+hdfc_fc,2026-11-30,INE794A01010,Neuland Laboratories Limited,Pharmaceuticals & Biotechnology,domestic_equity,0.0059,Small Cap,356
+hdfc_fc,2026-11-30,INE00LO01017,Craftsman Automation Ltd,Auto Components,domestic_equity,0.0058,Small Cap,354
+hdfc_fc,2026-11-30,INE093A01041,Hexaware Technologies Ltd.,IT - Software,domestic_equity,0.005600000000000001,Small Cap,254
+hdfc_fc,2026-11-30,INE622W01025,ACME Solar Holdings Limited,Power,domestic_equity,0.0054,Small Cap,394
+hdfc_fc,2026-11-30,INE880J01026,JSW Infrastructure Limited,Transport Infrastructure,domestic_equity,0.0053,Mid Cap,184
+hdfc_fc,2026-11-30,INE118D01016,Nuvoco Vistas Corporation Ltd.,Cement & Cement Products,domestic_equity,0.0052,Small Cap,513
+hdfc_fc,2026-11-30,INE811K01011,Prestige Estates Projects Ltd.,Realty,domestic_equity,0.0051,Mid Cap,175
+hdfc_fc,2026-11-30,INE220B01022,Kalpataru Projects International Ltd,Construction,domestic_equity,0.0049,Small Cap,341
+hdfc_fc,2026-11-30,INE01EA01019,Vishal Mega Mart Limited,Retailing,domestic_equity,0.004699999999999999,Mid Cap,189
+hdfc_fc,2026-11-30,INE298J01013,Nippon Life India Asset Management Limited,Capital Markets,domestic_equity,0.0046,Mid Cap,172
+hdfc_fc,2026-11-30,INE176B01034,Havells India Ltd.,Consumer Durables,domestic_equity,0.0044,Mid Cap,132
+hdfc_fc,2026-11-30,INE423A01024,ADANI ENTERPRISES LIMTIED,Metals & Minerals Trading,domestic_equity,0.0043,Large Cap,28
+hdfc_fc,2026-11-30,INE02ZQ01018,CORONA REMEDIES LIMITED,Pharmaceuticals & Biotechnology,domestic_equity,0.0043,Small Cap,566
+hdfc_fc,2026-11-30,INE474Q01031,Global Health Limited,Healthcare Services,domestic_equity,0.0042,Small Cap,262
+hdfc_fc,2026-11-30,INE346A01027,ICICI PRUDENTIAL ASSET MANAGEMENT COMPANY LIMITED,Capital Markets,domestic_equity,0.0040999999999999995,Large Cap,55
+hdfc_fc,2026-11-30,INE117A01022,ABB India Ltd.,Electrical Equipment,domestic_equity,0.0039000000000000003,Large Cap,76
+hdfc_fc,2026-11-30,INE208A01029,Ashok Leyland Ltd,"Agricultural, Commercial & Construction Vehicles",domestic_equity,0.0039000000000000003,Mid Cap,107
+hdfc_fc,2026-11-30,INE0LEZ01016,Ather Energy Limited,Automobiles,domestic_equity,0.0037,Small Cap,260
+hdfc_fc,2026-11-30,INE640G01020,SBI Funds Management Limited,Capital Markets,domestic_equity,0.0037,Unclassified,
+hdfc_fc,2026-11-30,INE806T01020,SAPPHIRE FOODS INDIA LIMITED,Leisure Services,domestic_equity,0.0033,Small Cap,720
+hdfc_fc,2026-11-30,INE536H01010,CIE Automotive India Ltd,Auto Components,domestic_equity,0.0031,Small Cap,383
+hdfc_fc,2026-11-30,INE094A01015,Hindustan Petroleum Corp. Ltd.,Petroleum Products,domestic_equity,0.0031,Mid Cap,126
+hdfc_fc,2026-11-30,INE112L01020,Metropolis Healthcare Ltd.,Healthcare Services,domestic_equity,0.0031,Small Cap,557
+hdfc_fc,2026-11-30,INE570L01029,Sai Life Sciences Limited,Pharmaceuticals & Biotechnology,domestic_equity,0.003,Small Cap,329
+hdfc_fc,2026-11-30,INE298A01020,Cummins India Ltd.,Industrial Products,domestic_equity,0.0029,Large Cap,72
+hdfc_fc,2026-11-30,INE356A01018,MphasiS Limited.,IT - Software,domestic_equity,0.0029,Mid Cap,206
+hdfc_fc,2026-11-30,INE935N01020,Dixon Technologies (India) Ltd.,Consumer Durables,domestic_equity,0.0028000000000000004,Mid Cap,159
+hdfc_fc,2026-11-30,INE869T01028,Molbio Diagnostics Limited,Healthcare Equipment & Supplies,domestic_equity,0.0027,Unclassified,
+hdfc_fc,2026-11-30,INE073K01018,Sona Blw Precision Forgings,Auto Components,domestic_equity,0.0027,Mid Cap,248
+hdfc_fc,2026-11-30,INE331A01037,The Ramco Cements Ltd.,Cement & Cement Products,domestic_equity,0.0026,Small Cap,316
+hdfc_fc,2026-11-30,INE299U01018,Crompton Greaves Consumer Elec. Ltd.,Consumer Durables,domestic_equity,0.0024,Small Cap,392
+hdfc_fc,2026-11-30,INE528L01027,EAAA India Alternatives Limited,Capital Markets,domestic_equity,0.0024,Unclassified,
+hdfc_fc,2026-11-30,INE07T201019,Restaurant Brands Asia Limited,Leisure Services,domestic_equity,0.0023,Small Cap,874
+hdfc_fc,2026-11-30,INE042A01014,ESCORTS KUBOTA LIMITED,"Agricultural, Commercial & Construction Vehicles",domestic_equity,0.0022,Mid Cap,238
+hdfc_fc,2026-11-30,INE506V01022,Rubicon Research Limited,Pharmaceuticals & Biotechnology,domestic_equity,0.0022,Small Cap,429
+hdfc_fc,2026-11-30,INE376G01013,Biocon Ltd.,Pharmaceuticals & Biotechnology,domestic_equity,0.0021,Mid Cap,173
+hdfc_fc,2026-11-30,INE786A01032,JK Lakshmi Cement Ltd,Cement & Cement Products,domestic_equity,0.0021,Small Cap,618
+hdfc_fc,2026-11-30,INE989C01038,Diamond Power Infrastructure Limited,Electrical Equipment,domestic_equity,0.002,Small Cap,622
+hdfc_fc,2026-11-30,INE372A01015,Apar Industries Limited,Electrical Equipment,domestic_equity,0.0019,Mid Cap,209
+hdfc_fc,2026-11-30,INE00H001014,Swiggy Limited,Retailing,domestic_equity,0.0016,Mid Cap,133
+hdfc_fc,2026-11-30,INE0BJO01010,JIO PLATFORMS LIMITED,Telecom - Services,domestic_equity,0.0015,Unclassified,
+hdfc_fc,2026-11-30,INE745G01043,Multi Commodity Exchange of India L,Capital Markets,domestic_equity,0.0014000000000000002,Mid Cap,157
+hdfc_fc,2026-11-30,INE07Y701011,Hitachi Energy India Ltd.,Electrical Equipment,domestic_equity,0.0013,Large Cap,85
+hdfc_fc,2026-11-30,INE19RI01016,TENNECO CLEAN AIR INDIA LIMITED,Auto Components,domestic_equity,0.0011,Small Cap,319
+hdfc_fc,2026-11-30,INE009A01021,Infosys Limited,IT - Software,domestic_equity,0.0006,Large Cap,9
+hdfc_fc,2026-11-30,INE03K401026,Mahanadi Coalfields Limited,Consumable Fuels,domestic_equity,0.0005,Unclassified,
+hdfc_fc,2026-11-30,INE0VDM01015,Meesho Limited,Retailing,domestic_equity,0.0003,Mid Cap,139
+hdfc_fc,2026-11-30,INE089A01031,Dr Reddys Laboratories Ltd.,Pharmaceuticals & Biotechnology,domestic_equity,0.0001,Mid Cap,104
+hdfc_fc,2026-11-30,INE976I01016,Tata Capital Ltd.,Finance,domestic_equity,0.0001,Large Cap,64
+hdfc_fc,2026-11-30,INE0NDH25011,Nexus Select Trust REIT,Realty,reit_invit,0.013999999999999999,Non-Equity,
+hdfc_fc,2026-11-30,INE041025011,Embassy Office Parks REIT,Realty,reit_invit,0.0048,Non-Equity,
+hdfc_fc,2026-11-30,IN0020220037,7.38% GOI MAT 200627,Sovereign,debt,0.0023,Non-Equity,
+hdfc_fc,2026-11-30,IN0020230135,7.32% GOI MAT 131130,Sovereign,debt,0.0009,Non-Equity,
+hdfc_fc,2026-11-30,IN0020230101,7.37% GOI MAT 231028,Sovereign,debt,0.0008,Non-Equity,
+hdfc_fc,2026-11-30,,TREPS - Tri-party Repo,,cash,0.0152,Non-Equity,
+hdfc_fc,2026-11-30,,Net Current Assets,,cash,-0.0011,Non-Equity,
+hdfc_mc,2026-11-30,INE171A01029,The Federal Bank Ltd.,Banks,domestic_equity,0.043899999999999995,Mid Cap,150
+hdfc_mc,2026-11-30,INE949L01017,Au Small Finance Bank Ltd.,Banks,domestic_equity,0.037599999999999995,Mid Cap,145
+hdfc_mc,2026-11-30,INE180A01020,Max Financial Services Ltd.,Insurance,domestic_equity,0.034,Mid Cap,180
+hdfc_mc,2026-11-30,INE935A01035,Glenmark Pharmaceuticals Ltd.,Pharmaceuticals & Biotechnology,domestic_equity,0.0339,Mid Cap,176
+hdfc_mc,2026-11-30,INE562A01011,Indian Bank,Banks,domestic_equity,0.0322,Large Cap,89
+hdfc_mc,2026-11-30,INE787D01026,Balkrishna Industries Ltd.,Auto Components,domestic_equity,0.0316,Mid Cap,210
+hdfc_mc,2026-11-30,INE591G01025,Coforge Limited,IT - Software,domestic_equity,0.029900000000000003,Mid Cap,200
+hdfc_mc,2026-11-30,INE571A01038,Ipca Laboratories Ltd.,Pharmaceuticals & Biotechnology,domestic_equity,0.028999999999999998,Mid Cap,229
+hdfc_mc,2026-11-30,INE196A01026,Marico Ltd.,Agricultural Food & Other Products,domestic_equity,0.026600000000000002,Mid Cap,110
+hdfc_mc,2026-11-30,INE061F01013,Fortis Healthcare Limited,Healthcare Services,domestic_equity,0.0242,Mid Cap,156
+hdfc_mc,2026-11-30,INE406A01037,Aurobindo Pharma Ltd.,Pharmaceuticals & Biotechnology,domestic_equity,0.0226,Mid Cap,138
+hdfc_mc,2026-11-30,INE094A01015,Hindustan Petroleum Corp. Ltd.,Petroleum Products,domestic_equity,0.021400000000000002,Mid Cap,126
+hdfc_mc,2026-11-30,INE01EA01019,Vishal Mega Mart Limited,Retailing,domestic_equity,0.021,Mid Cap,189
+hdfc_mc,2026-11-30,INE854D01024,United Spirits Limited,Beverages,domestic_equity,0.0207,Mid Cap,113
+hdfc_mc,2026-11-30,INE262H01021,Persistent Systems Limited,IT - Software,domestic_equity,0.0202,Mid Cap,129
+hdfc_mc,2026-11-30,INE540L01014,Alkem Laboratories Ltd.,Pharmaceuticals & Biotechnology,domestic_equity,0.0192,Mid Cap,164
+hdfc_mc,2026-11-30,INE068V01023,Gland Pharma Ltd.,Pharmaceuticals & Biotechnology,domestic_equity,0.0192,Small Cap,261
+hdfc_mc,2026-11-30,INE356A01018,MphasiS Limited.,IT - Software,domestic_equity,0.0187,Mid Cap,206
+hdfc_mc,2026-11-30,INE016A01026,Dabur India Ltd.,Personal Products,domestic_equity,0.018600000000000002,Mid Cap,130
+hdfc_mc,2026-11-30,INE774D01024,Mahindra & Mahindra Financial Services Ltd.,Finance,domestic_equity,0.018500000000000003,Mid Cap,203
+hdfc_mc,2026-11-30,INE151A01013,Tata Communications Limited,Telecom - Services,domestic_equity,0.0178,Mid Cap,201
+hdfc_mc,2026-11-30,INE692A01016,Union Bank of India,Banks,domestic_equity,0.0175,Large Cap,75
+hdfc_mc,2026-11-30,INE438A01022,Apollo Tyres Ltd.,Auto Components,domestic_equity,0.016200000000000003,Small Cap,281
+hdfc_mc,2026-11-30,INE749A01030,Jindal Steel Limited.,Ferrous Metals,domestic_equity,0.015300000000000001,Large Cap,87
+hdfc_mc,2026-11-30,INE298A01020,Cummins India Ltd.,Industrial Products,domestic_equity,0.0152,Large Cap,72
+hdfc_mc,2026-11-30,INE323A01026,Bosch Limited,Auto Components,domestic_equity,0.0151,Mid Cap,101
+hdfc_mc,2026-11-30,INE758T01015,Eternal Limited,Retailing,domestic_equity,0.0149,Large Cap,37
+hdfc_mc,2026-11-30,INE169A01031,Coromandel International Limited,Fertilizers & Agrochemicals,domestic_equity,0.0144,Mid Cap,174
+hdfc_mc,2026-11-30,INE102D01028,Godrej Consumer Products Ltd.,Personal Products,domestic_equity,0.013600000000000001,Large Cap,93
+hdfc_mc,2026-11-30,INE148O01028,Delhivery Limited,Transport Services,domestic_equity,0.013300000000000001,Small Cap,253
+hdfc_mc,2026-11-30,INE036D01028,Karur Vysya Bank Ltd.,Banks,domestic_equity,0.0125,Small Cap,279
+hdfc_mc,2026-11-30,INE095A01012,Indusind Bank Ltd.,Banks,domestic_equity,0.011899999999999999,Mid Cap,152
+hdfc_mc,2026-11-30,INE053A01029,Indian Hotels Company Ltd.,Leisure Services,domestic_equity,0.0115,Mid Cap,115
+hdfc_mc,2026-11-30,INE914M01019,Aster DM Quality Care Limited,Healthcare Services,domestic_equity,0.0113,Mid Cap,244
+hdfc_mc,2026-11-30,INE417T01026,PB Fintech Limited,Financial Technology (Fintech),domestic_equity,0.0108,Mid Cap,144
+hdfc_mc,2026-11-30,INE575P01011,Star Health and Allied Insurance Company Ltd,Insurance,domestic_equity,0.0108,Small Cap,273
+hdfc_mc,2026-11-30,INE465A01025,Bharat Forge Ltd.,Auto Components,domestic_equity,0.010700000000000001,Mid Cap,127
+hdfc_mc,2026-11-30,INE212H01026,AIA Engineering Ltd.,Industrial Products,domestic_equity,0.0104,Mid Cap,233
+hdfc_mc,2026-11-30,INE093A01041,Hexaware Technologies Ltd.,IT - Software,domestic_equity,0.0098,Small Cap,254
+hdfc_mc,2026-11-30,INE176B01034,Havells India Ltd.,Consumer Durables,domestic_equity,0.0097,Mid Cap,132
+hdfc_mc,2026-11-30,INE765G01017,ICICI Lombard General Insurance Co,Insurance,domestic_equity,0.0097,Mid Cap,122
+hdfc_mc,2026-11-30,INE298J01013,Nippon Life India Asset Management Limited,Capital Markets,domestic_equity,0.009000000000000001,Mid Cap,172
+hdfc_mc,2026-11-30,INE073K01018,Sona Blw Precision Forgings,Auto Components,domestic_equity,0.0084,Mid Cap,248
+hdfc_mc,2026-11-30,INE891D01026,Redington Ltd.,Commercial Services & Supplies,domestic_equity,0.008199999999999999,Small Cap,355
+hdfc_mc,2026-11-30,INE347G01014,Petronet LNG Ltd.,Gas,domestic_equity,0.0075,Mid Cap,214
+hdfc_mc,2026-11-30,INE491A01021,City Union Bank Ltd.,Banks,domestic_equity,0.006999999999999999,Small Cap,348
+hdfc_mc,2026-11-30,INE042A01014,ESCORTS KUBOTA LIMITED,"Agricultural, Commercial & Construction Vehicles",domestic_equity,0.006999999999999999,Mid Cap,238
+hdfc_mc,2026-11-30,INE203G01027,Indraprastha Gas Ltd.,Gas,domestic_equity,0.0069,Small Cap,317
+hdfc_mc,2026-11-30,INE387A01021,Sundram Fasteners Ltd.,Auto Components,domestic_equity,0.0066,Small Cap,366
+hdfc_mc,2026-11-30,INE09N301011,GUJARAT FLUOROCHEMICALS LIMITED,Chemicals & Petrochemicals,domestic_equity,0.0062,Mid Cap,230
+hdfc_mc,2026-11-30,INE935N01020,Dixon Technologies (India) Ltd.,Consumer Durables,domestic_equity,0.0060999999999999995,Mid Cap,159
+hdfc_mc,2026-11-30,INE325A01013,Timken India Ltd.,Industrial Products,domestic_equity,0.005699999999999999,Small Cap,305
+hdfc_mc,2026-11-30,INE974X01010,Tube Investments of India Ltd.,Auto Components,domestic_equity,0.005600000000000001,Mid Cap,193
+hdfc_mc,2026-11-30,INE299U01018,Crompton Greaves Consumer Elec. Ltd.,Consumer Durables,domestic_equity,0.0055000000000000005,Small Cap,392
+hdfc_mc,2026-11-30,INE012A01025,ACC Ltd.,Cement & Cement Products,domestic_equity,0.0054,Small Cap,282
+hdfc_mc,2026-11-30,INE2J8701016,SKF India (Industrial) Limited,Industrial Products,domestic_equity,0.0054,Small Cap,509
+hdfc_mc,2026-11-30,INE195A01028,Supreme Industries Ltd.,Industrial Products,domestic_equity,0.0051,Mid Cap,202
+hdfc_mc,2026-11-30,INE034A01011,Arvind Limited,Textiles & Apparels,domestic_equity,0.0039000000000000003,Small Cap,547
+hdfc_mc,2026-11-30,INE769A01020,Aarti Industries Ltd.,Chemicals & Petrochemicals,domestic_equity,0.0031,Small Cap,405
+hdfc_mc,2026-11-30,INE640A01023,SKF India Ltd.,Auto Components,domestic_equity,0.0031,Small Cap,613
+hdfc_mc,2026-11-30,INE881D01027,Oracle Financial Ser Software Ltd.,IT - Software,domestic_equity,0.003,Mid Cap,148
+hdfc_mc,2026-11-30,INE149A01033,Cholamandalam Financial Holdings Ltd.,Finance,domestic_equity,0.0029,Small Cap,264
+hdfc_mc,2026-11-30,INE536H01010,CIE Automotive India Ltd,Auto Components,domestic_equity,0.0026,Small Cap,383
+hdfc_mc,2026-11-30,INE825A01020,Vardhman Textiles Ltd.,Textiles & Apparels,domestic_equity,0.0024,Small Cap,409
+hdfc_mc,2026-11-30,INE386A01023,Vesuvius India Ltd.,Industrial Products,domestic_equity,0.0024,Small Cap,568
+hdfc_mc,2026-11-30,INE389H01022,KEC International Ltd.,Construction,domestic_equity,0.0022,Small Cap,416
+hdfc_mc,2026-11-30,INE343G01021,Bharti Hexacom Limited,Telecom - Services,domestic_equity,0.0019,Mid Cap,136
+hdfc_mc,2026-11-30,INE259A01022,Colgate-Palmolive ( I ) Ltd.,Personal Products,domestic_equity,0.0019,Mid Cap,185
+hdfc_mc,2026-11-30,INE225D01027,Symphony Ltd.,Consumer Durables,domestic_equity,0.0018,Small Cap,747
+hdfc_mc,2026-11-30,INE324D01010,LG Electronics India Limited,Consumer Durables,domestic_equity,0.0016,Mid Cap,108
+hdfc_mc,2026-11-30,INE128S01021,Five-Star Business Finance Limited,Finance,domestic_equity,0.0015,Small Cap,470
+hdfc_mc,2026-11-30,INE060A01024,Navneet Education Ltd.,Household Products,domestic_equity,0.0014000000000000002,Small Cap,955
+hdfc_mc,2026-11-30,INE461C01038,Greenply Industries Ltd.,Consumer Durables,domestic_equity,0.0013,Small Cap,973
+hdfc_mc,2026-11-30,INE0HOQ01053,Billionbrains Garage Ventures Limited (Groww),Capital Markets,domestic_equity,0.0012,Large Cap,95
+hdfc_mc,2026-11-30,INE435G01025,Dhanuka Agritech Ltd.,Fertilizers & Agrochemicals,domestic_equity,0.0009,Small Cap,798
+hdfc_mc,2026-11-30,INE199G01027,Jagran Prakashan Ltd.,Media,domestic_equity,0.0001,Small Cap,1300
+hdfc_mc,2026-11-30,,TREPS - Tri-party Repo,,cash,0.0604,Non-Equity,
+hdfc_mc,2026-11-30,,Net Current Assets,,cash,-0.0006,Non-Equity,
+nippon_mc,2026-11-30,INE745G01043,Multi Commodity Exchange of India Limited,Capital Markets,domestic_equity,0.0373,Mid Cap,157
+nippon_mc,2026-11-30,INE171A01029,The Federal Bank Limited,Banks,domestic_equity,0.0288,Mid Cap,150
+nippon_mc,2026-11-30,INE118H01025,BSE Limited,Capital Markets,domestic_equity,0.0271,Large Cap,74
+nippon_mc,2026-11-30,INE758T01015,Eternal Limited,Retailing,domestic_equity,0.027,Large Cap,37
+nippon_mc,2026-11-30,INE949L01017,AU Small Finance Bank Limited,Banks,domestic_equity,0.0268,Mid Cap,145
+nippon_mc,2026-11-30,INE061F01013,Fortis Healthcare Limited,Healthcare Services,domestic_equity,0.0265,Mid Cap,156
+nippon_mc,2026-11-30,INE982J01020,One 97 Communications Limited,Financial Technology (Fintech),domestic_equity,0.0254,Mid Cap,146
+nippon_mc,2026-11-30,INE663F01032,Info Edge (India) Limited,Retailing,domestic_equity,0.0247,Mid Cap,154
+nippon_mc,2026-11-30,INE765G01017,ICICI Lombard General Insurance Company Limited,Insurance,domestic_equity,0.021,Mid Cap,122
+nippon_mc,2026-11-30,INE020B01018,REC Limited,Finance,domestic_equity,0.0202,Mid Cap,117
+nippon_mc,2026-11-30,INE200A01026,GE Vernova T&D India Limited,Electrical Equipment,domestic_equity,0.0198,Mid Cap,109
+nippon_mc,2026-11-30,INE634S01028,Mankind Pharma Limited,Pharmaceuticals & Biotechnology,domestic_equity,0.0198,Mid Cap,119
+nippon_mc,2026-11-30,INE262H01021,Persistent Systems Limited,IT - Software,domestic_equity,0.0197,Mid Cap,129
+nippon_mc,2026-11-30,INE200M01039,Varun Beverages Limited,Beverages,domestic_equity,0.0184,Large Cap,52
+nippon_mc,2026-11-30,INE068V01023,Gland Pharma Limited,Pharmaceuticals & Biotechnology,domestic_equity,0.018,Small Cap,261
+nippon_mc,2026-11-30,INE465A01025,Bharat Forge Limited,Auto Components,domestic_equity,0.0174,Mid Cap,127
+nippon_mc,2026-11-30,INE027H01010,Max Healthcare Institute Limited,Healthcare Services,domestic_equity,0.0171,Mid Cap,111
+nippon_mc,2026-11-30,INE775A01035,Samvardhana Motherson International Limited,Auto Components,domestic_equity,0.0167,Large Cap,77
+nippon_mc,2026-11-30,INE226A01021,Voltas Limited,Consumer Durables,domestic_equity,0.0154,Mid Cap,204
+nippon_mc,2026-11-30,INE053A01029,The Indian Hotels Company Limited,Leisure Services,domestic_equity,0.0148,Mid Cap,115
+nippon_mc,2026-11-30,INE149A01033,Cholamandalam Financial Holdings Limited,Finance,domestic_equity,0.014,Small Cap,264
+nippon_mc,2026-11-30,INE090A01021,ICICI Bank Limited,Banks,domestic_equity,0.0139,Large Cap,5
+nippon_mc,2026-11-30,INE257A01026,Bharat Heavy Electricals Limited,Electrical Equipment,domestic_equity,0.0137,Large Cap,98
+nippon_mc,2026-11-30,INE070A01015,Shree Cement Limited,Cement & Cement Products,domestic_equity,0.0131,Mid Cap,120
+nippon_mc,2026-11-30,INE540L01014,Alkem Laboratories Limited,Pharmaceuticals & Biotechnology,domestic_equity,0.0131,Mid Cap,164
+nippon_mc,2026-11-30,INE811K01011,Prestige Estates Projects Limited,Realty,domestic_equity,0.0131,Mid Cap,175
+nippon_mc,2026-11-30,INE040A01034,HDFC Bank Limited,Banks,domestic_equity,0.013,Large Cap,2
+nippon_mc,2026-11-30,INE180A01020,Max Financial Services Limited,Insurance,domestic_equity,0.013,Mid Cap,180
+nippon_mc,2026-11-30,INE974X01010,Tube Investments of India Limited,Auto Components,domestic_equity,0.0127,Mid Cap,193
+nippon_mc,2026-11-30,INE121J01017,Indus Towers Limited,Telecom - Services,domestic_equity,0.0127,Large Cap,92
+nippon_mc,2026-11-30,INE0ONG01011,NTPC Green Energy Limited,Power,domestic_equity,0.0119,Mid Cap,131
+nippon_mc,2026-11-30,INE134E01011,Power Finance Corporation Limited,Finance,domestic_equity,0.0116,Large Cap,68
+nippon_mc,2026-11-30,INE388Y01029,FSN E-Commerce Ventures Limited,Retailing,domestic_equity,0.0113,Mid Cap,141
+nippon_mc,2026-11-30,INE562A01011,Indian Bank,Banks,domestic_equity,0.0109,Large Cap,89
+nippon_mc,2026-11-30,INE208A01029,Ashok Leyland Limited,"Agricultural, Commercial & Construction Vehicles",domestic_equity,0.0105,Mid Cap,107
+nippon_mc,2026-11-30,INE732I01021,Angel One Limited,Capital Markets,domestic_equity,0.0104,Small Cap,299
+nippon_mc,2026-11-30,INE935N01020,Dixon Technologies (India) Limited,Consumer Durables,domestic_equity,0.0102,Mid Cap,159
+nippon_mc,2026-11-30,INE571A01038,IPCA Laboratories Limited,Pharmaceuticals & Biotechnology,domestic_equity,0.0101,Mid Cap,229
+nippon_mc,2026-11-30,INE195A01028,Supreme Industries Limited,Industrial Products,domestic_equity,0.01,Mid Cap,202
+nippon_mc,2026-11-30,INE849A01020,Trent Limited,Retailing,domestic_equity,0.0099,Large Cap,60
+nippon_mc,2026-11-30,INE944F01028,Radico Khaitan Limited,Beverages,domestic_equity,0.0097,Mid Cap,218
+nippon_mc,2026-11-30,INE298A01020,Cummins India Limited,Industrial Products,domestic_equity,0.0095,Large Cap,72
+nippon_mc,2026-11-30,INE797F01020,Jubilant Foodworks Limited,Leisure Services,domestic_equity,0.0089,Small Cap,258
+nippon_mc,2026-11-30,INE787D01026,Balkrishna Industries Limited,Auto Components,domestic_equity,0.0088,Mid Cap,210
+nippon_mc,2026-11-30,INE733E01010,NTPC Limited,Power,domestic_equity,0.0087,Large Cap,20
+nippon_mc,2026-11-30,INE342J01019,ZF Commercial Vehicle Control Systems India Limited,Auto Components,domestic_equity,0.0086,Small Cap,283
+nippon_mc,2026-11-30,INE702C01027,APL Apollo Tubes Limited,Industrial Products,domestic_equity,0.0086,Mid Cap,190
+nippon_mc,2026-11-30,INE326A01037,Lupin Limited,Pharmaceuticals & Biotechnology,domestic_equity,0.0086,Mid Cap,105
+nippon_mc,2026-11-30,INE976G01028,RBL Bank Limited,Banks,domestic_equity,0.0081,Small Cap,346
+nippon_mc,2026-11-30,INE00H001014,Swiggy Limited,Retailing,domestic_equity,0.008,Mid Cap,133
+nippon_mc,2026-11-30,INE660A01013,Sundaram Finance Limited,Finance,domestic_equity,0.0078,Mid Cap,192
+nippon_mc,2026-11-30,INE067A01029,CG Power and Industrial Solutions Limited,Electrical Equipment,domestic_equity,0.0077,Large Cap,88
+nippon_mc,2026-11-30,INE589A01014,NLC India Limited,Power,domestic_equity,0.0077,Mid Cap,223
+nippon_mc,2026-11-30,INE263A01024,Bharat Electronics Limited,Aerospace & Defense,domestic_equity,0.0076,Large Cap,25
+nippon_mc,2026-11-30,INE813H01021,Torrent Power Limited,Power,domestic_equity,0.0076,Mid Cap,143
+nippon_mc,2026-11-30,INE761H01022,Page Industries Limited,Textiles & Apparels,domestic_equity,0.0074,Mid Cap,227
+nippon_mc,2026-11-30,INE756I01012,HDB Financial Services Limited,Finance,domestic_equity,0.0071,Mid Cap,182
+nippon_mc,2026-11-30,INE01EA01019,Vishal Mega Mart Limited,Retailing,domestic_equity,0.0065,Mid Cap,189
+nippon_mc,2026-11-30,INE913H01037,Endurance Technologies Limited,Auto Components,domestic_equity,0.0063,Mid Cap,243
+nippon_mc,2026-11-30,INE774D01024,Mahindra & Mahindra Financial Services Limited,Finance,domestic_equity,0.0062,Mid Cap,203
+nippon_mc,2026-11-30,INE513A01022,Schaeffler India Limited,Auto Components,domestic_equity,0.0061,Mid Cap,168
+nippon_mc,2026-11-30,INE686F01025,United Breweries Limited,Beverages,domestic_equity,0.0059,Mid Cap,228
+nippon_mc,2026-11-30,INE472A01039,Blue Star Limited,Consumer Durables,domestic_equity,0.0059,Mid Cap,237
+nippon_mc,2026-11-30,INE120A01034,Carborundum Universal Limited,Industrial Products,domestic_equity,0.0059,Small Cap,382
+nippon_mc,2026-11-30,INE324D01010,LG Electronics India Ltd,Consumer Durables,domestic_equity,0.0057,Mid Cap,108
+nippon_mc,2026-11-30,INE09N301011,Gujarat Fluorochemicals Limited,Chemicals & Petrochemicals,domestic_equity,0.0055,Mid Cap,230
+nippon_mc,2026-11-30,INE066F01020,Hindustan Aeronautics Limited,Aerospace & Defense,domestic_equity,0.0054,Large Cap,29
+nippon_mc,2026-11-30,INE356A01018,Mphasis Limited,IT - Software,domestic_equity,0.0053,Mid Cap,206
+nippon_mc,2026-11-30,INE00R701025,Dalmia Bharat Limited,Cement & Cement Products,domestic_equity,0.0048,Mid Cap,239
+nippon_mc,2026-11-30,INE006I01046,Astral Limited,Industrial Products,domestic_equity,0.0047,Mid Cap,217
+nippon_mc,2026-11-30,INE377Y01014,Bajaj Housing Finance Limited,Finance,domestic_equity,0.0046,Mid Cap,147
+nippon_mc,2026-11-30,INE00F201020,Prudent Corporate Advisory Services Limited,Capital Markets,domestic_equity,0.0045,Small Cap,535
+nippon_mc,2026-11-30,INE169A01031,Coromandel International Limited,Fertilizers & Agrochemicals,domestic_equity,0.0045,Mid Cap,174
+nippon_mc,2026-11-30,INE084A01016,Bank of India,Banks,domestic_equity,0.0044,Mid Cap,155
+nippon_mc,2026-11-30,INE259A01022,Colgate Palmolive (India) Limited,Personal Products,domestic_equity,0.0044,Mid Cap,185
+nippon_mc,2026-11-30,INE202B01038,Piramal Finance Limited,Finance,domestic_equity,0.0043,Mid Cap,216
+nippon_mc,2026-11-30,INE692A01016,Union Bank of India,Banks,domestic_equity,0.0042,Large Cap,75
+nippon_mc,2026-11-30,INE372A01015,Apar Industries Limited,Electrical Equipment,domestic_equity,0.0042,Mid Cap,209
+nippon_mc,2026-11-30,INE872J01023,Devyani International Limited,Leisure Services,domestic_equity,0.0042,Small Cap,438
+nippon_mc,2026-11-30,INE111A01025,Container Corporation of India Limited,Transport Services,domestic_equity,0.0041,Mid Cap,234
+nippon_mc,2026-11-30,INE387A01021,Sundram Fasteners Limited,Auto Components,domestic_equity,0.0039,Small Cap,366
+nippon_mc,2026-11-30,INE127D01025,HDFC Asset Management Company Limited,Capital Markets,domestic_equity,0.0039,Large Cap,96
+nippon_mc,2026-11-30,INE470A01017,3M India Limited,Diversified,domestic_equity,0.0039,Mid Cap,232
+nippon_mc,2026-11-30,INE864I01014,MTAR Technologies Limited,Electrical Equipment,domestic_equity,0.0038,Small Cap,423
+nippon_mc,2026-11-30,INE325A01013,Timken India Limited,Industrial Products,domestic_equity,0.0037,Small Cap,305
+nippon_mc,2026-11-30,INE844O01030,Gujarat Energy Ltd,Gas,domestic_equity,0.0035,Small Cap,278
+nippon_mc,2026-11-30,INE0UOS01011,Sanofi Consumer Healthcare India Limited,Pharmaceuticals & Biotechnology,domestic_equity,0.0035,Small Cap,551
+nippon_mc,2026-11-30,INE094A01015,Hindustan Petroleum Corporation Limited,Petroleum Products,domestic_equity,0.0034,Mid Cap,126
+nippon_mc,2026-11-30,INE379A01028,ITC Hotels Limited,Leisure Services,domestic_equity,0.0033,Mid Cap,245
+nippon_mc,2026-11-30,INE823G01014,JK Cement Limited,Cement & Cement Products,domestic_equity,0.0031,Mid Cap,215
+nippon_mc,2026-11-30,INE584A01023,NMDC Limited,Minerals & Mining,domestic_equity,0.0029,Mid Cap,142
+nippon_mc,2026-11-30,INE159A01016,GlaxoSmithKline Pharmaceuticals Limited,Pharmaceuticals & Biotechnology,domestic_equity,0.0029,Mid Cap,221
+nippon_mc,2026-11-30,INE07T201019,Restaurant Brands Asia Limited,Leisure Services,domestic_equity,0.0025,Small Cap,874
+nippon_mc,2026-11-30,INE299U01018,Crompton Greaves Consumer Electricals Limited,Consumer Durables,domestic_equity,0.0023,Small Cap,392
+nippon_mc,2026-11-30,INE176A01028,Bata India Limited,Consumer Durables,domestic_equity,0.0022,Small Cap,570
+nippon_mc,2026-11-30,INE987B01026,Natco Pharma Limited,Pharmaceuticals & Biotechnology,domestic_equity,0.0022,Small Cap,380
+nippon_mc,2026-11-30,INE288B01029,Deepak Nitrite Limited,Chemicals & Petrochemicals,domestic_equity,0.0019,Small Cap,325
+nippon_mc,2026-11-30,INE151A01013,Tata Communications Limited,Telecom - Services,domestic_equity,0.0019,Mid Cap,201
+nippon_mc,2026-11-30,INE058A01010,Sanofi India Limited,Pharmaceuticals & Biotechnology,domestic_equity,0.0011,Small Cap,614
+nippon_mc,2026-11-30,INE671B01034,Globsyn Technologies Limited**,IT - Services,domestic_equity,0.0,Unclassified,
+nippon_mc,2026-11-30,,Triparty Repo,,cash,0.0053,Non-Equity,
+nippon_mc,2026-11-30,,Cash Margin - CCIL,,cash,3.272205795979453e-05,Non-Equity,
+nippon_mc,2026-11-30,,Net Current Assets,,cash,-0.0002,Non-Equity,
+nippon_sc,2026-11-30,INE256D01014,Genus Prime Infra Limited,Chemicals & Petrochemicals,domestic_equity,2.6391639432915568e-05,Small Cap,3644
+nippon_sc,2026-11-30,INE040A01034,HDFC Bank Limited,Banks,domestic_equity,0.0238,Large Cap,2
+nippon_sc,2026-11-30,INE257A01026,Bharat Heavy Electricals Limited,Electrical Equipment,domestic_equity,0.0182,Large Cap,98
+nippon_sc,2026-11-30,INE03K401026,Mahanadi Coalfields Limited,Consumable Fuels,domestic_equity,0.0158,Unclassified,
+nippon_sc,2026-11-30,INE570L01029,Sai Life Sciences Limited,Pharmaceuticals & Biotechnology,domestic_equity,0.0145,Small Cap,329
+nippon_sc,2026-11-30,INE745G01043,Multi Commodity Exchange of India Limited,Capital Markets,domestic_equity,0.0139,Mid Cap,157
+nippon_sc,2026-11-30,INE419M01035,TD Power Systems Limited,Electrical Equipment,domestic_equity,0.0137,Unclassified,
+nippon_sc,2026-11-30,INE036D01028,Karur Vysya Bank Limited,Banks,domestic_equity,0.0136,Small Cap,279
+nippon_sc,2026-11-30,INE372A01015,Apar Industries Limited,Electrical Equipment,domestic_equity,0.0135,Mid Cap,209
+nippon_sc,2026-11-30,INE622W01025,Acme Solar Holdings Ltd,Power,domestic_equity,0.0129,Small Cap,394
+nippon_sc,2026-11-30,INE030A01027,Hindustan Unilever Limited,Diversified FMCG,domestic_equity,0.0118,Large Cap,10
+nippon_sc,2026-11-30,INE237A01036,Kotak Mahindra Bank Limited,Banks,domestic_equity,0.0111,Large Cap,16
+nippon_sc,2026-11-30,INE692A01016,Union Bank of India,Banks,domestic_equity,0.0107,Large Cap,75
+nippon_sc,2026-11-30,INE387A01021,Sundram Fasteners Limited,Auto Components,domestic_equity,0.0103,Small Cap,366
+nippon_sc,2026-11-30,INE238A01034,Axis Bank Limited,Banks,domestic_equity,0.0101,Large Cap,15
+nippon_sc,2026-11-30,INE280B01018,Elantas Beck India Limited,Chemicals & Petrochemicals,domestic_equity,0.0101,Small Cap,663
+nippon_sc,2026-11-30,INE768C01028,Zydus Wellness Limited,Food Products,domestic_equity,0.0094,Small Cap,434
+nippon_sc,2026-11-30,INE0LCL01028,Avalon Technologies Limited,Electrical Equipment,domestic_equity,0.0093,Small Cap,639
+nippon_sc,2026-11-30,INE119A01028,Balrampur Chini Mills Limited,Agricultural Food & other Products,domestic_equity,0.009,Small Cap,567
+nippon_sc,2026-11-30,INE00LO01017,Craftsman Automation Limited,Auto Components,domestic_equity,0.0088,Small Cap,354
+nippon_sc,2026-11-30,INE548C01032,Emami Limited,Personal Products,domestic_equity,0.0088,Small Cap,349
+nippon_sc,2026-11-30,INE732A01036,Kirloskar Brothers Limited,Industrial Products,domestic_equity,0.0085,Small Cap,475
+nippon_sc,2026-11-30,INE914M01019,Aster DM Quality Care Limited,Healthcare Services,domestic_equity,0.0081,Mid Cap,244
+nippon_sc,2026-11-30,INE398R01022,Syngene International Limited,Healthcare Services,domestic_equity,0.008,Small Cap,359
+nippon_sc,2026-11-30,INE716A01013,Whirlpool of India Limited,Consumer Durables,domestic_equity,0.0079,Small Cap,529
+nippon_sc,2026-11-30,INE589A01014,NLC India Limited,Power,domestic_equity,0.0078,Mid Cap,223
+nippon_sc,2026-11-30,INE068V01023,Gland Pharma Limited,Pharmaceuticals & Biotechnology,domestic_equity,0.0077,Small Cap,261
+nippon_sc,2026-11-30,INE872H01027,Lumax Auto Technologies Limited,Auto Components,domestic_equity,0.0076,Small Cap,525
+nippon_sc,2026-11-30,INE540H01012,Voltamp Transformers Limited,Electrical Equipment,domestic_equity,0.0076,Small Cap,579
+nippon_sc,2026-11-30,INE439A01020,Asahi India Glass Limited,Auto Components,domestic_equity,0.0073,Small Cap,320
+nippon_sc,2026-11-30,INE974X01010,Tube Investments of India Limited,Auto Components,domestic_equity,0.0071,Mid Cap,193
+nippon_sc,2026-11-30,INE146L01010,Kirloskar Oil Engines Limited,Industrial Products,domestic_equity,0.0071,Small Cap,323
+nippon_sc,2026-11-30,INE031B01049,Ajanta Pharma Limited,Pharmaceuticals & Biotechnology,domestic_equity,0.0069,Mid Cap,236
+nippon_sc,2026-11-30,INE864I01014,MTAR Technologies Limited,Electrical Equipment,domestic_equity,0.0068,Small Cap,423
+nippon_sc,2026-11-30,INE944F01028,Radico Khaitan Limited,Beverages,domestic_equity,0.0067,Mid Cap,218
+nippon_sc,2026-11-30,INE572E01012,PNB Housing Finance Limited,Finance,domestic_equity,0.0067,Small Cap,313
+nippon_sc,2026-11-30,INE088F01024,Paradeep Phosphates Limited,Fertilizers & Agrochemicals,domestic_equity,0.0066,Small Cap,477
+nippon_sc,2026-11-30,INE825A01020,Vardhman Textiles Limited,Textiles & Apparels,domestic_equity,0.0066,Small Cap,409
+nippon_sc,2026-11-30,INE191H01014,PVR INOX Limited,Entertainment,domestic_equity,0.0065,Small Cap,569
+nippon_sc,2026-11-30,INE0HOQ01053,Billionbrains Garage Ventures Ltd,Capital Markets,domestic_equity,0.0064,Large Cap,95
+nippon_sc,2026-11-30,INE811A01038,Kirloskar Pneumatic Company Limited,Industrial Products,domestic_equity,0.0064,Unclassified,
+nippon_sc,2026-11-30,INE673O01025,TBO Tek Limited,Leisure Services,domestic_equity,0.0064,Small Cap,451
+nippon_sc,2026-11-30,INE738I01010,eClerx Services Limited,Commercial Services & Supplies,domestic_equity,0.0063,Small Cap,402
+nippon_sc,2026-11-30,INE182A01018,Pfizer Limited,Pharmaceuticals & Biotechnology,domestic_equity,0.0063,Small Cap,327
+nippon_sc,2026-11-30,INE148O01028,Delhivery Limited,Transport Services,domestic_equity,0.0063,Small Cap,253
+nippon_sc,2026-11-30,INE048G01026,Navin Fluorine International Limited,Chemicals & Petrochemicals,domestic_equity,0.0062,Small Cap,251
+nippon_sc,2026-11-30,INE795G01014,HDFC Life Insurance Company Limited,Insurance,domestic_equity,0.0062,Large Cap,65
+nippon_sc,2026-11-30,INE192A01025,Tata Consumer Products Limited,Agricultural Food & other Products,domestic_equity,0.006,Large Cap,94
+nippon_sc,2026-11-30,INE0UH301010,Omnitech Engineering Limited,Industrial Manufacturing,domestic_equity,0.006,Small Cap,804
+nippon_sc,2026-11-30,INE935N01020,Dixon Technologies (India) Limited,Consumer Durables,domestic_equity,0.0059,Mid Cap,159
+nippon_sc,2026-11-30,INE220B01022,Kalpataru Projects International Limited,Construction,domestic_equity,0.0058,Small Cap,341
+nippon_sc,2026-11-30,INE967H01025,Krishna Institute Of Medical Sciences Limited,Healthcare Services,domestic_equity,0.0058,Small Cap,285
+nippon_sc,2026-11-30,INE05HV01027,Central Mine Planning & Design Institute Limited,Commercial Services & Supplies,domestic_equity,0.0057,Small Cap,418
+nippon_sc,2026-11-30,INE858B01029,ISGEC Heavy Engineering Limited,Construction,domestic_equity,0.0057,Small Cap,690
+nippon_sc,2026-11-30,INE042A01014,Escorts Kubota Limited,"Agricultural, Commercial & Construction Vehicles",domestic_equity,0.0056,Mid Cap,238
+nippon_sc,2026-11-30,INE062A01020,State Bank of India,Banks,domestic_equity,0.0056,Large Cap,4
+nippon_sc,2026-11-30,INE154A01025,ITC Limited,Diversified FMCG,domestic_equity,0.0056,Large Cap,17
+nippon_sc,2026-11-30,INE066F01020,Hindustan Aeronautics Limited,Aerospace & Defense,domestic_equity,0.0055,Large Cap,29
+nippon_sc,2026-11-30,INE686Y01026,Fine Organic Industries Limited,Chemicals & Petrochemicals,domestic_equity,0.0055,Small Cap,459
+nippon_sc,2026-11-30,INE0LP301011,PhysicsWallah Limited,Other Consumer Services,domestic_equity,0.0055,Small Cap,263
+nippon_sc,2026-11-30,INE699H01024,AWL Agri Business Limited,Agricultural Food & other Products,domestic_equity,0.0054,Small Cap,300
+nippon_sc,2026-11-30,INE284A01012,Esab India Limited,Industrial Products,domestic_equity,0.0054,Small Cap,583
+nippon_sc,2026-11-30,INE073K01018,Sona BLW Precision Forgings Limited,Auto Components,domestic_equity,0.0053,Mid Cap,248
+nippon_sc,2026-11-30,INE16NZ01023,Orkla India Limited,Food Products,domestic_equity,0.0052,Small Cap,619
+nippon_sc,2026-11-30,INE00WC01027,Affle 3i Limited,IT - Services,domestic_equity,0.0052,Small Cap,335
+nippon_sc,2026-11-30,INE325A01013,Timken India Limited,Industrial Products,domestic_equity,0.0052,Small Cap,305
+nippon_sc,2026-11-30,INE887G01027,Gokaldas Exports Limited,Textiles & Apparels,domestic_equity,0.0052,Small Cap,783
+nippon_sc,2026-11-30,INE331A01037,The Ramco Cements Limited,Cement & Cement Products,domestic_equity,0.0051,Small Cap,316
+nippon_sc,2026-11-30,INE120A01034,Carborundum Universal Limited,Industrial Products,domestic_equity,0.0051,Small Cap,382
+nippon_sc,2026-11-30,INE930H01031,K.P.R. Mill Limited,Textiles & Apparels,domestic_equity,0.0051,Small Cap,257
+nippon_sc,2026-11-30,INE12UN01015,Shadowfax Technologies Limited,Transport Services,domestic_equity,0.0051,Small Cap,589
+nippon_sc,2026-11-30,INE953O01021,Sansera Engineering Limited,Auto Components,domestic_equity,0.005,Small Cap,440
+nippon_sc,2026-11-30,INE404A01024,Aditya Birla Sun Life AMC Limited,Capital Markets,domestic_equity,0.005,Small Cap,284
+nippon_sc,2026-11-30,INE203A01020,AstraZeneca Pharma India Limited,Pharmaceuticals & Biotechnology,domestic_equity,0.005,Small Cap,333
+nippon_sc,2026-11-30,INE304W01038,Bluestone Jewellery and Lifestyle Limited,Consumer Durables,domestic_equity,0.0049,Small Cap,657
+nippon_sc,2026-11-30,INE511C01022,Poonawalla Fincorp Limited,Finance,domestic_equity,0.0049,Mid Cap,241
+nippon_sc,2026-11-30,INE348L01012,Mas Financial Services Limited,Finance,domestic_equity,0.0048,Small Cap,740
+nippon_sc,2026-11-30,INE199A01012,Procter & Gamble Health Limited,Pharmaceuticals & Biotechnology,domestic_equity,0.0048,Small Cap,585
+nippon_sc,2026-11-30,INE138Y01010,KFin Technologies Limited,Capital Markets,domestic_equity,0.0047,Small Cap,401
+nippon_sc,2026-11-30,INE386C01029,Astra Microwave Products Limited,Aerospace & Defense,domestic_equity,0.0046,Small Cap,542
+nippon_sc,2026-11-30,INE736A01011,Central Depository Services (India) Limited,Capital Markets,domestic_equity,0.0045,Small Cap,291
+nippon_sc,2026-11-30,INE202Z01029,TSF Investments Limited,Finance,domestic_equity,0.0045,Small Cap,582
+nippon_sc,2026-11-30,INE725G01011,ICRA Limited,Capital Markets,domestic_equity,0.0044,Small Cap,756
+nippon_sc,2026-11-30,INE235A01022,Finolex Cables Limited,Industrial Products,domestic_equity,0.0044,Small Cap,457
+nippon_sc,2026-11-30,INE976G01028,RBL Bank Limited,Banks,domestic_equity,0.0043,Small Cap,346
+nippon_sc,2026-11-30,INE600K01018,Galaxy Surfactants Limited,Chemicals & Petrochemicals,domestic_equity,0.0043,Small Cap,699
+nippon_sc,2026-11-30,INE472A01039,Blue Star Limited,Consumer Durables,domestic_equity,0.0043,Mid Cap,237
+nippon_sc,2026-11-30,INE142Z01019,Orient Electric Limited,Consumer Durables,domestic_equity,0.0043,Small Cap,881
+nippon_sc,2026-11-30,INE020B01018,REC Limited,Finance,domestic_equity,0.0043,Mid Cap,117
+nippon_sc,2026-11-30,INE262H01021,Persistent Systems Limited,IT - Software,domestic_equity,0.0043,Mid Cap,129
+nippon_sc,2026-11-30,INE0CLI01024,Rategain Travel Technologies Limited,IT - Software,domestic_equity,0.0043,Small Cap,656
+nippon_sc,2026-11-30,INE053A01029,The Indian Hotels Company Limited,Leisure Services,domestic_equity,0.0043,Mid Cap,115
+nippon_sc,2026-11-30,INE136B01020,Cyient Limited,IT - Services,domestic_equity,0.0041,Small Cap,538
+nippon_sc,2026-11-30,INE348B01021,Century Plyboards (India) Limited,Consumer Durables,domestic_equity,0.004,Small Cap,389
+nippon_sc,2026-11-30,INE552Z01027,Allied Blenders And Distillers Limited,Beverages,domestic_equity,0.0039,Small Cap,439
+nippon_sc,2026-11-30,INE299U01018,Crompton Greaves Consumer Electricals Limited,Consumer Durables,domestic_equity,0.0039,Small Cap,392
+nippon_sc,2026-11-30,INE536A01023,Grindwell Norton Limited,Industrial Products,domestic_equity,0.0039,Small Cap,361
+nippon_sc,2026-11-30,INE775A01035,Samvardhana Motherson International Limited,Auto Components,domestic_equity,0.0038,Large Cap,77
+nippon_sc,2026-11-30,INE491A01021,City Union Bank Limited,Banks,domestic_equity,0.0038,Small Cap,348
+nippon_sc,2026-11-30,INE797F01020,Jubilant Foodworks Limited,Leisure Services,domestic_equity,0.0038,Small Cap,258
+nippon_sc,2026-11-30,INE742F01042,Adani Ports and Special Economic Zone Limited,Transport Infrastructure,domestic_equity,0.0036,Large Cap,21
+nippon_sc,2026-11-30,INE288B01029,Deepak Nitrite Limited,Chemicals & Petrochemicals,domestic_equity,0.0035,Small Cap,325
+nippon_sc,2026-11-30,INE226A01021,Voltas Limited,Consumer Durables,domestic_equity,0.0035,Mid Cap,204
+nippon_sc,2026-11-30,INE075I01017,Healthcare Global Enterprises Limited,Healthcare Services,domestic_equity,0.0035,Small Cap,593
+nippon_sc,2026-11-30,INE933K01021,Bajaj Consumer Care Limited,Personal Products,domestic_equity,0.0035,Small Cap,743
+nippon_sc,2026-11-30,INE659A01023,Sudarshan Chemical Industries Limited,Chemicals & Petrochemicals,domestic_equity,0.0034,Small Cap,678
+nippon_sc,2026-11-30,INE854D01024,United Spirits Limited,Beverages,domestic_equity,0.0033,Mid Cap,113
+nippon_sc,2026-11-30,INE473A01011,Linde India Limited,Chemicals & Petrochemicals,domestic_equity,0.0033,Mid Cap,178
+nippon_sc,2026-11-30,INE690A01028,TTK Prestige Limited,Consumer Durables,domestic_equity,0.0033,Small Cap,659
+nippon_sc,2026-11-30,INE15B701018,Pine Labs Limited,Financial Technology (Fintech),domestic_equity,0.0033,Small Cap,332
+nippon_sc,2026-11-30,INE112L01020,Metropolis Healthcare Limited,Healthcare Services,domestic_equity,0.0033,Small Cap,557
+nippon_sc,2026-11-30,INE718I01012,JSW Cement Limited,Cement & Cement Products,domestic_equity,0.0032,Small Cap,387
+nippon_sc,2026-11-30,INE079A01024,Ambuja Cements Limited,Cement & Cement Products,domestic_equity,0.0032,Large Cap,90
+nippon_sc,2026-11-30,INE594H01019,Thyrocare Technologies Limited,Healthcare Services,domestic_equity,0.0032,Small Cap,673
+nippon_sc,2026-11-30,INE970X01018,Lemon Tree Hotels Limited,Leisure Services,domestic_equity,0.0032,Small Cap,577
+nippon_sc,2026-11-30,INE0AQ201015,Leela Palaces Hotels & Resorts Limited,Leisure Services,domestic_equity,0.0032,Small Cap,447
+nippon_sc,2026-11-30,INE1CDF01017,Vedanta Aluminium Metal Limited,Non - Ferrous Metals,domestic_equity,0.0032,Large Cap,47
+nippon_sc,2026-11-30,INE685A01028,Torrent Pharmaceuticals Limited,Pharmaceuticals & Biotechnology,domestic_equity,0.0032,Large Cap,61
+nippon_sc,2026-11-30,INE263A01024,Bharat Electronics Limited,Aerospace & Defense,domestic_equity,0.0031,Large Cap,25
+nippon_sc,2026-11-30,INE530B01024,IIFL Finance Limited,Finance,domestic_equity,0.0031,Small Cap,330
+nippon_sc,2026-11-30,INE600L01024,Dr. Lal Path Labs Limited,Healthcare Services,domestic_equity,0.0031,Small Cap,309
+nippon_sc,2026-11-30,INE0ONG01011,NTPC Green Energy Limited,Power,domestic_equity,0.0031,Mid Cap,131
+nippon_sc,2026-11-30,INE302A01020,Exide Industries Limited,Auto Components,domestic_equity,0.003,Small Cap,271
+nippon_sc,2026-11-30,INE643A01035,Jtekt India Limited,Auto Components,domestic_equity,0.003,Small Cap,884
+nippon_sc,2026-11-30,INE769A01020,Aarti Industries Limited,Chemicals & Petrochemicals,domestic_equity,0.003,Small Cap,405
+nippon_sc,2026-11-30,INE134E01011,Power Finance Corporation Limited,Finance,domestic_equity,0.003,Large Cap,68
+nippon_sc,2026-11-30,INE245A01021,Tata Power Company Limited,Power,domestic_equity,0.003,Large Cap,81
+nippon_sc,2026-11-30,INE894V01022,Belrise Industries Ltd.,Auto Components,domestic_equity,0.0029,Small Cap,375
+nippon_sc,2026-11-30,INE707A01012,Vindhya Telelinks Limited,Construction,domestic_equity,0.0029,Small Cap,1234
+nippon_sc,2026-11-30,INE850D01014,Godrej Agrovet Limited,Food Products,domestic_equity,0.0029,Small Cap,524
+nippon_sc,2026-11-30,INE028A01039,Bank of Baroda,Banks,domestic_equity,0.0028,Large Cap,58
+nippon_sc,2026-11-30,INE217B01036,Kajaria Ceramics Limited,Consumer Durables,domestic_equity,0.0028,Small Cap,396
+nippon_sc,2026-11-30,INE202B01038,Piramal Finance Limited,Finance,domestic_equity,0.0028,Mid Cap,216
+nippon_sc,2026-11-30,INE976A01021,West Coast Paper Mills Limited,"Paper, Forest & Jute Products",domestic_equity,0.0028,Small Cap,976
+nippon_sc,2026-11-30,INE05C901015,Juniper Green Energy Limited,Power,domestic_equity,0.0028,Unclassified,
+nippon_sc,2026-11-30,INE0IX101010,Data Patterns (India) Limited,Aerospace & Defense,domestic_equity,0.0027,Small Cap,351
+nippon_sc,2026-11-30,INE752H01013,CARE Ratings Limited,Capital Markets,domestic_equity,0.0027,Small Cap,794
+nippon_sc,2026-11-30,INE340A01012,Birla Corporation Limited,Cement & Cement Products,domestic_equity,0.0027,Small Cap,643
+nippon_sc,2026-11-30,INE806T01020,Sapphire Foods India Limited,Leisure Services,domestic_equity,0.0027,Small Cap,720
+nippon_sc,2026-11-30,INE055A01016,Aditya Birla Real Estate Limited,Realty,domestic_equity,0.0027,Small Cap,427
+nippon_sc,2026-11-30,INE227W01023,Clean Science and Technology Limited,Chemicals & Petrochemicals,domestic_equity,0.0025,Small Cap,617
+nippon_sc,2026-11-30,INE342G01023,NIIT Learning Systems Limited,Other Consumer Services,domestic_equity,0.0025,Small Cap,836
+nippon_sc,2026-11-30,INE536H01010,CIE Automotive India Limited,Auto Components,domestic_equity,0.0024,Small Cap,383
+nippon_sc,2026-11-30,INE457L01029,PG Electroplast Limited,Consumer Durables,domestic_equity,0.0024,Small Cap,415
+nippon_sc,2026-11-30,INE570A01022,ION Exchange (India) Limited,Other Utilities,domestic_equity,0.0024,Small Cap,749
+nippon_sc,2026-11-30,INE044A01036,Sun Pharmaceutical Industries Limited,Pharmaceuticals & Biotechnology,domestic_equity,0.0024,Large Cap,13
+nippon_sc,2026-11-30,INE010J01012,Tejas Networks Limited,Telecom - Equipment & Accessories,domestic_equity,0.0024,Small Cap,636
+nippon_sc,2026-11-30,INE189B01011,Styrenix Performance Materials Limited,Chemicals & Petrochemicals,domestic_equity,0.0023,Small Cap,898
+nippon_sc,2026-11-30,INE462A01022,Bayer Cropscience Limited,Fertilizers & Agrochemicals,domestic_equity,0.0023,Small Cap,343
+nippon_sc,2026-11-30,INE410P01011,Narayana Hrudayalaya Limited,Healthcare Services,domestic_equity,0.0023,Mid Cap,235
+nippon_sc,2026-11-30,INE668F01031,Jyothy Labs Limited,Household Products,domestic_equity,0.0023,Small Cap,603
+nippon_sc,2026-11-30,INE172A01027,Castrol India Limited,Petroleum Products,domestic_equity,0.0023,Small Cap,365
+nippon_sc,2026-11-30,INE14LE01019,Aditya Birla Lifestyle Brands Limited,Retailing,domestic_equity,0.0023,Small Cap,482
+nippon_sc,2026-11-30,INE01QM01018,eMudhra Limited,IT - Services,domestic_equity,0.0022,Small Cap,870
+nippon_sc,2026-11-30,INE324A01032,Jindal Saw Limited,Industrial Products,domestic_equity,0.0022,Small Cap,471
+nippon_sc,2026-11-30,INE0JUS01029,Harsha Engineers International Limited,Industrial Products,domestic_equity,0.0022,Small Cap,918
+nippon_sc,2026-11-30,INE271C01023,DLF Limited,Realty,domestic_equity,0.0022,Large Cap,56
+nippon_sc,2026-11-30,INE513A01022,Schaeffler India Limited,Auto Components,domestic_equity,0.0021,Mid Cap,168
+nippon_sc,2026-11-30,INE320J01015,RITES Limited,Construction,domestic_equity,0.0021,Small Cap,554
+nippon_sc,2026-11-30,INE0BS701011,Premier Energies Limited,Electrical Equipment,domestic_equity,0.0021,Mid Cap,222
+nippon_sc,2026-11-30,INE00IT01020,Milky Mist Dairy Food Limited,Food Products,domestic_equity,0.0021,Unclassified,
+nippon_sc,2026-11-30,INE634A01018,Honda India Power Products Limited,Industrial Manufacturing,domestic_equity,0.0021,Small Cap,1120
+nippon_sc,2026-11-30,INE764D01017,V.S.T Tillers Tractors Limited,"Agricultural, Commercial & Construction Vehicles",domestic_equity,0.002,Small Cap,814
+nippon_sc,2026-11-30,INE205A01025,Vedanta Limited,Diversified Metals,domestic_equity,0.002,Large Cap,84
+nippon_sc,2026-11-30,INE955D01029,Genus Power Infrastructures Limited,Electrical Equipment,domestic_equity,0.002,Small Cap,595
+nippon_sc,2026-11-30,INE00H001014,Swiggy Limited,Retailing,domestic_equity,0.002,Mid Cap,133
+nippon_sc,2026-11-30,INE258G01013,Sumitomo Chemical India Limited,Fertilizers & Agrochemicals,domestic_equity,0.0019,Small Cap,328
+nippon_sc,2026-11-30,INE301A01014,Raymond Limited,Industrial Manufacturing,domestic_equity,0.0019,Small Cap,982
+nippon_sc,2026-11-30,INE743M01012,RHI Magnesita India Limited,Industrial Products,domestic_equity,0.0019,Small Cap,607
+nippon_sc,2026-11-30,INE258B01022,FDC Limited,Pharmaceuticals & Biotechnology,domestic_equity,0.0019,Small Cap,719
+nippon_sc,2026-11-30,INE058A01010,Sanofi India Limited,Pharmaceuticals & Biotechnology,domestic_equity,0.0019,Small Cap,614
+nippon_sc,2026-11-30,INE791I01019,Brigade Enterprises Limited,Realty,domestic_equity,0.0019,Small Cap,372
+nippon_sc,2026-11-30,INE597I01028,Sharda Motor Industries Ltd.,Auto Components,domestic_equity,0.0018,Small Cap,790
+nippon_sc,2026-11-30,INE342J01019,ZF Commercial Vehicle Control Systems India Limited,Auto Components,domestic_equity,0.0018,Small Cap,283
+nippon_sc,2026-11-30,INE085A01013,Chambal Fertilizers & Chemicals Limited,Fertilizers & Agrochemicals,domestic_equity,0.0018,Small Cap,369
+nippon_sc,2026-11-30,INE321T01012,Doms Industries Limited,Household Products,domestic_equity,0.0018,Small Cap,455
+nippon_sc,2026-11-30,INE004A01022,Protean eGov Technologies Limited,IT - Services,domestic_equity,0.0018,Small Cap,1087
+nippon_sc,2026-11-30,INE04I401011,KPIT Technologies Limited,IT - Software,domestic_equity,0.0018,Small Cap,321
+nippon_sc,2026-11-30,INE337A01034,LG Balakrishnan & Bros Limited,Auto Components,domestic_equity,0.0017,Small Cap,744
+nippon_sc,2026-11-30,INE596I01020,Computer Age Management Services Limited,Capital Markets,domestic_equity,0.0017,Small Cap,368
+nippon_sc,2026-11-30,INE410B01037,Vinati Organics Limited,Chemicals & Petrochemicals,domestic_equity,0.0017,Small Cap,437
+nippon_sc,2026-11-30,INE477A01020,Can Fin Homes Limited,Finance,domestic_equity,0.0017,Small Cap,510
+nippon_sc,2026-11-30,INE216P01012,Aavas Financiers Limited,Finance,domestic_equity,0.0017,Small Cap,537
+nippon_sc,2026-11-30,INE741K01010,CreditAccess Grameen Limited,Finance,domestic_equity,0.0017,Small Cap,340
+nippon_sc,2026-11-30,INE269B01029,LMW Limited,Industrial Manufacturing,domestic_equity,0.0017,Small Cap,408
+nippon_sc,2026-11-30,INE621L01012,Texmaco Rail & Engineering Limited,Industrial Manufacturing,domestic_equity,0.0017,Small Cap,822
+nippon_sc,2026-11-30,INE486A01021,CESC Limited,Power,domestic_equity,0.0017,Small Cap,326
+nippon_sc,2026-11-30,INE497B01018,Seamec Limited,Transport Services,domestic_equity,0.0017,Small Cap,913
+nippon_sc,2026-11-30,INE171Z01026,Bharat Dynamics Limited,Aerospace & Defense,domestic_equity,0.0016,Mid Cap,198
+nippon_sc,2026-11-30,INE449A01011,Automotive Axles Limited,Auto Components,domestic_equity,0.0016,Small Cap,1012
+nippon_sc,2026-11-30,INE559R01029,Landmark Cars Limited,Automobiles,domestic_equity,0.0016,Small Cap,1240
+nippon_sc,2026-11-30,INE09VQ01012,Indigo Paints Limited,Consumer Durables,domestic_equity,0.0016,Small Cap,812
+nippon_sc,2026-11-30,INE520A01027,Zensar Technologies Limited,IT - Software,domestic_equity,0.0016,Small Cap,480
+nippon_sc,2026-11-30,INE918Z01012,Kaynes Technology India Limited,Industrial Manufacturing,domestic_equity,0.0016,Small Cap,310
+nippon_sc,2026-11-30,INE947N01017,Aequs Limited,Aerospace & Defense,domestic_equity,0.0015,Small Cap,528
+nippon_sc,2026-11-30,INE278H01035,Sandhar Technologies Limited,Auto Components,domestic_equity,0.0015,Small Cap,939
+nippon_sc,2026-11-30,INE074A01025,Praj Industries Limited,Industrial Manufacturing,domestic_equity,0.0015,Small Cap,714
+nippon_sc,2026-11-30,INE285A01027,Elgi Equipments Limited,Industrial Products,domestic_equity,0.0015,Small Cap,395
+nippon_sc,2026-11-30,INE0UOS01011,Sanofi Consumer Healthcare India Limited,Pharmaceuticals & Biotechnology,domestic_equity,0.0015,Small Cap,551
+nippon_sc,2026-11-30,INE0DK501011,Piramal Pharma Limited,Pharmaceuticals & Biotechnology,domestic_equity,0.0015,Small Cap,331
+nippon_sc,2026-11-30,INE03EI01018,Max Estates Limited,Realty,domestic_equity,0.0015,Small Cap,698
+nippon_sc,2026-11-30,INE218I01013,Canara Robeco Asset Management Company Ltd,Capital Markets,domestic_equity,0.0014,Small Cap,773
+nippon_sc,2026-11-30,INE599M01018,Just Dial Limited,Retailing,domestic_equity,0.0014,Small Cap,789
+nippon_sc,2026-11-30,INE386A01023,Vesuvius India Limited,Industrial Products,domestic_equity,0.0013,Small Cap,568
+nippon_sc,2026-11-30,INE0JA001018,Venus Pipes And Tubes Limited,Industrial Products,domestic_equity,0.0013,Small Cap,1059
+nippon_sc,2026-11-30,INE055S01018,Cyient Dlm Ltd,Aerospace & Defense,domestic_equity,0.0012,Small Cap,975
+nippon_sc,2026-11-30,INE099Z01011,Mishra Dhatu Nigam Limited,Aerospace & Defense,domestic_equity,0.0012,Small Cap,681
+nippon_sc,2026-11-30,INE094J01016,UTI Asset Management Company Limited,Capital Markets,domestic_equity,0.0012,Small Cap,483
+nippon_sc,2026-11-30,INE101I01011,Afcons Infrastructure Limited,Construction,domestic_equity,0.0012,Small Cap,508
+nippon_sc,2026-11-30,INE544R01021,Greenlam Industries Limited,Consumer Durables,domestic_equity,0.0012,Small Cap,723
+nippon_sc,2026-11-30,INE12UR01024,Fujiyama Power Systems Limited,Electrical Equipment,domestic_equity,0.0012,Small Cap,649
+nippon_sc,2026-11-30,INE961O01016,Rainbow Childrens Medicare Limited,Healthcare Services,domestic_equity,0.0012,Small Cap,481
+nippon_sc,2026-11-30,INE753U01022,Divgi Torqtransfer Systems Limited,Auto Components,domestic_equity,0.0011,Small Cap,1125
+nippon_sc,2026-11-30,INE787D01026,Balkrishna Industries Limited,Auto Components,domestic_equity,0.0011,Mid Cap,210
+nippon_sc,2026-11-30,INE528L01027,EAAA India Alternatives Limited,Capital Markets,domestic_equity,0.0011,Unclassified,
+nippon_sc,2026-11-30,INE926X01010,H.G. Infra Engineering Limited,Construction,domestic_equity,0.0011,Small Cap,868
+nippon_sc,2026-11-30,INE0KQN01018,Bajel Projects Limited,Electrical Equipment,domestic_equity,0.0011,Small Cap,1161
+nippon_sc,2026-11-30,INE13B501022,Saatvik Green Energy Limited,Electrical Equipment,domestic_equity,0.0011,Small Cap,755
+nippon_sc,2026-11-30,INE726G01019,ICICI Life Insurance Limited,Insurance,domestic_equity,0.0011,Mid Cap,128
+nippon_sc,2026-11-30,INE201P01022,G R Infraprojects Limited,Construction,domestic_equity,0.001,Small Cap,584
+nippon_sc,2026-11-30,INE193E01025,Bajaj Electricals Limited,Consumer Durables,domestic_equity,0.001,Small Cap,832
+nippon_sc,2026-11-30,INE152M01016,Triveni Turbine Limited,Electrical Equipment,domestic_equity,0.001,Small Cap,379
+nippon_sc,2026-11-30,INE0N2P01017,Rishabh Instruments Ltd,Electrical Equipment,domestic_equity,0.001,Small Cap,1227
+nippon_sc,2026-11-30,INE922K01024,India Shelter Finance Corporation Limited,Finance,domestic_equity,0.001,Small Cap,609
+nippon_sc,2026-11-30,INE836A01035,Birlasoft Limited,IT - Software,domestic_equity,0.001,Small Cap,548
+nippon_sc,2026-11-30,INE0CAZ01013,Urban Company Ltd.,Retailing,domestic_equity,0.001,Small Cap,358
+nippon_sc,2026-11-30,INE278Y01022,Campus Activewear Limited,Consumer Durables,domestic_equity,0.0009,Small Cap,642
+nippon_sc,2026-11-30,INE884B01025,Kirloskar Ferrous Industries Limited,Ferrous Metals,domestic_equity,0.0009,Small Cap,668
+nippon_sc,2026-11-30,INE356Y01018,Sahajanand Medical Technologies Limited,Healthcare Equipment & Supplies,domestic_equity,0.0009,Unclassified,
+nippon_sc,2026-11-30,INE269A01021,Sonata Software Limited,IT - Software,domestic_equity,0.0009,Small Cap,635
+nippon_sc,2026-11-30,INE633B01018,Polyplex Corporation Limited,Industrial Products,domestic_equity,0.0009,Small Cap,1020
+nippon_sc,2026-11-30,INE161A01038,NIIT Limited,Other Consumer Services,domestic_equity,0.0009,Small Cap,1462
+nippon_sc,2026-11-30,INE034A01011,Arvind Limited,Textiles & Apparels,domestic_equity,0.0009,Small Cap,547
+nippon_sc,2026-11-30,INE0JPD01013,Sanathan Textiles Limited,Textiles & Apparels,domestic_equity,0.0009,Small Cap,914
+nippon_sc,2026-11-30,INE066P01011,Inox Wind Limited,Electrical Equipment,domestic_equity,0.0008,Small Cap,393
+nippon_sc,2026-11-30,INE287B01021,Subros Ltd,Industrial Products,domestic_equity,0.0008,Small Cap,786
+nippon_sc,2026-11-30,INE0FOO01011,Shiprocket Limited,Transport Services,domestic_equity,0.0008,Unclassified,
+nippon_sc,2026-11-30,INE786A01032,JK Lakshmi Cement Limited,Cement & Cement Products,domestic_equity,0.0007,Small Cap,618
+nippon_sc,2026-11-30,INE128X01021,Archean Chemical Industries Limited,Chemicals & Petrochemicals,domestic_equity,0.0007,Small Cap,674
+nippon_sc,2026-11-30,INE473B01035,Hatsun Agro Product Limited,Food Products,domestic_equity,0.0007,Small Cap,339
+nippon_sc,2026-11-30,INE28SO01013,Bonfiglioli Transmissions Limited,Industrial Manufacturing,domestic_equity,0.0007,Unclassified,
+nippon_sc,2026-11-30,INE0PKN01028,SFC Environmental Technologies Limited,Other Utilities,domestic_equity,0.0007,Unclassified,
+nippon_sc,2026-11-30,INE873D01024,Indoco Remedies Limited,Pharmaceuticals & Biotechnology,domestic_equity,0.0007,Small Cap,1173
+nippon_sc,2026-11-30,INE590T01012,Karamtara Engineering Limited,Electrical Equipment,domestic_equity,0.0006,Unclassified,
+nippon_sc,2026-11-30,INE063P01018,Equitas Small Finance Bank Limited,Banks,domestic_equity,0.0005,Small Cap,641
+nippon_sc,2026-11-30,INE389H01022,KEC International Limited,Construction,domestic_equity,0.0005,Small Cap,416
+nippon_sc,2026-11-30,INE195J01029,PNC Infratech Limited,Construction,domestic_equity,0.0005,Small Cap,748
+nippon_sc,2026-11-30,INE637C01025,Pokarna Limited,Consumer Durables,domestic_equity,0.0005,Small Cap,1018
+nippon_sc,2026-11-30,INE0BJS01011,Go Fashion (India) Limited,Retailing,domestic_equity,0.0005,Small Cap,1212
+nippon_sc,2026-11-30,INE01A001028,Stanley Lifestyles Limited,Consumer Durables,domestic_equity,0.0004,Small Cap,1533
+nippon_sc,2026-11-30,INE1KZI01025,Tempsens Instruments (India) Limited,Industrial Manufacturing,domestic_equity,0.0004,Unclassified,
+nippon_sc,2026-11-30,INE17IR01028,Laser Power And Infra Limited,Industrial Products,domestic_equity,0.0004,Unclassified,
+nippon_sc,2026-11-30,INE00Q601028,Studds Accessories Ltd,Auto Components,domestic_equity,0.0003,Small Cap,1178
+nippon_sc,2026-11-30,INE563J01010,Astec LifeSciences Limited,Fertilizers & Agrochemicals,domestic_equity,0.0003,Small Cap,1284
+nippon_sc,2026-11-30,INE00WV01027,CMR Green Technologies Limited,Industrial Products,domestic_equity,0.0003,Small Cap,750
+nippon_sc,2026-11-30,INE16W401027,Augmont Enterprises Limited,Non - Ferrous Metals,domestic_equity,0.0002,Unclassified,
+nippon_sc,2026-11-30,INE0ISX01025,Kusumgar Limited,Textiles & Apparels,domestic_equity,0.0002,Unclassified,
+nippon_sc,2026-11-30,INE575P01011,Star Health And Allied Insurance Company Limited,Insurance,domestic_equity,0.0001,Small Cap,273
+nippon_sc,2026-11-30,,Triparty Repo,,cash,0.0199,Non-Equity,
+nippon_sc,2026-11-30,,Cash Margin - CCIL,,cash,0.0001,Non-Equity,
+nippon_sc,2026-11-30,,Net Current Assets,,cash,0.0012,Non-Equity,
+sbi_sc,2026-11-30,INE0LEZ01016,Ather Energy Ltd.,Automobiles,domestic_equity,0.047400000000000005,Small Cap,260
+sbi_sc,2026-11-30,INE048G01026,Navin Fluorine International Ltd.,Chemicals & Petrochemicals,domestic_equity,0.0401,Small Cap,251
+sbi_sc,2026-11-30,INE491A01021,City Union Bank Ltd.,Banks,domestic_equity,0.0285,Small Cap,348
+sbi_sc,2026-11-30,INE894V01022,Belrise Industries Ltd.,Auto Components,domestic_equity,0.0254,Small Cap,375
+sbi_sc,2026-11-30,INE220B01022,Kalpataru Projects International Ltd.,Construction,domestic_equity,0.024900000000000002,Small Cap,341
+sbi_sc,2026-11-30,INE15B701018,Pine Labs Ltd.,Financial Technology (Fintech),domestic_equity,0.0248,Small Cap,332
+sbi_sc,2026-11-30,INE463V01026,AnandRathi Wealth Ltd.,Capital Markets,domestic_equity,0.024300000000000002,Small Cap,287
+sbi_sc,2026-11-30,INE0CAZ01013,Urban Company Ltd.,Retailing,domestic_equity,0.0239,Small Cap,358
+sbi_sc,2026-11-30,INE387A01021,Sundram Fasteners Ltd.,Auto Components,domestic_equity,0.023700000000000002,Small Cap,366
+sbi_sc,2026-11-30,INE342J01019,ZF Commercial Vehicle Control Systems India Ltd.,Auto Components,domestic_equity,0.022400000000000003,Small Cap,283
+sbi_sc,2026-11-30,INE930H01031,K.P.R. Mill Ltd.,Textiles & Apparels,domestic_equity,0.022099999999999998,Small Cap,257
+sbi_sc,2026-11-30,INE671A01010,Honeywell Automation India Ltd.,Industrial Manufacturing,domestic_equity,0.021,Small Cap,276
+sbi_sc,2026-11-30,INE848E01016,NHPC Ltd.,Power,domestic_equity,0.0207,Mid Cap,137
+sbi_sc,2026-11-30,INE953O01021,Sansera Engineering Ltd.,Auto Components,domestic_equity,0.0204,Small Cap,440
+sbi_sc,2026-11-30,INE967H01025,Krishna Institute of Medical Sciences Ltd.,Healthcare Services,domestic_equity,0.0203,Small Cap,285
+sbi_sc,2026-11-30,INE217B01036,Kajaria Ceramics Ltd.,Consumer Durables,domestic_equity,0.0197,Small Cap,396
+sbi_sc,2026-11-30,INE501A01019,Deepak Fertilizers and Petrochemicals Corporation Ltd.,Chemicals & Petrochemicals,domestic_equity,0.018500000000000003,Small Cap,421
+sbi_sc,2026-11-30,INE427F01016,Chalet Hotels Ltd.,Leisure Services,domestic_equity,0.0182,Small Cap,378
+sbi_sc,2026-11-30,INE321T01012,Doms Industries Ltd.,Household Products,domestic_equity,0.0182,Small Cap,455
+sbi_sc,2026-11-30,INE423Y01016,SBFC Finance Ltd.,Finance,domestic_equity,0.018000000000000002,Small Cap,550
+sbi_sc,2026-11-30,INE119A01028,Balrampur Chini Mills Ltd.,Agricultural Food & other Products,domestic_equity,0.0174,Small Cap,567
+sbi_sc,2026-11-30,INE330T01021,Happy Forgings Ltd.,Industrial Products,domestic_equity,0.016399999999999998,Small Cap,504
+sbi_sc,2026-11-30,INE126A01031,E.I.D-Parry (India) Ltd.,Food Products,domestic_equity,0.015700000000000002,Small Cap,426
+sbi_sc,2026-11-30,INE959A01019,Privi Speciality Chemicals Ltd.,Chemicals & Petrochemicals,domestic_equity,0.013999999999999999,Small Cap,505
+sbi_sc,2026-11-30,INE743M01012,RHI Magnesita India Ltd.,Industrial Products,domestic_equity,0.0137,Small Cap,607
+sbi_sc,2026-11-30,INE285A01027,Elgi Equipments Ltd.,Industrial Products,domestic_equity,0.0132,Small Cap,395
+sbi_sc,2026-11-30,INE149A01033,Cholamandalam Financial Holdings Ltd.,Finance,domestic_equity,0.013000000000000001,Small Cap,264
+sbi_sc,2026-11-30,INE951I01027,V-Guard Industries Ltd.,Consumer Durables,domestic_equity,0.012199999999999999,Small Cap,458
+sbi_sc,2026-11-30,INE120A01034,Carborundum Universal Ltd.,Industrial Products,domestic_equity,0.0121,Small Cap,382
+sbi_sc,2026-11-30,INE19RI01016,Tenneco Clean Air India Ltd.,Auto Components,domestic_equity,0.012,Small Cap,319
+sbi_sc,2026-11-30,INE183A01024,Finolex Industries Ltd.,Industrial Products,domestic_equity,0.011699999999999999,Small Cap,526
+sbi_sc,2026-11-30,INE085J01014,Thangamayil Jewellery Ltd.,Consumer Durables,domestic_equity,0.0116,Small Cap,495
+sbi_sc,2026-11-30,INE703B01027,Ratnamani Metals & Tubes Ltd.,Industrial Products,domestic_equity,0.0113,Small Cap,385
+sbi_sc,2026-11-30,INE284A01012,ESAB India Ltd.,Industrial Products,domestic_equity,0.0111,Small Cap,583
+sbi_sc,2026-11-30,INE274F01020,Westlife Foodworld Ltd.,Leisure Services,domestic_equity,0.0104,Small Cap,647
+sbi_sc,2026-11-30,INE021O01019,Dodla Dairy Ltd.,Food Products,domestic_equity,0.0092,Small Cap,693
+sbi_sc,2026-11-30,INE212S01015,Fractal Analytics Ltd.,IT - Software,domestic_equity,0.0089,Small Cap,414
+sbi_sc,2026-11-30,INE791I01019,Brigade Enterprises Ltd.,Realty,domestic_equity,0.0088,Small Cap,372
+sbi_sc,2026-11-30,INE852O01025,Aptus Value Housing Finance India Ltd.,Finance,domestic_equity,0.0085,Small Cap,485
+sbi_sc,2026-11-30,INE131B01039,Relaxo Footwears Ltd.,Consumer Durables,domestic_equity,0.0085,Small Cap,616
+sbi_sc,2026-11-30,INE101I01011,Afcons Infrastructure Ltd.,Construction,domestic_equity,0.008199999999999999,Small Cap,508
+sbi_sc,2026-11-30,INE414G01012,Muthoot Finance Ltd.,Finance,domestic_equity,0.0078000000000000005,Large Cap,67
+sbi_sc,2026-11-30,INE679A01013,CSB Bank Ltd.,Banks,domestic_equity,0.0077,Small Cap,686
+sbi_sc,2026-11-30,INE473B01035,Hatsun Agro Product Ltd.,Food Products,domestic_equity,0.0076,Small Cap,339
+sbi_sc,2026-11-30,INE979B01015,Hawkins Cookers Ltd.,Consumer Durables,domestic_equity,0.0072,Small Cap,854
+sbi_sc,2026-11-30,INE925R01014,CMS Info Systems Ltd.,Commercial Services & Supplies,domestic_equity,0.0072,Small Cap,777
+sbi_sc,2026-11-30,INE121R01077,Amagi Media Labs Ltd.,IT - Services,domestic_equity,0.0072,Small Cap,602
+sbi_sc,2026-11-30,INE690A01028,TTK Prestige Ltd.,Consumer Durables,domestic_equity,0.0070999999999999995,Small Cap,659
+sbi_sc,2026-11-30,INE488A01050,Chemplast Sanmar Ltd.,Chemicals & Petrochemicals,domestic_equity,0.0067,Small Cap,865
+sbi_sc,2026-11-30,INE02YR01019,Electronics Mart India Ltd.,Retailing,domestic_equity,0.0062,Small Cap,853
+sbi_sc,2026-11-30,INE758C01029,Ahluwalia Contracts (India) Ltd.,Construction,domestic_equity,0.0058,Small Cap,745
+sbi_sc,2026-11-30,INE191H01014,PVR Inox Ltd.,Entertainment,domestic_equity,0.0054,Small Cap,569
+sbi_sc,2026-11-30,INE916U01025,Sheela Foam Ltd.,Consumer Durables,domestic_equity,0.0042,Small Cap,711
+sbi_sc,2026-11-30,INE128X01021,Archean Chemical Industries Ltd.,Chemicals & Petrochemicals,domestic_equity,0.0040999999999999995,Small Cap,674
+sbi_sc,2026-11-30,INE970X01018,Lemon Tree Hotels Ltd.,Leisure Services,domestic_equity,0.0039000000000000003,Small Cap,577
+sbi_sc,2026-11-30,INE825V01034,Vedant Fashions Ltd.,Retailing,domestic_equity,0.0039000000000000003,Small Cap,540
+sbi_sc,2026-11-30,INE451D01029,Rajratan Global Wire Ltd.,Auto Components,domestic_equity,0.0037,Small Cap,1123
+sbi_sc,2026-11-30,INE0BJS01011,Go Fashion (India) Ltd.,Retailing,domestic_equity,0.0021,Small Cap,1212
+sbi_sc,2026-11-30,INE288B01029,Deepak Nitrite Ltd.,Chemicals & Petrochemicals,domestic_equity,0.0018,Small Cap,325
+sbi_sc,2026-11-30,INE274Y01021,Ajax Engineering Ltd.,"Agricultural, Commercial & Construction Vehicles",domestic_equity,0.0017000000000000001,Small Cap,727
+sbi_sc,2026-11-30,INE0LP301011,Physicswallah Ltd.,Other Consumer Services,domestic_equity,0.0017000000000000001,Small Cap,263
+sbi_sc,2026-11-30,IN002026X222,91 DAY T-BILL 03.12.26,Sovereign,debt,0.0051,Non-Equity,
+sbi_sc,2026-11-30,IN002026Y238,182 DAY T-BILL 11.03.27,Sovereign,debt,0.004699999999999999,Non-Equity,
+sbi_sc,2026-11-30,IN002026Y196,182 DAY T-BILL 11.02.27,Sovereign,debt,0.0034999999999999996,Non-Equity,
+sbi_sc,2026-11-30,IN002026Y212,182 DAY T-BILL 26.02.27,Sovereign,debt,0.0033,Non-Equity,
+sbi_sc,2026-11-30,IN002026Y121,182 DAY T-BILL 24.12.26,Sovereign,debt,0.0024,Non-Equity,
+sbi_sc,2026-11-30,IN002026Y139,182 DAY T-BILL 31.12.26,Sovereign,debt,0.0024,Non-Equity,
+sbi_sc,2026-11-30,IN002026Y204,182 DAY T-BILL 18.02.27,Sovereign,debt,0.002,Non-Equity,
+sbi_sc,2026-11-30,IN002026Y220,182 DAY T-BILL 04.03.27,Sovereign,debt,0.0013,Non-Equity,
+sbi_sc,2026-11-30,,TREPS,,cash,0.1463,Non-Equity,
+sbi_sc,2026-11-30,,Margin amount for Derivative positions,,cash,0.0014000000000000002,Non-Equity,
+sbi_sc,2026-11-30,,Net Receivable / Payable,,cash,-0.0058000000000000005,Non-Equity,
+sbi_elss,2026-11-30,INE090A01021,ICICI Bank Ltd.,Banks,domestic_equity,0.0956,Large Cap,5
+sbi_elss,2026-11-30,INE237A01036,Kotak Mahindra Bank Ltd.,Banks,domestic_equity,0.08349999999999999,Large Cap,16
+sbi_elss,2026-11-30,INE040A01034,HDFC Bank Ltd.,Banks,domestic_equity,0.0709,Large Cap,2
+sbi_elss,2026-11-30,INE002A01018,Reliance Industries Ltd.,Petroleum Products,domestic_equity,0.0496,Large Cap,1
+sbi_elss,2026-11-30,INE397D01024,Bharti Airtel Ltd.,Telecom - Services,domestic_equity,0.0363,Large Cap,3
+sbi_elss,2026-11-30,INE018A01030,Larsen & Toubro Ltd.,Construction,domestic_equity,0.028999999999999998,Large Cap,8
+sbi_elss,2026-11-30,INE423A01024,Adani Enterprises Ltd.,Metals & Minerals Trading,domestic_equity,0.024300000000000002,Large Cap,28
+sbi_elss,2026-11-30,INE669C01036,Tech Mahindra Ltd.,IT - Software,domestic_equity,0.0219,Large Cap,59
+sbi_elss,2026-11-30,INE059A01026,Cipla Ltd.,Pharmaceuticals & Biotechnology,domestic_equity,0.021099999999999997,Large Cap,99
+sbi_elss,2026-11-30,INE813H01021,Torrent Power Ltd.,Power,domestic_equity,0.02,Mid Cap,143
+sbi_elss,2026-11-30,INE066A01021,Eicher Motors Ltd.,Automobiles,domestic_equity,0.018000000000000002,Large Cap,43
+sbi_elss,2026-11-30,INE044A01036,Sun Pharmaceutical Industries Ltd.,Pharmaceuticals & Biotechnology,domestic_equity,0.0163,Large Cap,13
+sbi_elss,2026-11-30,INE795G01014,HDFC Life Insurance Company Ltd.,Insurance,domestic_equity,0.0149,Large Cap,65
+sbi_elss,2026-11-30,INE121A01024,Cholamandalam Investment & Finance Co. Ltd.,Finance,domestic_equity,0.0143,Large Cap,70
+sbi_elss,2026-11-30,INE038A01020,Hindalco Industries Ltd.,Non - Ferrous Metals,domestic_equity,0.0129,Large Cap,39
+sbi_elss,2026-11-30,INE585B01010,Maruti Suzuki India Ltd.,Automobiles,domestic_equity,0.0127,Large Cap,12
+sbi_elss,2026-11-30,INE021A01026,Asian Paints Ltd.,Consumer Durables,domestic_equity,0.0123,Large Cap,38
+sbi_elss,2026-11-30,INE028A01039,Bank of Baroda,Banks,domestic_equity,0.0123,Large Cap,58
+sbi_elss,2026-11-30,INE121J01017,Indus Towers Ltd.,Telecom - Services,domestic_equity,0.0115,Large Cap,92
+sbi_elss,2026-11-30,INE216A01030,Britannia Industries Ltd.,Food Products,domestic_equity,0.011200000000000002,Large Cap,71
+sbi_elss,2026-11-30,INE048G01026,Navin Fluorine International Ltd.,Chemicals & Petrochemicals,domestic_equity,0.0111,Small Cap,251
+sbi_elss,2026-11-30,INE467B01029,Tata Consultancy Services Ltd.,IT - Software,domestic_equity,0.010700000000000001,Large Cap,6
+sbi_elss,2026-11-30,INE101A01026,Mahindra & Mahindra Ltd.,Automobiles,domestic_equity,0.0106,Large Cap,14
+sbi_elss,2026-11-30,INE105A01035,TVS Holdings Ltd.,Finance,domestic_equity,0.0106,Small Cap,274
+sbi_elss,2026-11-30,INE775A01035,Samvardhana Motherson International Ltd.,Auto Components,domestic_equity,0.0105,Large Cap,77
+sbi_elss,2026-11-30,INE1TAE01010,Tata Motors Ltd.,"Agricultural, Commercial & Construction Vehicles",domestic_equity,0.0104,Large Cap,54
+sbi_elss,2026-11-30,INE536A01023,Grindwell Norton Ltd.,Industrial Products,domestic_equity,0.009899999999999999,Small Cap,361
+sbi_elss,2026-11-30,INE732I01021,Angel One Ltd.,Capital Markets,domestic_equity,0.0098,Small Cap,299
+sbi_elss,2026-11-30,INE257A01026,Bharat Heavy Electricals Ltd.,Electrical Equipment,domestic_equity,0.0095,Large Cap,98
+sbi_elss,2026-11-30,INE931S01010,Adani Energy Solutions Ltd.,Power,domestic_equity,0.0091,Large Cap,63
+sbi_elss,2026-11-30,INE388Y01029,FSN E-Commerce Ventures Ltd.,Retailing,domestic_equity,0.009000000000000001,Mid Cap,141
+sbi_elss,2026-11-30,INE323A01026,Bosch Ltd.,Auto Components,domestic_equity,0.009000000000000001,Mid Cap,101
+sbi_elss,2026-11-30,INE956O01016,Lenskart Solutions Ltd.,Retailing,domestic_equity,0.0089,Mid Cap,125
+sbi_elss,2026-11-30,INE148O01028,Delhivery Ltd.,Transport Services,domestic_equity,0.0085,Small Cap,253
+sbi_elss,2026-11-30,INE406A01037,Aurobindo Pharma Ltd.,Pharmaceuticals & Biotechnology,domestic_equity,0.0085,Mid Cap,138
+sbi_elss,2026-11-30,INE513A01022,Schaeffler India Ltd.,Auto Components,domestic_equity,0.0084,Mid Cap,168
+sbi_elss,2026-11-30,INE813A01018,Mahindra Lifespace Developers Ltd.,Realty,domestic_equity,0.0083,Small Cap,652
+sbi_elss,2026-11-30,INE465A01025,Bharat Forge Ltd.,Auto Components,domestic_equity,0.008199999999999999,Mid Cap,127
+sbi_elss,2026-11-30,INE213A01029,Oil & Natural Gas Corporation Ltd.,Oil,domestic_equity,0.008199999999999999,Large Cap,24
+sbi_elss,2026-11-30,INE027H01010,Max Healthcare Institute Ltd.,Healthcare Services,domestic_equity,0.0077,Mid Cap,111
+sbi_elss,2026-11-30,INE191H01014,PVR Inox Ltd.,Entertainment,domestic_equity,0.0075,Small Cap,569
+sbi_elss,2026-11-30,INE081A01020,Tata Steel Ltd.,Ferrous Metals,domestic_equity,0.0075,Large Cap,36
+sbi_elss,2026-11-30,INE916U01025,Sheela Foam Ltd.,Consumer Durables,domestic_equity,0.0070999999999999995,Small Cap,711
+sbi_elss,2026-11-30,INE121E01018,JSW Energy Ltd.,Power,domestic_equity,0.006500000000000001,Mid Cap,121
+sbi_elss,2026-11-30,INE062A01020,State Bank of India,Banks,domestic_equity,0.0064,Large Cap,4
+sbi_elss,2026-11-30,INE765G01017,ICICI Lombard General Insurance Company Ltd.,Insurance,domestic_equity,0.0063,Mid Cap,122
+sbi_elss,2026-11-30,INE0Q3R01026,Sundaram Clayton Ltd.,Auto Components,domestic_equity,0.006,Small Cap,988
+sbi_elss,2026-11-30,INE466L01038,360 ONE WAM Ltd.,Capital Markets,domestic_equity,0.005699999999999999,Mid Cap,211
+sbi_elss,2026-11-30,INE084A01016,Bank of India,Banks,domestic_equity,0.005600000000000001,Mid Cap,155
+sbi_elss,2026-11-30,INE274J01014,Oil India Ltd.,Oil,domestic_equity,0.0055000000000000005,Mid Cap,140
+sbi_elss,2026-11-30,INE0HOQ01053,Billionbrains Garage Ventures Ltd.,Capital Markets,domestic_equity,0.0055000000000000005,Large Cap,95
+sbi_elss,2026-11-30,INE070A01015,Shree Cement Ltd.,Cement & Cement Products,domestic_equity,0.0052,Mid Cap,120
+sbi_elss,2026-11-30,INE298A01020,Cummins India Ltd.,Industrial Products,domestic_equity,0.005,Large Cap,72
+sbi_elss,2026-11-30,INE217B01036,Kajaria Ceramics Ltd.,Consumer Durables,domestic_equity,0.0049,Small Cap,396
+sbi_elss,2026-11-30,INE522D01027,Manappuram Finance Ltd.,Finance,domestic_equity,0.0049,Small Cap,307
+sbi_elss,2026-11-30,INE361B01024,Divi's Laboratories Ltd.,Pharmaceuticals & Biotechnology,domestic_equity,0.0048,Large Cap,50
+sbi_elss,2026-11-30,INE296A01032,Bajaj Finance Ltd.,Finance,domestic_equity,0.004699999999999999,Large Cap,7
+sbi_elss,2026-11-30,INE718I01012,JSW Cement Ltd.,Cement & Cement Products,domestic_equity,0.0046,Small Cap,387
+sbi_elss,2026-11-30,INE463A01038,Berger Paints India Ltd.,Consumer Durables,domestic_equity,0.0046,Mid Cap,188
+sbi_elss,2026-11-30,INE376G01013,Biocon Ltd.,Pharmaceuticals & Biotechnology,domestic_equity,0.0045000000000000005,Mid Cap,173
+sbi_elss,2026-11-30,INE036D01028,Karur Vysya Bank Ltd.,Banks,domestic_equity,0.0045000000000000005,Small Cap,279
+sbi_elss,2026-11-30,INE149A01033,Cholamandalam Financial Holdings Ltd.,Finance,domestic_equity,0.0045000000000000005,Small Cap,264
+sbi_elss,2026-11-30,INE683A01023,The South Indian Bank Ltd.,Banks,domestic_equity,0.0044,Small Cap,534
+sbi_elss,2026-11-30,INE787D01026,Balkrishna Industries Ltd.,Auto Components,domestic_equity,0.0042,Mid Cap,210
+sbi_elss,2026-11-30,INE129A01019,GAIL (India) Ltd.,Gas,domestic_equity,0.004,Large Cap,100
+sbi_elss,2026-11-30,INE797F01020,Jubilant Foodworks Ltd.,Leisure Services,domestic_equity,0.0039000000000000003,Small Cap,258
+sbi_elss,2026-11-30,INE995S01015,Niva Bupa Health Insurance Company Ltd.,Insurance,domestic_equity,0.0037,Small Cap,441
+sbi_elss,2026-11-30,INE093A01041,Hexaware Technologies Ltd.,IT - Software,domestic_equity,0.0036,Small Cap,254
+sbi_elss,2026-11-30,INE018E01016,SBI Cards & Payment Services Ltd.,Finance,domestic_equity,0.0034999999999999996,Mid Cap,161
+sbi_elss,2026-11-30,INE154A01025,ITC Ltd.,Diversified FMCG,domestic_equity,0.0034999999999999996,Large Cap,17
+sbi_elss,2026-11-30,INE967H01025,Krishna Institute of Medical Sciences Ltd.,Healthcare Services,domestic_equity,0.0031,Small Cap,285
+sbi_elss,2026-11-30,INE006I01046,Astral Ltd.,Industrial Products,domestic_equity,0.0031,Mid Cap,217
+sbi_elss,2026-11-30,INE450D01021,Pitti Engineering Ltd.,Industrial Manufacturing,domestic_equity,0.003,Small Cap,942
+sbi_elss,2026-11-30,INE0OJW01016,Rossell Techsys Ltd.,Aerospace & Defense,domestic_equity,0.0027,Small Cap,965
+sbi_elss,2026-11-30,INE578A01017,HeidelbergCement India Ltd.,Cement & Cement Products,domestic_equity,0.0024,Small Cap,909
+sbi_elss,2026-11-30,INE804L01022,Medplus Health Services Ltd.,Retailing,domestic_equity,0.0022,Small Cap,555
+sbi_elss,2026-11-30,INE940H01022,Pearl Global Industries Ltd.,Textiles & Apparels,domestic_equity,0.0021,Small Cap,658
+sbi_elss,2026-11-30,INE660A01013,Sundaram Finance Ltd.,Finance,domestic_equity,0.002,Mid Cap,192
+sbi_elss,2026-11-30,INE745G01043,Multi Commodity Exchange of India Ltd.,Capital Markets,domestic_equity,0.0019,Mid Cap,157
+sbi_elss,2026-11-30,INE151A01013,Tata Communications Ltd.,Telecom - Services,domestic_equity,0.0017000000000000001,Mid Cap,201
+sbi_elss,2026-11-30,INE325A01013,Timken India Ltd.,Industrial Products,domestic_equity,0.0015,Small Cap,305
+sbi_elss,2026-11-30,INE123W01016,SBI Life Insurance Co. Ltd.,Insurance,domestic_equity,0.0015,Large Cap,45
+sbi_elss,2026-11-30,INE501A01019,Deepak Fertilizers and Petrochemicals Corporation Ltd.,Chemicals & Petrochemicals,domestic_equity,0.0012,Small Cap,421
+sbi_elss,2026-11-30,INE343H01029,Solar Industries India Ltd.,Chemicals & Petrochemicals,domestic_equity,0.0008,Large Cap,73
+sbi_elss,2026-11-30,INE152A01029,Thermax Ltd.,Electrical Equipment,domestic_equity,0.0003,Mid Cap,212
+sbi_elss,2026-11-30,INE661T01029,Paras Healthcare Ltd.,Healthcare Services,domestic_equity,0.0002,Unclassified,
+sbi_elss,2026-11-30,INE216P01012,Aavas Financiers Ltd.,Finance,domestic_equity,0.0001,Small Cap,537
+sbi_elss,2026-11-30,INE122R01018,Manpasand Beverages Ltd.,Beverages,domestic_equity,0.0,Unclassified,
+sbi_elss,2026-11-30,INE105A04039,TVS Holdings Ltd.,CARE AA+,debt,0.0004,Non-Equity,
+sbi_elss,2026-11-30,IN002026Z326,364 DAY T-BILL 11.11.27,Sovereign,debt,0.0011,Non-Equity,
+sbi_elss,2026-11-30,,TREPS,,cash,0.036699999999999997,Non-Equity,
+sbi_elss,2026-11-30,,Net Receivable / Payable,,cash,0.0039000000000000003,Non-Equity,
+hdfc_n50,2026-11-30,INE040A01034,HDFC Bank Ltd.£,Banks,domestic_equity,0.1109,Large Cap,2
+hdfc_n50,2026-11-30,INE090A01021,ICICI Bank Ltd.,Banks,domestic_equity,0.1,Large Cap,5
+hdfc_n50,2026-11-30,INE002A01018,Reliance Industries Ltd.,Petroleum Products,domestic_equity,0.0765,Large Cap,1
+hdfc_n50,2026-11-30,INE397D01024,Bharti Airtel Ltd.,Telecom - Services,domestic_equity,0.054000000000000006,Large Cap,3
+hdfc_n50,2026-11-30,INE018A01030,Larsen and Toubro Ltd.,Construction,domestic_equity,0.0407,Large Cap,8
+hdfc_n50,2026-11-30,INE062A01020,State Bank of India,Banks,domestic_equity,0.0398,Large Cap,4
+hdfc_n50,2026-11-30,INE009A01021,Infosys Limited,IT - Software,domestic_equity,0.0346,Large Cap,9
+hdfc_n50,2026-11-30,INE238A01034,Axis Bank Ltd.,Banks,domestic_equity,0.0331,Large Cap,15
+hdfc_n50,2026-11-30,INE237A01036,Kotak Mahindra Bank Limited,Banks,domestic_equity,0.031200000000000002,Large Cap,16
+hdfc_n50,2026-11-30,INE101A01026,Mahindra & Mahindra Ltd.,Automobiles,domestic_equity,0.0259,Large Cap,14
+hdfc_n50,2026-11-30,INE296A01032,Bajaj Finance Ltd.,Finance,domestic_equity,0.0248,Large Cap,7
+hdfc_n50,2026-11-30,INE154A01025,ITC LIMITED,Diversified FMCG,domestic_equity,0.0248,Large Cap,17
+hdfc_n50,2026-11-30,INE758T01015,Eternal Limited,Retailing,domestic_equity,0.0229,Large Cap,37
+hdfc_n50,2026-11-30,INE467B01029,Tata Consultancy Services Ltd.,IT - Software,domestic_equity,0.022000000000000002,Large Cap,6
+hdfc_n50,2026-11-30,INE044A01036,Sun Pharmaceutical Industries Ltd.,Pharmaceuticals & Biotechnology,domestic_equity,0.0173,Large Cap,13
+hdfc_n50,2026-11-30,INE280A01028,Titan Company Ltd.,Consumer Durables,domestic_equity,0.0161,Large Cap,18
+hdfc_n50,2026-11-30,INE030A01027,Hindustan Unilever Ltd.,Diversified FMCG,domestic_equity,0.0158,Large Cap,10
+hdfc_n50,2026-11-30,INE585B01010,Maruti Suzuki India Limited,Automobiles,domestic_equity,0.0149,Large Cap,12
+hdfc_n50,2026-11-30,INE118H01025,Bombay Stock Exchange Limited (BSE),Capital Markets,domestic_equity,0.0137,Large Cap,74
+hdfc_n50,2026-11-30,INE733E01010,NTPC Limited,Power,domestic_equity,0.0132,Large Cap,20
+hdfc_n50,2026-11-30,INE481G01011,UltraTech Cement Limited,Cement & Cement Products,domestic_equity,0.0126,Large Cap,22
+hdfc_n50,2026-11-30,INE860A01027,HCL Technologies Ltd.,IT - Software,domestic_equity,0.0125,Large Cap,19
+hdfc_n50,2026-11-30,INE263A01024,Bharat Electronics Ltd.,Aerospace & Defense,domestic_equity,0.012199999999999999,Large Cap,25
+hdfc_n50,2026-11-30,INE742F01042,Adani Ports & Special Economic Zone,Transport Infrastructure,domestic_equity,0.012,Large Cap,21
+hdfc_n50,2026-11-30,INE081A01020,Tata Steel Ltd.,Ferrous Metals,domestic_equity,0.011399999999999999,Large Cap,36
+hdfc_n50,2026-11-30,INE038A01020,Hindalco Industries Ltd.,Non - Ferrous Metals,domestic_equity,0.0111,Large Cap,39
+hdfc_n50,2026-11-30,INE721A01047,Shriram Finance Ltd.,Finance,domestic_equity,0.0109,Large Cap,42
+hdfc_n50,2026-11-30,INE646L01027,InterGlobe Aviation Ltd.,Transport Services,domestic_equity,0.0106,Large Cap,48
+hdfc_n50,2026-11-30,INE019A01038,JSW Steel Ltd.,Ferrous Metals,domestic_equity,0.0106,Large Cap,26
+hdfc_n50,2026-11-30,INE752E01010,Power Grid Corporation of India Ltd.,Power,domestic_equity,0.0105,Large Cap,32
+hdfc_n50,2026-11-30,INE047A01021,Grasim Industries Ltd.,Cement & Cement Products,domestic_equity,0.0101,Large Cap,44
+hdfc_n50,2026-11-30,INE669C01036,Tech Mahindra Ltd.,IT - Software,domestic_equity,0.01,Large Cap,59
+hdfc_n50,2026-11-30,INE021A01026,Asian Paints Limited,Consumer Durables,domestic_equity,0.0095,Large Cap,38
+hdfc_n50,2026-11-30,INE917I01010,Bajaj Auto Limited,Automobiles,domestic_equity,0.0095,Large Cap,31
+hdfc_n50,2026-11-30,INE066A01021,Eicher Motors Ltd.,Automobiles,domestic_equity,0.0092,Large Cap,43
+hdfc_n50,2026-11-30,INE918I01026,Bajaj Finserv Ltd.,Finance,domestic_equity,0.0091,Large Cap,27
+hdfc_n50,2026-11-30,INE849A01020,Trent Ltd.,Retailing,domestic_equity,0.0091,Large Cap,60
+hdfc_n50,2026-11-30,INE239A01024,Nestle India Ltd.,Food Products,domestic_equity,0.0079,Large Cap,34
+hdfc_n50,2026-11-30,INE522F01014,Coal India Ltd.,Consumable Fuels,domestic_equity,0.0078000000000000005,Large Cap,30
+hdfc_n50,2026-11-30,INE437A01024,Apollo Hospitals Enterprise Ltd.,Healthcare Services,domestic_equity,0.0077,Large Cap,97
+hdfc_n50,2026-11-30,INE423A01024,ADANI ENTERPRISES LIMTIED,Metals & Minerals Trading,domestic_equity,0.0074,Large Cap,28
+hdfc_n50,2026-11-30,INE213A01029,Oil & Natural Gas Corporation Ltd.,Oil,domestic_equity,0.0072,Large Cap,24
+hdfc_n50,2026-11-30,INE123W01016,SBI Life Insurance Company Ltd.,Insurance,domestic_equity,0.006999999999999999,Large Cap,45
+hdfc_n50,2026-11-30,INE089A01031,Dr Reddys Laboratories Ltd.,Pharmaceuticals & Biotechnology,domestic_equity,0.0069,Mid Cap,104
+hdfc_n50,2026-11-30,INE059A01026,Cipla Ltd.,Pharmaceuticals & Biotechnology,domestic_equity,0.0068000000000000005,Large Cap,99
+hdfc_n50,2026-11-30,INE027H01010,Max Healthcare Institute Limited,Healthcare Services,domestic_equity,0.006500000000000001,Mid Cap,111
+hdfc_n50,2026-11-30,INE758E01017,Jio Financial Services Limited,Finance,domestic_equity,0.0060999999999999995,Large Cap,53
+hdfc_n50,2026-11-30,INE192A01025,Tata Consumer Products Limited,Agricultural Food & Other Products,domestic_equity,0.006,Large Cap,94
+hdfc_n50,2026-11-30,INE795G01014,HDFC Life Insurance Company Limited,Insurance,domestic_equity,0.0053,Large Cap,65
+hdfc_n50,2026-11-30,INE155A01022,Tata Motors Passenger Vehicles Limited,Automobiles,domestic_equity,0.0045000000000000005,Large Cap,79
+hdfc_n50,2026-11-30,,TREPS - Tri-party Repo,,cash,0.0007000000000000001,Non-Equity,
+hdfc_n50,2026-11-30,,Net Current Assets,,cash,-0.0009,Non-Equity,

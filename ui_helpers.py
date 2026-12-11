@@ -38,9 +38,10 @@ def format_inr_exact(amount: float | None, *, decimals: int = 0) -> str:
     val = abs(float(amount))
     if decimals <= 0:
         return f"{sign}₹{_indian_comma_int(int(round(val)))}"
-    whole = int(val)
-    frac = f"{val - whole:.{decimals}f}"[1:]
-    return f"{sign}₹{_indian_comma_int(whole)}{frac}"
+    scale = 10 ** decimals
+    scaled = int(round(val * scale))
+    whole, frac_num = divmod(scaled, scale)
+    return f"{sign}₹{_indian_comma_int(whole)}.{frac_num:0{decimals}d}"
 
 
 def format_inr(amount: float | None, *, compact: bool = True) -> str:
@@ -134,8 +135,17 @@ def load_workspace_data(
         tri_by_bench[bid] = df_tri
         tri_reports.append(validate_tri_dataframe(df_tri, bid))
 
+    import yaml
+
     validation_report = build_fund_validation_report(holdings_df, excluded_df)
     holdings_as_of = pd.Timestamp(holdings_df["as_of_date"].iloc[0]).strftime("%Y-%m-%d")
+
+    amfi_as_of = "Unknown"
+    ing_path = Path(funds_config_path).parent / "ingestion.yaml"
+    if ing_path.exists():
+        with ing_path.open("r", encoding="utf-8") as fh:
+            ing_cfg = yaml.safe_load(fh) or {}
+        amfi_as_of = str(ing_cfg.get("amfi", {}).get("as_of_date") or amfi_as_of)
 
     return {
         "app_config": app_cfg,
@@ -147,6 +157,7 @@ def load_workspace_data(
         "tri_reports": tri_reports,
         "validation_report": validation_report,
         "holdings_as_of": holdings_as_of,
+        "amfi_as_of": amfi_as_of,
     }
 
 
@@ -224,11 +235,19 @@ def generate_rule_based_findings(
         cash_w = float(
             asset_df.loc[asset_df["asset_type"] == "cash", "exposure"].sum()
         )
+        non_eq_w = float(
+            asset_df.loc[
+                ~asset_df["asset_type"].isin({"domestic_equity", "foreign_equity"}),
+                "exposure",
+            ].sum()
+        )
+        other_eq_w = float(mcap_map.get("Foreign", 0.0)) + float(mcap_map.get("Unclassified", 0.0))
         findings.append(
             f"Portfolio allocation is {mcap_map.get('Large Cap', 0.0) * 100:.1f}% Large Cap, "
             f"{mcap_map.get('Mid Cap', 0.0) * 100:.1f}% Mid Cap, "
-            f"{mcap_map.get('Small Cap', 0.0) * 100:.1f}% Small Cap, and "
-            f"{cash_w * 100:.1f}% cash/TREPS."
+            f"{mcap_map.get('Small Cap', 0.0) * 100:.1f}% Small Cap, "
+            f"{other_eq_w * 100:.1f}% Foreign/Unclassified equity, and "
+            f"{non_eq_w * 100:.1f}% non-equity ({cash_w * 100:.1f}% cash/TREPS)."
         )
 
     ranked = rank_similar_pairs(overlap_matrix)

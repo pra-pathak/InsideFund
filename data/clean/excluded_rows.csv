@@ -1,0 +1,797 @@
+fund_id,row_number,instrument_name,isin,raw_weight,reason
+icici_lc,5,Equity & Equity Related Instruments (Note -1),,0.9592808280446998,section_header_with_subtotal
+icici_lc,7,Listed / Awaiting Listing On Stock Exchanges,,0.9592808280446998,section_header_with_subtotal
+icici_lc,86,Unlisted,,Nil,nil_section_placeholder
+icici_lc,88,Debt Instruments,,Nil,nil_section_placeholder
+icici_lc,90,Listed / Awaiting Listing On Stock Exchanges,,Nil,nil_section_placeholder
+icici_lc,92,Securitized Debt Instruments,,Nil,nil_section_placeholder
+icici_lc,94,Term Deposits,,Nil,nil_section_placeholder
+icici_lc,96,Deposits (maturity not exceeding 91 days),,Nil,nil_section_placeholder
+icici_lc,98,Deposits (Placed as Margin),,Nil,nil_section_placeholder
+icici_lc,100,Money Market Instruments,,0.0075490059224,section_header_with_subtotal
+icici_lc,102,Certificate of Deposits,,Nil,nil_section_placeholder
+icici_lc,104,Commercial Papers,,Nil,nil_section_placeholder
+icici_lc,106,Treasury Bills,,0.0075490059224,section_header_with_subtotal
+icici_lc,119,Units of Real Estate Investment Trust (REITs),,Nil,nil_section_placeholder
+icici_lc,121,Units of an Alternative Investment Fund (AIF),,Nil,nil_section_placeholder
+icici_lc,125,Others,,0.0013775669704,section_header_with_subtotal
+icici_lc,129,Total Net Assets,,0.999999999995695,grand_total_row
+icici_lc,131,Details of Stock Future / Index Future,,,post_grand_total_disclosure
+icici_lc,132,Company/Issuer/Instrument Name,ISIN,% to Nav,post_grand_total_disclosure
+icici_lc,133,Stock / Index Futures,,,post_grand_total_disclosure
+icici_lc,134,Tata Steel Ltd. $$,,0.0007562212624,post_grand_total_disclosure
+icici_lc,135,HDFC Life Insurance Company Ltd $$,,0.0007365849676,post_grand_total_disclosure
+icici_lc,136,Tata Motors Passenger Vehicles Limited $$,,0.0001101354549,post_grand_total_disclosure
+icici_lc,140,Note- 1 : Index/ Stock futures are provided towards end of the table.,,,post_grand_total_disclosure
+icici_lc,144,Notes,,,post_grand_total_disclosure
+icici_lc,145,"1. Details of security in default beyond its maturity date and its % to NAV as on Nov 30,2026",Nil,,post_grand_total_disclosure
+icici_lc,146,2. Total Value and Percentage of Non Traded/Unlisted/Unquoted/Illiquid shares,Nil,,post_grand_total_disclosure
+icici_lc,147,3. ICICI Prudential Large Cap Fund - NAV & Dividend,,,post_grand_total_disclosure
+icici_lc,149,Plan Name,NAV per Unit - 30-Oct-2026,,post_grand_total_disclosure
+icici_lc,150,Growth Option,102.62,,post_grand_total_disclosure
+icici_lc,151,IDCW Option,27.67,,post_grand_total_disclosure
+icici_lc,152,Direct Plan - Growth Option,113.46,,post_grand_total_disclosure
+icici_lc,153,Direct Plan - IDCW Option,57.41,,post_grand_total_disclosure
+icici_lc,155,4. Total outstanding exposure in derivatives instrument,Refer Annexure,,post_grand_total_disclosure
+icici_lc,156,"5. Total market value of Investment in Foreign Securities / ADRs / GDRs / Overseas ETFs as on Nov 30,2026",Nil,,post_grand_total_disclosure
+icici_lc,157,6. Portfolio turnover Ratio,0.94 times,,post_grand_total_disclosure
+icici_lc,158,7. Details of Term deposits placed as margin,Nil,,post_grand_total_disclosure
+icici_lc,160,Non-Convertible debentures / Bonds & Zero Coupon Bonds / Deep Discount Bonds / Certificate of Deposits / Commercial Papers are considered as Traded based on the information provided by external agencies.,,,post_grand_total_disclosure
+icici_lc,161,$$ - Derivatives.,,,post_grand_total_disclosure
+icici_lc,162,^ Value Less than 0.01% of NAV in absolute terms.,,,post_grand_total_disclosure
+icici_lc,163,"For the Instrument/security whose final ISIN is yet to be assigned, disclosure of ISIN has been made as per the details provided by external agencies.",,,post_grand_total_disclosure
+icici_lc,164,"@ As per AMFI Best Practices Guidelines Circular No. 91/ 2020 - 21 dated March 24, 2021 on Valuation of AT-1 Bonds and Tier 2 Bonds, Yield to call is disclosed for AT-1 Bonds and Tier 2 Bonds issued by Banks as provided by Valuation agencies. As per SEBI Circular SEBI/HO/IMD/PoD1/CIR/P/2024/106 dated August 05, 2024, valuation of AT-1 Bonds are done on Yield to Call basis w.e.f. August 07, 2024. YTC of AT-1 Bonds are now same as it’s YTM% and hence it is not disclosed separately under YTC%.",,,post_grand_total_disclosure
+icici_lc,165,"For Instances of Deviation In valuation Of Securities as per SEBI master circular ref no HO/24/13/11(1)2026-IMD-POD-1/I/7602/2026 dated March 20, 2026. Refer link: https://www.icicipruamc.com/about-us/statutory-disclosures?currentTabFilter=OtherDisclosures&&subCatTabFilter=deviationinvaluationofsecurities",,,post_grand_total_disclosure
+icici_lc,166,"As per AMFI Best Practices Guidelines Circular No. AMFI/ 35P/ MEM-COR/ 72 / 2022-23 dated December 31, 2022 on Standard format for disclosure Portfolio YTM for Debt Schemes, Yield of the instrument is disclosed on annualized basis as provided by Valuation agencies.",,,post_grand_total_disclosure
+icici_lc,169,Scheme Riskometer,,,post_grand_total_disclosure
+icici_lc,184,Benchmark Riskometer,,,post_grand_total_disclosure
+icici_lc,185,Benchmark name - Nifty 100 TRI,,,post_grand_total_disclosure
+nippon_lc,5,Equity & Equity related,,,section_header
+nippon_lc,6,(a) Listed / awaiting listing on Stock Exchanges,,,section_header
+nippon_lc,73,Subtotal,,0.994,subtotal_or_total_row
+nippon_lc,74,(b) UNLISTED,,NIL,nil_section_placeholder
+nippon_lc,75,Subtotal,,NIL,subtotal_or_total_row
+nippon_lc,76,Total,,0.994,subtotal_or_total_row
+nippon_lc,77,Money Market Instruments,,,section_header
+nippon_lc,78,Triparty Repo/ Reverse Repo Instrument,,,section_header
+nippon_lc,80,Total,,0.0051,subtotal_or_total_row
+nippon_lc,81,OTHERS,,,section_header
+nippon_lc,83,Total,,0,subtotal_or_total_row
+nippon_lc,85,GRAND TOTAL,,1,grand_total_row
+nippon_lc,88,$ Less Than 0.01% of NAV,,,post_grand_total_disclosure
+nippon_lc,90,Scheme & Benchmark Riskometer(s) mentioned are as per the latest details available with the AMC.,,,post_grand_total_disclosure
+nippon_lc,91,Classification for Traded or Non Traded instruments are done on the basis of information provided by CRISIL and ICRA for last business day.,,,post_grand_total_disclosure
+nippon_lc,93,Notes:,Notes:,,post_grand_total_disclosure
+nippon_lc,94,(1) Security matured and below investment grade or default as on 30th Nov 2026 is Rs.Nil and its percentage to Net Asset Value is Nil,(1) Security matured and below investment grade or default as on 30th Nov 2026 is Rs.Nil and its percentage to Net Asset Value is Nil,,post_grand_total_disclosure
+nippon_lc,95,(2) Aggregate value of illiquid equity shares of the fund amounts to Rs.NIL and their percentage to Net Asset value is NIL.,(2) Aggregate value of illiquid equity shares of the fund amounts to Rs.NIL and their percentage to Net Asset value is NIL.,,post_grand_total_disclosure
+nippon_lc,96,(3) Plan/Option wise per unit Net Asset Values (NAV) are as follows:,(3) Plan/Option wise per unit Net Asset Values (NAV) are as follows:,,post_grand_total_disclosure
+nippon_lc,97,NAV per unit (Rs),Face Value Per Unit Rs 10 per unit,,post_grand_total_disclosure
+nippon_lc,98,"As on October 30, 2026",Plan/Option,,post_grand_total_disclosure
+nippon_lc,99,85.2178,Regular Plan-Bonus Option,,post_grand_total_disclosure
+nippon_lc,100,96.0377,Direct Plan-Bonus Option,,post_grand_total_disclosure
+nippon_lc,101,96.0377,Direct Plan-Growth Option,,post_grand_total_disclosure
+nippon_lc,102,38.1979,Direct Plan-IDCW Option,,post_grand_total_disclosure
+nippon_lc,103,85.2178,Regular Plan-Growth Option,,post_grand_total_disclosure
+nippon_lc,104,24.915,Regular Plan-IDCW Option,,post_grand_total_disclosure
+nippon_lc,105,"(4) Dividend declared during the Month ended Nov 30, 2026 is Nil.","(4) Dividend declared during the Month ended Nov 30, 2026 is Nil.",,post_grand_total_disclosure
+nippon_lc,106,"(5) Total outstanding exposure in derivative instruments As on Nov 30, 2026 is Nil. Disclosure for derivative transactions as required by SEBI circular Cir/IMD/DF/11/2010 dated 18 August 2010, please refer to Derivative Disclosure Table.","(5) Total outstanding exposure in derivative instruments As on Nov 30, 2026 is Nil. Disclosure for derivative transactions as required by SEBI circular Cir/IMD/DF/11/2010 dated 18 August 2010, please refer to Derivative Disclosure Table.",,post_grand_total_disclosure
+nippon_lc,107,"(6) Total Market value of investments in foreign securities/ADRs/GDRs as at Nov 30, 2026 is Nil.","(6) Total Market value of investments in foreign securities/ADRs/GDRs as at Nov 30, 2026 is Nil.",,post_grand_total_disclosure
+nippon_lc,108,"(7) During the period, the portfolio turnover ratio is 0.41 times.","(7) During the period, the portfolio turnover ratio is 0.41 times.",,post_grand_total_disclosure
+nippon_lc,109,(8) The details of repo transactions of the scheme in corporate debt securities : Nil,(8) The details of repo transactions of the scheme in corporate debt securities : Nil,,post_grand_total_disclosure
+nippon_lc,111,Derivatives disclosure Table,,,post_grand_total_disclosure
+nippon_lc,112,Hedging positions through futures as at 30 Nov 2026: Nil.,Hedging positions through futures as at 30 Nov 2026: Nil.,,post_grand_total_disclosure
+nippon_lc,113,Total % of existing assets hedged through futures: Nil.,Total % of existing assets hedged through futures: Nil.,,post_grand_total_disclosure
+nippon_lc,114,For the Month ended 30 Nov 2026 following details specified for hedging transactions through futures which have been squared off/expired: Nil.,For the Month ended 30 Nov 2026 following details specified for hedging transactions through futures which have been squared off/expired: Nil.,,post_grand_total_disclosure
+nippon_lc,117,Other than hedging position through futures as at 30 Nov 2026: Nil,Other than hedging position through futures as at 30 Nov 2026: Nil,,post_grand_total_disclosure
+nippon_lc,118,Total exposure due to futures (non hedging positions) as a % of net assets: Nil.,Total exposure due to futures (non hedging positions) as a % of net assets: Nil.,,post_grand_total_disclosure
+nippon_lc,119,For the Month ended 30 Nov 2026 following details specified for non-hedging transactions through futures which have been squared off/expired: Nil.,For the Month ended 30 Nov 2026 following details specified for non-hedging transactions through futures which have been squared off/expired: Nil.,,post_grand_total_disclosure
+nippon_lc,121,Hedging position through put options as at 30 Nov 2026: Nil.,Hedging position through put options as at 30 Nov 2026: Nil.,,post_grand_total_disclosure
+nippon_lc,122,Total % of existing assets hedged through put options: Nil.,Total % of existing assets hedged through put options: Nil.,,post_grand_total_disclosure
+nippon_lc,123,For the Month ended 30 Nov 2026 following details specified for hedging transactions through options which have already been exercised/expired: Nil.,For the Month ended 30 Nov 2026 following details specified for hedging transactions through options which have already been exercised/expired: Nil.,,post_grand_total_disclosure
+nippon_lc,125,Other than hedging position through options as at 30 Nov 2026: Nil.,Other than hedging position through options as at 30 Nov 2026: Nil.,,post_grand_total_disclosure
+nippon_lc,126,Total exposure through options as a % of net assets: Nil.,Total exposure through options as a % of net assets: Nil.,,post_grand_total_disclosure
+nippon_lc,127,For the Month ended 30 Nov 2026 following details specified with regard to non-hedging transactions through options which have already been exercised/expired: Nil.,For the Month ended 30 Nov 2026 following details specified with regard to non-hedging transactions through options which have already been exercised/expired: Nil.,,post_grand_total_disclosure
+nippon_lc,129,Hedging positions through swaps as at 30 Nov 2026: Nil.,Hedging positions through swaps as at 30 Nov 2026: Nil.,,post_grand_total_disclosure
+nippon_lc,131,Call options written as at 30 Nov 2026: Nil.,Call options written as at 30 Nov 2026: Nil.,,post_grand_total_disclosure
+nippon_lc,132,Call options written as percentage of total market value of equity shares held in the scheme: Nil.,Call options written as percentage of total market value of equity shares held in the scheme: Nil.,,post_grand_total_disclosure
+nippon_lc,133,For the Month ended 30 Nov 2026 following details specified with regard to call options written which have already been exercised/expired: Nil.,For the Month ended 30 Nov 2026 following details specified with regard to call options written which have already been exercised/expired: Nil.,,post_grand_total_disclosure
+nippon_lc,135,Additional notes,,,post_grand_total_disclosure
+nippon_lc,136,1. “NA” in the NAV per unit (Rs.) refers that either there are no investor(s) in the options/ plans/schemes or the scheme is launched during the current Month period.,,,post_grand_total_disclosure
+nippon_lc,137,2. Classification for Traded or Non Traded instruments are done on the basis of information provided by CRISIL and ICRA for last business day.,,,post_grand_total_disclosure
+nippon_lc,138,3. Debt instruments having structured obligations or credit enhancement features have been denoted with suffix as (SO) or (CE) respectively against the ratings of the instrument,,,post_grand_total_disclosure
+nippon_lc,139,BENCHMARK NAME - BSE 100 TRI,,,post_grand_total_disclosure
+nippon_lc,140,SCHEME RISK-O-METER,SCHEME RISK-O-METER,,post_grand_total_disclosure
+ppfas_fc,5,Equity & Equity related,,,section_header
+ppfas_fc,6,(a) Listed / awaiting listing on Stock Exchanges,,,section_header
+ppfas_fc,41,Sub Total,,0.7784,subtotal_or_total_row
+ppfas_fc,42,Arbitrage,,,section_header
+ppfas_fc,66,Sub Total,,0.0124,subtotal_or_total_row
+ppfas_fc,67,(b) Reits,,,section_header
+ppfas_fc,71,Sub Total,,0.0544,subtotal_or_total_row
+ppfas_fc,72,(c) Unlisted,,NIL,nil_section_placeholder
+ppfas_fc,73,Sub Total,,NIL,subtotal_or_total_row
+ppfas_fc,74,Total,,0.8452,subtotal_or_total_row
+ppfas_fc,75,Equity & Equity related Foreign Investments,,,section_header
+ppfas_fc,76,(a) Listed / awaiting listing on Stock Exchanges,,,section_header
+ppfas_fc,81,Sub Total,,0.0943,subtotal_or_total_row
+ppfas_fc,82,(c) Unlisted,,NIL,nil_section_placeholder
+ppfas_fc,83,Sub Total,,NIL,subtotal_or_total_row
+ppfas_fc,84,Total,,0.0943,subtotal_or_total_row
+ppfas_fc,85,Money Market Instruments,,,section_header
+ppfas_fc,86,Certificate of Deposit,,,section_header
+ppfas_fc,111,Sub Total,,0.0162,subtotal_or_total_row
+ppfas_fc,112,Commercial Paper,,,section_header
+ppfas_fc,125,Sub Total,,0.0095,subtotal_or_total_row
+ppfas_fc,126,Treasury Bill,,,section_header
+ppfas_fc,131,Sub Total,,0.0041,subtotal_or_total_row
+ppfas_fc,132,Total,,0.0298,subtotal_or_total_row
+ppfas_fc,133,Others,,,section_header
+ppfas_fc,134,Mutual Fund Units,,,section_header
+ppfas_fc,136,Sub Total,,0.0036,subtotal_or_total_row
+ppfas_fc,137,Reverse Repo / TREPS,,,section_header
+ppfas_fc,139,Sub Total,,0.0288,subtotal_or_total_row
+ppfas_fc,140,Total,,0.0288,subtotal_or_total_row
+ppfas_fc,142,GRAND TOTAL,,1,grand_total_row
+ppfas_fc,144,Derivatives,,,post_grand_total_disclosure
+ppfas_fc,145,Name of the Instrument,Long / (Short),Notes & Symbols,post_grand_total_disclosure
+ppfas_fc,146,Index / Stock Futures,,,post_grand_total_disclosure
+ppfas_fc,147,Reliance Industries Limited December 2026 Future,(Short),,post_grand_total_disclosure
+ppfas_fc,148,Bajaj Finance Limited December 2026 Future,(Short),,post_grand_total_disclosure
+ppfas_fc,149,State Bank of India December 2026 Future,(Short),,post_grand_total_disclosure
+ppfas_fc,150,Canara Bank December 2026 Future,(Short),,post_grand_total_disclosure
+ppfas_fc,151,Sun Pharmaceutical Industries Limited December 2026 Future,(Short),,post_grand_total_disclosure
+ppfas_fc,152,Divi's Laboratories Limited December 2026 Future,(Short),,post_grand_total_disclosure
+ppfas_fc,153,Titan Company Limited December 2026 Future,(Short),,post_grand_total_disclosure
+ppfas_fc,154,UltraTech Cement Limited December 2026 Future,(Short),,post_grand_total_disclosure
+ppfas_fc,155,Hindustan Unilever Limited December 2026 Future,(Short),,post_grand_total_disclosure
+ppfas_fc,156,Oil & Natural Gas Corporation Limited December 2026 Future,(Short),,post_grand_total_disclosure
+ppfas_fc,157,Hindalco Industries Limited December 2026 Future,(Short),,post_grand_total_disclosure
+ppfas_fc,158,TVS Motor Company Limited December 2026 Future,(Short),,post_grand_total_disclosure
+ppfas_fc,159,IndusInd Bank Limited December 2026 Future,(Short),,post_grand_total_disclosure
+ppfas_fc,160,Tata Steel Limited December 2026 Future,(Short),,post_grand_total_disclosure
+ppfas_fc,161,Eicher Motors Limited December 2026 Future,(Short),,post_grand_total_disclosure
+ppfas_fc,162,Hindustan Aeronautics Limited December 2026 Future,(Short),,post_grand_total_disclosure
+ppfas_fc,163,Bajaj Finserv Limited December 2026 Future,(Short),,post_grand_total_disclosure
+ppfas_fc,164,JSW Steel Limited December 2026 Future,(Short),,post_grand_total_disclosure
+ppfas_fc,165,IDFC First Bank Limited December 2026 Future,(Short),,post_grand_total_disclosure
+ppfas_fc,166,Grasim Industries Limited December 2026 Future,(Short),,post_grand_total_disclosure
+ppfas_fc,167,Bharat Electronics Limited December 2026 Future,(Short),,post_grand_total_disclosure
+ppfas_fc,168,Tata Consumer Products Limited December 2026 Future,(Short),,post_grand_total_disclosure
+ppfas_fc,169,Ashok Leyland Limited December 2026 Future,(Short),,post_grand_total_disclosure
+ppfas_fc,170,Sub Total,,,post_grand_total_disclosure
+ppfas_fc,171,Index / Stock Options,,,post_grand_total_disclosure
+ppfas_fc,172,NIFTY 21000 Call June 2027 Option,,,post_grand_total_disclosure
+ppfas_fc,173,Sub Total,,,post_grand_total_disclosure
+ppfas_fc,174,Total,,,post_grand_total_disclosure
+ppfas_fc,176,# Traded,,,post_grand_total_disclosure
+ppfas_fc,177,$ Less Than 0.01% of Net Asset Value,,,post_grand_total_disclosure
+ppfas_fc,178,"~ Yield to Maturity (YTM) as on November 30, 2026",,,post_grand_total_disclosure
+ppfas_fc,179,"^ Pursuant to AMFI circular no. 135/BP/91/2020-21, Yield to Call (YTC) for AT-1 bonds and Tier-2 bonds as on November 30, 2026",,,post_grand_total_disclosure
+ppfas_fc,181,Notes & Symbols :-,,,post_grand_total_disclosure
+ppfas_fc,182,^ The Name of the Industry is in accordance with Industry Classification as recommended by AMFI.,,,post_grand_total_disclosure
+ppfas_fc,183,## The Name of the Industry is in accordance with Industry Classification for Foreign Securities is as per NASDAQ.,,,post_grand_total_disclosure
+ppfas_fc,185,Notes:,,,post_grand_total_disclosure
+ppfas_fc,186,1. Total value provided for securities classified as below investment grade or default and its percentage to NAV - NIL,,,post_grand_total_disclosure
+ppfas_fc,187,Name of security,ISIN Code,,post_grand_total_disclosure
+ppfas_fc,188,(Rs. in Lakhs),,,post_grand_total_disclosure
+ppfas_fc,189,NIL,NIL,,post_grand_total_disclosure
+ppfas_fc,191,2. Total value and percentage of Illiquid Equity Shares: Nil,,,post_grand_total_disclosure
+ppfas_fc,193,3. Plan wise per unit Net Asset Value are as follows:,,,post_grand_total_disclosure
+ppfas_fc,194,Plan / Option,2026-10-30 00:00:00,,post_grand_total_disclosure
+ppfas_fc,195,Parag Parikh Flexi Cap Fund- Direct Plan Growth,89.2332,,post_grand_total_disclosure
+ppfas_fc,196,Parag Parikh Flexi Cap Fund- Regular Plan Growth,81.227,,post_grand_total_disclosure
+ppfas_fc,197,Parag Parikh Flexi Cap Fund - Direct Plan - IDCW,89.2335,,post_grand_total_disclosure
+ppfas_fc,198,Parag Parikh Flexi Cap Fund - Regular Plan - IDCW,81.2272,,post_grand_total_disclosure
+ppfas_fc,200,4. Total IDCW* (Net) declared during the period ended Nov 2026 - Nil,,,post_grand_total_disclosure
+ppfas_fc,202,5. Total Bonus declared during the period ended Nov 2026 - Nil,,,post_grand_total_disclosure
+ppfas_fc,204,6. Total outstanding exposure in derivative instruments as on 30 Nov 2026: (Rs.19737138852),,,post_grand_total_disclosure
+ppfas_fc,205,(Gross exposure means sum of all long and short positions in derivatives),,,post_grand_total_disclosure
+ppfas_fc,207,7. Total investment in Foreign Securities / ADRs / GDRs as on 30 Nov 2026: Rs. 152327525755.67,,,post_grand_total_disclosure
+ppfas_fc,209,8. Total Commission paid in the month of Nov 2026: Rs.203894235.99,,,post_grand_total_disclosure
+ppfas_fc,211,9. Total Brokerage paid for Buying/ Selling of Investment for Nov 2026 is Rs.9939467.74,,,post_grand_total_disclosure
+ppfas_fc,213,10. Portfolio Turnover Ratio (Including Equity Arbitrage): 42.38,,,post_grand_total_disclosure
+ppfas_fc,215,11. Portfolio Turnover Ratio (Excluding Equity Arbitrage): 19.94,,,post_grand_total_disclosure
+ppfas_fc,217,12. Repo transactions in corporate debt securities during the period ending Nov 2026 is Nil.,,,post_grand_total_disclosure
+ppfas_fc,219,13. Deviation from the valuation prices given by valuation agencies: Nil,,,post_grand_total_disclosure
+ppfas_fc,221,14. Disclosure for investments in derivative instruments,,,post_grand_total_disclosure
+ppfas_fc,223,Underlying,Series,Margin maintained in Rs. Lakhs,post_grand_total_disclosure
+ppfas_fc,224,Ashok Leyland Limited,DEC26,40061.8903424,post_grand_total_disclosure
+ppfas_fc,225,Bajaj Finance Limited,DEC26,,post_grand_total_disclosure
+ppfas_fc,226,Bajaj Finserv Limited,DEC26,,post_grand_total_disclosure
+ppfas_fc,227,Bharat Electronics Limited,DEC26,,post_grand_total_disclosure
+ppfas_fc,228,Canara Bank,DEC26,,post_grand_total_disclosure
+ppfas_fc,229,Divi's Laboratories Limited,DEC26,,post_grand_total_disclosure
+ppfas_fc,230,Eicher Motors Limited,DEC26,,post_grand_total_disclosure
+ppfas_fc,231,Grasim Industries Limited,DEC26,,post_grand_total_disclosure
+ppfas_fc,232,Hindustan Aeronautics Limited,DEC26,,post_grand_total_disclosure
+ppfas_fc,233,Hindalco Industries Limited,DEC26,,post_grand_total_disclosure
+ppfas_fc,234,Hindustan Unilever Limited,DEC26,,post_grand_total_disclosure
+ppfas_fc,235,IDFC First Bank Limited,DEC26,,post_grand_total_disclosure
+ppfas_fc,236,IndusInd Bank Limited,DEC26,,post_grand_total_disclosure
+ppfas_fc,237,JSW Steel Limited,DEC26,,post_grand_total_disclosure
+ppfas_fc,238,Oil & Natural Gas Corporation Limited,DEC26,,post_grand_total_disclosure
+ppfas_fc,239,Reliance Industries Limited,DEC26,,post_grand_total_disclosure
+ppfas_fc,240,TVS Motor Company Limited,DEC26,,post_grand_total_disclosure
+ppfas_fc,241,State Bank of India,DEC26,,post_grand_total_disclosure
+ppfas_fc,242,Sun Pharmaceutical Industries Limited,DEC26,,post_grand_total_disclosure
+ppfas_fc,243,Tata Steel Limited,DEC26,,post_grand_total_disclosure
+ppfas_fc,244,Tata Consumer Products Limited,DEC26,,post_grand_total_disclosure
+ppfas_fc,245,Titan Company Limited,DEC26,,post_grand_total_disclosure
+ppfas_fc,246,UltraTech Cement Limited,DEC26,,post_grand_total_disclosure
+ppfas_fc,248,Total %age of existing assets hedged through futures: (1.23%),,,post_grand_total_disclosure
+ppfas_fc,250,"For the period 01-Nov-2026 to 30-Nov-2026, the following details specified for hedging transactions through futures which have been squared off/expired :",,,post_grand_total_disclosure
+ppfas_fc,251,Total Number of contracts where futures were bought (opening balance),,,post_grand_total_disclosure
+ppfas_fc,252,Total Number of contracts where futures were bought,30343,,post_grand_total_disclosure
+ppfas_fc,253,Total Number of contracts where futures were sold (opening balance),30343,,post_grand_total_disclosure
+ppfas_fc,254,Total Number of contracts where futures were sold,0,,post_grand_total_disclosure
+ppfas_fc,255,Gross Notional Value of contracts where futures were bought (opening balance) Rs.,0,,post_grand_total_disclosure
+ppfas_fc,256,Gross Notional Value of contracts where futures were bought Rs.,22205155513.450798,,post_grand_total_disclosure
+ppfas_fc,257,Gross Notional Value of contracts where futures were sold (opening balance) Rs.,19720232158.100002,,post_grand_total_disclosure
+ppfas_fc,258,Gross Notional Value of contracts where futures were sold Rs.,0,,post_grand_total_disclosure
+ppfas_fc,259,Net Profit/Loss value on all contracts combined Rs.,-2484923355.3500004,,post_grand_total_disclosure
+ppfas_fc,260,Exposure created due to over hedging through futures (quantity of hedging position exceeding the quantity of existing position being hedged) is Nil.,,,post_grand_total_disclosure
+ppfas_fc,262,B. Other than Hedging Positions through Futures as on 30-Nov-2026 : Nil,,,post_grand_total_disclosure
+ppfas_fc,264,"For the period 01-Nov-2026 to 30-Nov-2026, the following details specified for Other than hedging transactions through futures which have been squared off/expired :",,,post_grand_total_disclosure
+ppfas_fc,265,Total Number of contracts where futures were bought (opening balance),,,post_grand_total_disclosure
+ppfas_fc,266,Total Number of contracts where futures were bought,2215,,post_grand_total_disclosure
+ppfas_fc,267,Total Number of contracts where futures were sold (opening balance),-,,post_grand_total_disclosure
+ppfas_fc,268,Total Number of contracts where futures were sold,2215,,post_grand_total_disclosure
+ppfas_fc,269,Gross Notional Value of contracts where futures were bought (opening balance) Rs.,-,,post_grand_total_disclosure
+ppfas_fc,270,Gross Notional Value of contracts where futures were bought Rs.,1236786886.3700001,,post_grand_total_disclosure
+ppfas_fc,271,Gross Notional Value of contracts where futures were sold (opening balance) Rs.,-,,post_grand_total_disclosure
+ppfas_fc,272,Gross Notional Value of contracts where futures were sold Rs.,1228966792.5,,post_grand_total_disclosure
+ppfas_fc,273,Net Profit/Loss value on all contracts combined Rs.,-7820093.87,,post_grand_total_disclosure
+ppfas_fc,275,Exposure created due to over hedging through futures (quantity of hedging position exceeding the quantity of existing position being hedged) is Nil.,,,post_grand_total_disclosure
+ppfas_fc,277,C. Hedging Position through Put Option as on 30-Nov-2026 : Nil,,,post_grand_total_disclosure
+ppfas_fc,279,D. Other than Hedging Positions through Options as on 30-Nov-2026 :Nil,,,post_grand_total_disclosure
+ppfas_fc,281,Underlying,Call/Put,,post_grand_total_disclosure
+ppfas_fc,282,NIFTY,Call,,post_grand_total_disclosure
+ppfas_fc,284,Total exposure through options as a % of net assets : 0.00%,,,post_grand_total_disclosure
+ppfas_fc,286,"For the period 01-Nov-2026 to 30-Nov-2026, the following details specified for non-hedging transactions through options which have already been exercised/expired :",,,post_grand_total_disclosure
+ppfas_fc,287,Total Number of contracts entered into,19334,,post_grand_total_disclosure
+ppfas_fc,288,Gross Notional Value of contracts entered into Rs.,12300562425,,post_grand_total_disclosure
+ppfas_fc,289,Net Profit/Loss value on all contracts (treat premium paid as loss) Rs.,30996538.389999997,,post_grand_total_disclosure
+ppfas_fc,291,E. Hedging Positions through swaps as on 30-Nov-2026: Nil,,,post_grand_total_disclosure
+ppfas_fc,294,Lumpsum Investment Performance (Compounded annual returns),,,post_grand_total_disclosure
+ppfas_fc,295,Date,Scheme,"Value of Investment of Rs. 10,000/-",post_grand_total_disclosure
+ppfas_fc,296,PPFCF,PPFCF,PPFCF,post_grand_total_disclosure
+ppfas_fc,297,"Since Inception (24 May, 2013)",0.17533983278625875,88966.2,post_grand_total_disclosure
+ppfas_fc,298,"November 28, 2025 to November 30, 2026 (Last 1 Year)",0.0228180548957313,10229.445088978244,post_grand_total_disclosure
+ppfas_fc,299,"November 30, 2023 to November 30, 2026 (Last 3 Years)",0.12662200921387612,14304.627456024697,post_grand_total_disclosure
+ppfas_fc,300,"November 30, 2021 to November 30, 2026 (Last 5 Years)",0.1209207337290823,17701.51077118373,post_grand_total_disclosure
+ppfas_fc,301,"November 30, 2016 to November 30, 2026 (Last 10 Years)",0.17205383111298334,48961.349865442724,post_grand_total_disclosure
+ppfas_fc,303,SIP Investment Performance - Parag Parikh Flexi Cap Fund - Regular Plan,,,post_grand_total_disclosure
+ppfas_fc,304,"Since Inception (24 May, 2013)","Since Inception (24 May, 2013)","November 30, 2016 to November 30, 2026 (Last 10 Years)",post_grand_total_disclosure
+ppfas_fc,305,Total Amount Invested,1630000,1200000,post_grand_total_disclosure
+ppfas_fc,306,Market value of Investment,5632078.9108575,2905063.96542627,post_grand_total_disclosure
+ppfas_fc,307,Returns (Annualised) (%),16.7948118382246,16.8496667500835,post_grand_total_disclosure
+ppfas_fc,308,Nifty 500 (TRI) Returns (Annualised) (%),13.8357964975965,13.9047928254022,post_grand_total_disclosure
+ppfas_fc,309,Nifty 50 (TRI) Returns (Annualised) (%),12.5756694582117,12.5916418690232,post_grand_total_disclosure
+ppfas_fc,311,SIP Investment Performance - Parag Parikh Flexi Cap Fund - Direct Plan,,,post_grand_total_disclosure
+ppfas_fc,312,"Since Inception (24 May, 2013)","Since Inception (24 May, 2013)","November 30, 2016 to November 30, 2026 (Last 10 Years)",post_grand_total_disclosure
+ppfas_fc,313,Total Amount Invested,1630000,1200000,post_grand_total_disclosure
+ppfas_fc,314,Market value of Investment,6032054.13844074,3055800.65519067,post_grand_total_disclosure
+ppfas_fc,315,Returns (Annualised) (%),17.6778557156385,17.7887045074976,post_grand_total_disclosure
+ppfas_fc,316,Nifty 500 (TRI) Returns (Annualised) (%),13.8357964975965,13.9047928254022,post_grand_total_disclosure
+ppfas_fc,317,Nifty 50 (TRI) Returns (Annualised) (%),12.5756694582117,12.5916418690232,post_grand_total_disclosure
+ppfas_fc,319,Quantitative indicators,,,post_grand_total_disclosure
+ppfas_fc,320,Standard Deviation,0.10738823913914627,,post_grand_total_disclosure
+ppfas_fc,321,Standard Deviation( Benchmark ),0.16410810357430028,,post_grand_total_disclosure
+ppfas_fc,322,Sharpe Ratio,0.6432063581366706,,post_grand_total_disclosure
+ppfas_fc,323,Beta,0.6107348831804416,,post_grand_total_disclosure
+ppfas_fc,324,Information Ratio,0.01388228842424666,,post_grand_total_disclosure
+ppfas_fc,325,Treynor Ratio,0.11309784344345793,,post_grand_total_disclosure
+ppfas_fc,326,VaR,-0.034134446146900976,,post_grand_total_disclosure
+ppfas_fc,327,Weighted Average TREPS Rate,0.0564,,post_grand_total_disclosure
+ppfas_fc,328,Tracking Difference 3 year,0.009508260913136724,,post_grand_total_disclosure
+ppfas_fc,330,"Debt Quants as on as on November 30, 2026",,,post_grand_total_disclosure
+ppfas_fc,331,Macaulay Duration (years),0.08798105077270688,,post_grand_total_disclosure
+ppfas_fc,334,This Product is suitable for investors who are seeking*,,,post_grand_total_disclosure
+ppfas_fc,335,- To generate long-term capital growth from an actively managed portfolio primarily of Equity and Equity related Securities.,,,post_grand_total_disclosure
+ppfas_fc,336,"- Scheme shall invest in Indian equities, foreign equities and related instruments and debt securities.",,,post_grand_total_disclosure
+ppfas_fc,337,* Investors should consult their financial advisers if in doubt about whether the product is suitable for them.,,,post_grand_total_disclosure
+ppfas_fc,339,Scheme's Riskometer,AMFI Tier 1 Benchmark's Riskometer,,post_grand_total_disclosure
+ppfas_fc,340,(Nifty 500 TRI),(Nifty 500 TRI),,post_grand_total_disclosure
+hdfc_fc,6,EQUITY & EQUITY RELATED,,,section_header
+hdfc_fc,7,(a) Listed / awaiting listing on Stock Exchanges,,,section_header
+hdfc_fc,8,Equity,,,section_header
+hdfc_fc,97,Sub Total,Sub Total,96.31000000000002,subtotal_or_total_row
+hdfc_fc,98,(b) Units issued by ReIT,,,section_header
+hdfc_fc,101,Sub Total,Sub Total,1.88,subtotal_or_total_row
+hdfc_fc,102,Total,Total,98.19000000000001,subtotal_or_total_row
+hdfc_fc,103,DEBT INSTRUMENTS,,,section_header
+hdfc_fc,104,(a) Listed / awaiting listing on Stock Exchanges,,,section_header
+hdfc_fc,105,Government Securities (Central/State),,,section_header
+hdfc_fc,109,Sub Total,Sub Total,0.4,subtotal_or_total_row
+hdfc_fc,110,Total,Total,0.4,subtotal_or_total_row
+hdfc_fc,111,MONEY MARKET INSTRUMENTS,,,section_header
+hdfc_fc,112,TREPS - Tri-party Repo,,,section_header
+hdfc_fc,114,Sub Total,Sub Total,1.52,subtotal_or_total_row
+hdfc_fc,115,Total,Total,1.52,subtotal_or_total_row
+hdfc_fc,116,OTHERS,,,section_header
+hdfc_fc,117,Net Current Assets,,,section_header
+hdfc_fc,119,Sub Total,Sub Total,-0.11,subtotal_or_total_row
+hdfc_fc,120,Total,Total,-0.11,subtotal_or_total_row
+hdfc_fc,122,Grand Total,Grand Total,100.00000000000003,grand_total_row
+hdfc_fc,123,Top Ten Holdings,Top Ten Holdings,,post_grand_total_disclosure
+hdfc_fc,124,+ Industry Classification as recommended by AMFI,+ Industry Classification as recommended by AMFI,,post_grand_total_disclosure
+hdfc_fc,125,£ - Sponsor Company,£ - Sponsor Company,,post_grand_total_disclosure
+hdfc_fc,126,"** Thinly Traded/ Non-Traded Securities (Equity) as on November 30, 2026","** Thinly Traded/ Non-Traded Securities (Equity) as on November 30, 2026",,post_grand_total_disclosure
+hdfc_fc,127,"^ Non-Traded Securities (Debt) as on November 30, 2026","^ Non-Traded Securities (Debt) as on November 30, 2026",,post_grand_total_disclosure
+hdfc_fc,128,# Non Sensex Scrips,# Non Sensex Scrips,,post_grand_total_disclosure
+hdfc_fc,129,@ Less than 0.01%.,@ Less than 0.01%.,,post_grand_total_disclosure
+hdfc_fc,130,~ YTC i.e. Yield to Call is disclosed at security level only for Additional Tier 1 Bonds and Tier 2 Bonds issued by Banks as per AMFI Best Practices Notification 135/BP/91/2020-21 read with SEBI circular SEBI/HO/IMD/DF4/CIR/P/2021/034,~ YTC i.e. Yield to Call is disclosed at security level only for Additional Tier 1 Bonds and Tier 2 Bonds issued by Banks as per AMFI Best Practices Notification 135/BP/91/2020-21 read with SEBI circular SEBI/HO/IMD/DF4/CIR/P/2021/034,,post_grand_total_disclosure
+hdfc_fc,132,Portfolio Classification by Industry(%),Portfolio Classification by Industry(%),,post_grand_total_disclosure
+hdfc_fc,133,29.53,Banks,,post_grand_total_disclosure
+hdfc_fc,134,8.31,Pharmaceuticals & Biotechnology,,post_grand_total_disclosure
+hdfc_fc,135,7.77,Automobiles,,post_grand_total_disclosure
+hdfc_fc,136,5.75,Retailing,,post_grand_total_disclosure
+hdfc_fc,137,5.16,Healthcare Services,,post_grand_total_disclosure
+hdfc_fc,138,4.800000000000001,IT - Software,,post_grand_total_disclosure
+hdfc_fc,139,3.4699999999999998,Construction,,post_grand_total_disclosure
+hdfc_fc,140,3.24,Auto Components,,post_grand_total_disclosure
+hdfc_fc,141,3.14,Insurance,,post_grand_total_disclosure
+hdfc_fc,142,3.1,Telecom - Services,,post_grand_total_disclosure
+hdfc_fc,143,3.03,Transport Services,,post_grand_total_disclosure
+hdfc_fc,144,2.44,Power,,post_grand_total_disclosure
+hdfc_fc,145,2.37,Capital Markets,,post_grand_total_disclosure
+hdfc_fc,146,2.02,Ferrous Metals,,post_grand_total_disclosure
+hdfc_fc,147,1.98,Cement & Cement Products,,post_grand_total_disclosure
+hdfc_fc,148,1.84,Petroleum Products,,post_grand_total_disclosure
+hdfc_fc,149,1.13,Financial Technology (Fintech),,post_grand_total_disclosure
+hdfc_fc,150,0.96,Consumer Durables,,post_grand_total_disclosure
+hdfc_fc,151,0.9100000000000001,Electrical Equipment,,post_grand_total_disclosure
+hdfc_fc,152,0.74,Food Products,,post_grand_total_disclosure
+hdfc_fc,153,0.68,Aerospace & Defense,,post_grand_total_disclosure
+hdfc_fc,154,0.68,Beverages,,post_grand_total_disclosure
+hdfc_fc,155,0.61,"Agricultural, Commercial & Construction Vehicles",,post_grand_total_disclosure
+hdfc_fc,156,0.56,Leisure Services,,post_grand_total_disclosure
+hdfc_fc,157,0.53,Transport Infrastructure,,post_grand_total_disclosure
+hdfc_fc,158,2.3899999999999997,Realty,,post_grand_total_disclosure
+hdfc_fc,159,0.43,Metals & Minerals Trading,,post_grand_total_disclosure
+hdfc_fc,160,0.29,Industrial Products,,post_grand_total_disclosure
+hdfc_fc,161,0.27,Healthcare Equipment & Supplies,,post_grand_total_disclosure
+hdfc_fc,162,0.05,Consumable Fuels,,post_grand_total_disclosure
+hdfc_fc,163,0.01,Finance,,post_grand_total_disclosure
+hdfc_fc,164,0.4,G-Sec,,post_grand_total_disclosure
+hdfc_fc,165,1.41,"Cash, Cash Equivalents and Net Current Assets",,post_grand_total_disclosure
+hdfc_fc,167,Notes :,Notes :,,post_grand_total_disclosure
+hdfc_fc,168,1) NAV History,1) NAV History,,post_grand_total_disclosure
+hdfc_fc,169,"October 30, 2026",NAVs per unit (Rs.),,post_grand_total_disclosure
+hdfc_fc,170,71.711,IDCW Option,,post_grand_total_disclosure
+hdfc_fc,171,88.452,Direct Plan - IDCW Option,,post_grand_total_disclosure
+hdfc_fc,172,1984.497,Growth Option,,post_grand_total_disclosure
+hdfc_fc,173,2187.57,Direct Plan - Growth Option,,post_grand_total_disclosure
+hdfc_fc,176,"Dividend History - Dividend declared during the month ended November 30, 2026 : Nil","Dividend History - Dividend declared during the month ended November 30, 2026 : Nil",,post_grand_total_disclosure
+hdfc_fc,178,"Bonus History - Bonus declared during the month ended November 30, 2026: Nil","Bonus History - Bonus declared during the month ended November 30, 2026: Nil",,post_grand_total_disclosure
+hdfc_fc,180,2) Total below investment grade or default provided for and its percentage to NAV : Nil,2) Total below investment grade or default provided for and its percentage to NAV : Nil,,post_grand_total_disclosure
+hdfc_fc,181,3) Total investments in Foreign Securities / Overseas ETFs / ADRs / GDRs : Nil,3) Total investments in Foreign Securities / Overseas ETFs / ADRs / GDRs : Nil,,post_grand_total_disclosure
+hdfc_fc,182,4) Repo in Corporate Debt : Nil,4) Repo in Corporate Debt : Nil,,post_grand_total_disclosure
+hdfc_fc,183,"5) Total outstanding exposure in Derivative Instruments as on Nov 30, 2026 : Nil","5) Total outstanding exposure in Derivative Instruments as on Nov 30, 2026 : Nil",,post_grand_total_disclosure
+hdfc_fc,184,6) Portfolio Turnover Ratio : 14.21%,6) Portfolio Turnover Ratio : 14.21%,,post_grand_total_disclosure
+hdfc_fc,185,7) Total value and percentage of Illiquid Equity Shares : Nil,7) Total value and percentage of Illiquid Equity Shares : Nil,,post_grand_total_disclosure
+hdfc_fc,186,8) IDCW stands for Income Distribution cum Capital Withdrawal,8) IDCW stands for Income Distribution cum Capital Withdrawal,,post_grand_total_disclosure
+hdfc_fc,187,"9) Riskometer based on Scheme Portfolio and Portfolio Benchmark ""NIFTY 500 TRI"" as on Nov 30, 2026","9) Riskometer based on Scheme Portfolio and Portfolio Benchmark ""NIFTY 500 TRI"" as on Nov 30, 2026",,post_grand_total_disclosure
+hdfc_fc,188,10) Please follow this link for Scheme Performances: https://www.hdfcfund.com/statutory-disclosure/scheme-performance,10) Please follow this link for Scheme Performances: https://www.hdfcfund.com/statutory-disclosure/scheme-performance,,post_grand_total_disclosure
+hdfc_fc,190,Scheme Riskometer:,Scheme Riskometer:,,post_grand_total_disclosure
+hdfc_fc,206,Benchmark Riskometer:,Benchmark Riskometer:,,post_grand_total_disclosure
+hdfc_mc,6,EQUITY & EQUITY RELATED,,,section_header
+hdfc_mc,7,(a) Listed / awaiting listing on Stock Exchanges,,,section_header
+hdfc_mc,8,Equity,,,section_header
+hdfc_mc,85,Sub Total,Sub Total,94.02000000000004,subtotal_or_total_row
+hdfc_mc,86,Total,Total,94.02000000000004,subtotal_or_total_row
+hdfc_mc,87,MONEY MARKET INSTRUMENTS,,,section_header
+hdfc_mc,88,TREPS - Tri-party Repo,,,section_header
+hdfc_mc,90,Sub Total,Sub Total,6.04,subtotal_or_total_row
+hdfc_mc,91,Total,Total,6.04,subtotal_or_total_row
+hdfc_mc,92,OTHERS,,,section_header
+hdfc_mc,93,Net Current Assets,,,section_header
+hdfc_mc,95,Sub Total,Sub Total,-0.06,subtotal_or_total_row
+hdfc_mc,96,Total,Total,-0.06,subtotal_or_total_row
+hdfc_mc,98,Grand Total,Grand Total,100.00000000000004,grand_total_row
+hdfc_mc,99,Top Ten Holdings,Top Ten Holdings,,post_grand_total_disclosure
+hdfc_mc,100,+ Industry Classification as recommended by AMFI,+ Industry Classification as recommended by AMFI,,post_grand_total_disclosure
+hdfc_mc,101,£ - Sponsor Company,£ - Sponsor Company,,post_grand_total_disclosure
+hdfc_mc,102,"** Thinly Traded/ Non-Traded Securities (Equity) as on November 30, 2026","** Thinly Traded/ Non-Traded Securities (Equity) as on November 30, 2026",,post_grand_total_disclosure
+hdfc_mc,103,"^ Non-Traded Securities (Debt) as on November 30, 2026","^ Non-Traded Securities (Debt) as on November 30, 2026",,post_grand_total_disclosure
+hdfc_mc,104,# Non Sensex Scrips,# Non Sensex Scrips,,post_grand_total_disclosure
+hdfc_mc,105,@ Less than 0.01%.,@ Less than 0.01%.,,post_grand_total_disclosure
+hdfc_mc,106,~ YTC i.e. Yield to Call is disclosed at security level only for Additional Tier 1 Bonds and Tier 2 Bonds issued by Banks as per AMFI Best Practices Notification 135/BP/91/2020-21 read with SEBI circular SEBI/HO/IMD/DF4/CIR/P/2021/034,~ YTC i.e. Yield to Call is disclosed at security level only for Additional Tier 1 Bonds and Tier 2 Bonds issued by Banks as per AMFI Best Practices Notification 135/BP/91/2020-21 read with SEBI circular SEBI/HO/IMD/DF4/CIR/P/2021/034,,post_grand_total_disclosure
+hdfc_mc,108,Portfolio Classification by Industry(%),Portfolio Classification by Industry(%),,post_grand_total_disclosure
+hdfc_mc,109,16.259999999999998,Banks,,post_grand_total_disclosure
+hdfc_mc,110,12.39,Pharmaceuticals & Biotechnology,,post_grand_total_disclosure
+hdfc_mc,111,9.99,Auto Components,,post_grand_total_disclosure
+hdfc_mc,112,8.16,IT - Software,,post_grand_total_disclosure
+hdfc_mc,113,5.45,Insurance,,post_grand_total_disclosure
+hdfc_mc,114,4.420000000000001,Industrial Products,,post_grand_total_disclosure
+hdfc_mc,115,3.59,Retailing,,post_grand_total_disclosure
+hdfc_mc,116,3.55,Healthcare Services,,post_grand_total_disclosure
+hdfc_mc,117,3.41,Personal Products,,post_grand_total_disclosure
+hdfc_mc,118,2.66,Agricultural Food & Other Products,,post_grand_total_disclosure
+hdfc_mc,119,2.6,Consumer Durables,,post_grand_total_disclosure
+hdfc_mc,120,2.29,Finance,,post_grand_total_disclosure
+hdfc_mc,121,2.14,Petroleum Products,,post_grand_total_disclosure
+hdfc_mc,122,2.07,Beverages,,post_grand_total_disclosure
+hdfc_mc,123,1.97,Telecom - Services,,post_grand_total_disclosure
+hdfc_mc,124,1.53,Ferrous Metals,,post_grand_total_disclosure
+hdfc_mc,125,1.53,Fertilizers & Agrochemicals,,post_grand_total_disclosure
+hdfc_mc,126,1.44,Gas,,post_grand_total_disclosure
+hdfc_mc,127,1.33,Transport Services,,post_grand_total_disclosure
+hdfc_mc,128,1.15,Leisure Services,,post_grand_total_disclosure
+hdfc_mc,129,1.08,Financial Technology (Fintech),,post_grand_total_disclosure
+hdfc_mc,130,1.02,Capital Markets,,post_grand_total_disclosure
+hdfc_mc,131,0.9299999999999999,Chemicals & Petrochemicals,,post_grand_total_disclosure
+hdfc_mc,132,0.82,Commercial Services & Supplies,,post_grand_total_disclosure
+hdfc_mc,133,0.7,"Agricultural, Commercial & Construction Vehicles",,post_grand_total_disclosure
+hdfc_mc,134,0.63,Textiles & Apparels,,post_grand_total_disclosure
+hdfc_mc,135,0.54,Cement & Cement Products,,post_grand_total_disclosure
+hdfc_mc,136,0.22,Construction,,post_grand_total_disclosure
+hdfc_mc,137,0.14,Household Products,,post_grand_total_disclosure
+hdfc_mc,138,0.01,Media,,post_grand_total_disclosure
+hdfc_mc,139,5.98,"Cash, Cash Equivalents and Net Current Assets",,post_grand_total_disclosure
+hdfc_mc,141,Notes :,Notes :,,post_grand_total_disclosure
+hdfc_mc,142,1) NAV History,1) NAV History,,post_grand_total_disclosure
+hdfc_mc,143,"October 30, 2026",NAVs per unit (Rs.),,post_grand_total_disclosure
+hdfc_mc,144,48.828,IDCW Option,,post_grand_total_disclosure
+hdfc_mc,145,76.693,Direct Plan - IDCW Option,,post_grand_total_disclosure
+hdfc_mc,146,194.619,Growth Option,,post_grand_total_disclosure
+hdfc_mc,147,215.986,Direct Plan - Growth Option,,post_grand_total_disclosure
+hdfc_mc,150,"Dividend History - Dividend declared during the month ended November 30, 2026 : Nil","Dividend History - Dividend declared during the month ended November 30, 2026 : Nil",,post_grand_total_disclosure
+hdfc_mc,152,"Bonus History - Bonus declared during the month ended November 30, 2026: Nil","Bonus History - Bonus declared during the month ended November 30, 2026: Nil",,post_grand_total_disclosure
+hdfc_mc,154,2) Total below investment grade or default provided for and its percentage to NAV : Nil,2) Total below investment grade or default provided for and its percentage to NAV : Nil,,post_grand_total_disclosure
+hdfc_mc,155,3) Total investments in Foreign Securities / Overseas ETFs / ADRs / GDRs : Nil,3) Total investments in Foreign Securities / Overseas ETFs / ADRs / GDRs : Nil,,post_grand_total_disclosure
+hdfc_mc,156,4) Repo in Corporate Debt : Nil,4) Repo in Corporate Debt : Nil,,post_grand_total_disclosure
+hdfc_mc,157,"5) Total outstanding exposure in Derivative Instruments as on Nov 30, 2026 : Nil","5) Total outstanding exposure in Derivative Instruments as on Nov 30, 2026 : Nil",,post_grand_total_disclosure
+hdfc_mc,158,6) Portfolio Turnover Ratio : 2.79%,6) Portfolio Turnover Ratio : 2.79%,,post_grand_total_disclosure
+hdfc_mc,159,7) Total value and percentage of Illiquid Equity Shares : Nil,7) Total value and percentage of Illiquid Equity Shares : Nil,,post_grand_total_disclosure
+hdfc_mc,160,8) IDCW stands for Income Distribution cum Capital Withdrawal,8) IDCW stands for Income Distribution cum Capital Withdrawal,,post_grand_total_disclosure
+hdfc_mc,161,"9) Riskometer based on Scheme Portfolio and Portfolio Benchmark ""NIFTY Midcap 150 TRI"" as on Nov 30, 2026","9) Riskometer based on Scheme Portfolio and Portfolio Benchmark ""NIFTY Midcap 150 TRI"" as on Nov 30, 2026",,post_grand_total_disclosure
+hdfc_mc,162,10) Please follow this link for Scheme Performances: https://www.hdfcfund.com/statutory-disclosure/scheme-performance,10) Please follow this link for Scheme Performances: https://www.hdfcfund.com/statutory-disclosure/scheme-performance,,post_grand_total_disclosure
+hdfc_mc,164,Scheme Riskometer:,Scheme Riskometer:,,post_grand_total_disclosure
+hdfc_mc,180,Benchmark Riskometer:,Benchmark Riskometer:,,post_grand_total_disclosure
+nippon_mc,5,Equity & Equity related,,,section_header
+nippon_mc,6,(a) Listed / awaiting listing on Stock Exchanges,,,section_header
+nippon_mc,106,Subtotal,,0.9949,subtotal_or_total_row
+nippon_mc,107,(b) UNLISTED,,,section_header
+nippon_mc,109,Subtotal,,0,subtotal_or_total_row
+nippon_mc,110,Total,,0.9949,subtotal_or_total_row
+nippon_mc,111,Money Market Instruments,,,section_header
+nippon_mc,112,Triparty Repo/ Reverse Repo Instrument,,,section_header
+nippon_mc,114,Total,,0.0053,subtotal_or_total_row
+nippon_mc,115,OTHERS,,,section_header
+nippon_mc,117,Total,,0,subtotal_or_total_row
+nippon_mc,119,GRAND TOTAL,,1,grand_total_row
+nippon_mc,122,** Non Traded Securities/Illiquid Securities,,,post_grand_total_disclosure
+nippon_mc,123,$ Less Than 0.01% of NAV,,,post_grand_total_disclosure
+nippon_mc,125,Scheme & Benchmark Riskometer(s) mentioned are as per the latest details available with the AMC.,,,post_grand_total_disclosure
+nippon_mc,126,Classification for Traded or Non Traded instruments are done on the basis of information provided by CRISIL and ICRA for last business day.,,,post_grand_total_disclosure
+nippon_mc,128,Notes:,Notes:,,post_grand_total_disclosure
+nippon_mc,129,(1) Security matured and below investment grade or default as on 30th Nov 2026 is Rs.Nil and its percentage to Net Asset Value is Nil,(1) Security matured and below investment grade or default as on 30th Nov 2026 is Rs.Nil and its percentage to Net Asset Value is Nil,,post_grand_total_disclosure
+nippon_mc,130,(2) Aggregate value of illiquid equity shares of the fund amounts to Rs.0.00 and their percentage to Net Asset value is 0.00%.,(2) Aggregate value of illiquid equity shares of the fund amounts to Rs.0.00 and their percentage to Net Asset value is 0.00%.,,post_grand_total_disclosure
+nippon_mc,131,(3) Plan/Option wise per unit Net Asset Values (NAV) are as follows:,(3) Plan/Option wise per unit Net Asset Values (NAV) are as follows:,,post_grand_total_disclosure
+nippon_mc,132,NAV per unit (Rs),Face Value Per Unit Rs 10 per unit,,post_grand_total_disclosure
+nippon_mc,133,"As on October 30, 2026",Plan/Option,,post_grand_total_disclosure
+nippon_mc,134,693.7638,Regular Plan-Bonus Option,,post_grand_total_disclosure
+nippon_mc,135,766.0912,Direct Plan-Bonus Option,,post_grand_total_disclosure
+nippon_mc,136,4611.2203,Direct Plan-Growth Option,,post_grand_total_disclosure
+nippon_mc,137,178.8616,Direct Plan-IDCW Option,,post_grand_total_disclosure
+nippon_mc,138,4167.4748,Regular Plan-Growth Option,,post_grand_total_disclosure
+nippon_mc,139,112.0762,Regular Plan-IDCW Option,,post_grand_total_disclosure
+nippon_mc,140,1273.3592,Institutional Plan-IDCW Option,,post_grand_total_disclosure
+nippon_mc,141,"(4) Dividend declared during the Month ended Nov 30, 2026 is Nil.","(4) Dividend declared during the Month ended Nov 30, 2026 is Nil.",,post_grand_total_disclosure
+nippon_mc,142,"(5) Total outstanding exposure in derivative instruments As on Nov 30, 2026 is Nil. Disclosure for derivative transactions as required by SEBI circular Cir/IMD/DF/11/2010 dated 18 August 2010, please refer to Derivative Disclosure Table.","(5) Total outstanding exposure in derivative instruments As on Nov 30, 2026 is Nil. Disclosure for derivative transactions as required by SEBI circular Cir/IMD/DF/11/2010 dated 18 August 2010, please refer to Derivative Disclosure Table.",,post_grand_total_disclosure
+nippon_mc,143,"(6) Total Market value of investments in foreign securities/ADRs/GDRs as at Nov 30, 2026 is Nil.","(6) Total Market value of investments in foreign securities/ADRs/GDRs as at Nov 30, 2026 is Nil.",,post_grand_total_disclosure
+nippon_mc,144,"(7) During the period, the portfolio turnover ratio is 0.14 times.","(7) During the period, the portfolio turnover ratio is 0.14 times.",,post_grand_total_disclosure
+nippon_mc,145,(8) The details of repo transactions of the scheme in corporate debt securities : Nil,(8) The details of repo transactions of the scheme in corporate debt securities : Nil,,post_grand_total_disclosure
+nippon_mc,147,Derivatives disclosure Table,,,post_grand_total_disclosure
+nippon_mc,148,Hedging positions through futures as at 30 Nov 2026: Nil.,Hedging positions through futures as at 30 Nov 2026: Nil.,,post_grand_total_disclosure
+nippon_mc,149,Total % of existing assets hedged through futures: Nil.,Total % of existing assets hedged through futures: Nil.,,post_grand_total_disclosure
+nippon_mc,150,For the Month ended 30 Nov 2026 following details specified for hedging transactions through futures which have been squared off/expired: Nil.,For the Month ended 30 Nov 2026 following details specified for hedging transactions through futures which have been squared off/expired: Nil.,,post_grand_total_disclosure
+nippon_mc,153,Other than hedging position through futures as at 30 Nov 2026: Nil.,Other than hedging position through futures as at 30 Nov 2026: Nil.,,post_grand_total_disclosure
+nippon_mc,154,Total exposure due to futures (non hedging positions) as a % of net assets: Nil.,Total exposure due to futures (non hedging positions) as a % of net assets: Nil.,,post_grand_total_disclosure
+nippon_mc,155,For the Month ended 30 Nov 2026 following details specified for non-hedging transactions through futures which have been squared off/expired: Nil.,For the Month ended 30 Nov 2026 following details specified for non-hedging transactions through futures which have been squared off/expired: Nil.,,post_grand_total_disclosure
+nippon_mc,157,Hedging position through put options as at 30 Nov 2026: Nil.,Hedging position through put options as at 30 Nov 2026: Nil.,,post_grand_total_disclosure
+nippon_mc,158,Total % of existing assets hedged through put options: Nil.,Total % of existing assets hedged through put options: Nil.,,post_grand_total_disclosure
+nippon_mc,159,For the Month ended 30 Nov 2026 following details specified for hedging transactions through options which have already been exercised/expired: Nil.,For the Month ended 30 Nov 2026 following details specified for hedging transactions through options which have already been exercised/expired: Nil.,,post_grand_total_disclosure
+nippon_mc,161,Other than hedging position through options as at 30 Nov 2026: Nil.,Other than hedging position through options as at 30 Nov 2026: Nil.,,post_grand_total_disclosure
+nippon_mc,162,Total exposure through options as a % of net assets: Nil.,Total exposure through options as a % of net assets: Nil.,,post_grand_total_disclosure
+nippon_mc,163,For the Month ended 30 Nov 2026 following details specified with regard to non-hedging transactions through options which have already been exercised/expired: Nil.,For the Month ended 30 Nov 2026 following details specified with regard to non-hedging transactions through options which have already been exercised/expired: Nil.,,post_grand_total_disclosure
+nippon_mc,165,Hedging positions through swaps as at 30 Nov 2026: Nil.,Hedging positions through swaps as at 30 Nov 2026: Nil.,,post_grand_total_disclosure
+nippon_mc,167,Call options written as at 30 Nov 2026: Nil.,Call options written as at 30 Nov 2026: Nil.,,post_grand_total_disclosure
+nippon_mc,168,Call options written as percentage of total market value of equity shares held in the scheme: Nil.,Call options written as percentage of total market value of equity shares held in the scheme: Nil.,,post_grand_total_disclosure
+nippon_mc,169,For the Month ended 30 Nov 2026 following details specified with regard to call options written which have already been exercised/expired: Nil.,For the Month ended 30 Nov 2026 following details specified with regard to call options written which have already been exercised/expired: Nil.,,post_grand_total_disclosure
+nippon_mc,171,Additional notes,,,post_grand_total_disclosure
+nippon_mc,172,1. “NA” in the NAV per unit (Rs.) refers that either there are no investor(s) in the options/ plans/schemes or the scheme is launched during the current Month period.,,,post_grand_total_disclosure
+nippon_mc,173,2. Classification for Traded or Non Traded instruments are done on the basis of information provided by CRISIL and ICRA for last business day.,,,post_grand_total_disclosure
+nippon_mc,174,3. Debt instruments having structured obligations or credit enhancement features have been denoted with suffix as (SO) or (CE) respectively against the ratings of the instrument,,,post_grand_total_disclosure
+nippon_mc,180,BENCHMARK NAME - NIFTY MIDCAP 150 TRI,,,post_grand_total_disclosure
+nippon_mc,181,SCHEME RISK-O-METER,SCHEME RISK-O-METER,,post_grand_total_disclosure
+nippon_sc,5,Equity & Equity related,,,section_header
+nippon_sc,6,(a) Listed / awaiting listing on Stock Exchanges,,,section_header
+nippon_sc,265,Subtotal,,0.9788,subtotal_or_total_row
+nippon_sc,266,(b) UNLISTED,,NIL,nil_section_placeholder
+nippon_sc,267,Subtotal,,NIL,subtotal_or_total_row
+nippon_sc,268,Total,,0.9788,subtotal_or_total_row
+nippon_sc,269,Money Market Instruments,,,section_header
+nippon_sc,270,Triparty Repo/ Reverse Repo Instrument,,,section_header
+nippon_sc,272,Total,,0.0199,subtotal_or_total_row
+nippon_sc,273,OTHERS,,,section_header
+nippon_sc,275,Total,,0.0001,subtotal_or_total_row
+nippon_sc,277,GRAND TOTAL,,1,grand_total_row
+nippon_sc,280,$ Less Than 0.01% of NAV,,,post_grand_total_disclosure
+nippon_sc,282,Scheme & Benchmark Riskometer(s) mentioned are as per the latest details available with the AMC.,,,post_grand_total_disclosure
+nippon_sc,283,Classification for Traded or Non Traded instruments are done on the basis of information provided by CRISIL and ICRA for last business day.,,,post_grand_total_disclosure
+nippon_sc,285,Notes:,Notes:,,post_grand_total_disclosure
+nippon_sc,286,(1) Security matured and below investment grade or default as on 30th Nov 2026 is Rs.Nil and its percentage to Net Asset Value is Nil,(1) Security matured and below investment grade or default as on 30th Nov 2026 is Rs.Nil and its percentage to Net Asset Value is Nil,,post_grand_total_disclosure
+nippon_sc,287,(2) Aggregate value of illiquid equity shares of the fund amounts to Rs.NIL and their percentage to Net Asset value is NIL.,(2) Aggregate value of illiquid equity shares of the fund amounts to Rs.NIL and their percentage to Net Asset value is NIL.,,post_grand_total_disclosure
+nippon_sc,288,(3) Plan/Option wise per unit Net Asset Values (NAV) are as follows:,(3) Plan/Option wise per unit Net Asset Values (NAV) are as follows:,,post_grand_total_disclosure
+nippon_sc,289,NAV per unit (Rs),Face Value Per Unit Rs 10 per unit,,post_grand_total_disclosure
+nippon_sc,290,"As on October 30, 2026",Plan/Option,,post_grand_total_disclosure
+nippon_sc,291,170.4087,Regular Plan-Bonus Option,,post_grand_total_disclosure
+nippon_sc,292,192.758,Direct Plan-Bonus Option,,post_grand_total_disclosure
+nippon_sc,293,192.758,Direct Plan-Growth Option,,post_grand_total_disclosure
+nippon_sc,294,102.5134,Direct Plan-IDCW Option,,post_grand_total_disclosure
+nippon_sc,295,170.4087,Regular Plan-Growth Option,,post_grand_total_disclosure
+nippon_sc,296,87.5952,Regular Plan-IDCW Option,,post_grand_total_disclosure
+nippon_sc,297,"(4) Dividend declared during the Month ended Nov 30, 2026 is Nil.","(4) Dividend declared during the Month ended Nov 30, 2026 is Nil.",,post_grand_total_disclosure
+nippon_sc,298,"(5) Total outstanding exposure in derivative instruments As on Nov 30, 2026 is Nil. Disclosure for derivative transactions as required by SEBI circular Cir/IMD/DF/11/2010 dated 18 August 2010, please refer to Derivative Disclosure Table.","(5) Total outstanding exposure in derivative instruments As on Nov 30, 2026 is Nil. Disclosure for derivative transactions as required by SEBI circular Cir/IMD/DF/11/2010 dated 18 August 2010, please refer to Derivative Disclosure Table.",,post_grand_total_disclosure
+nippon_sc,299,"(6) Total Market value of investments in foreign securities/ADRs/GDRs as at Nov 30, 2026 is Nil.","(6) Total Market value of investments in foreign securities/ADRs/GDRs as at Nov 30, 2026 is Nil.",,post_grand_total_disclosure
+nippon_sc,300,"(7) During the period, the portfolio turnover ratio is 0.22 times.","(7) During the period, the portfolio turnover ratio is 0.22 times.",,post_grand_total_disclosure
+nippon_sc,301,(8) The details of repo transactions of the scheme in corporate debt securities : Nil,(8) The details of repo transactions of the scheme in corporate debt securities : Nil,,post_grand_total_disclosure
+nippon_sc,303,Derivatives disclosure Table,,,post_grand_total_disclosure
+nippon_sc,304,Hedging positions through futures as at 30 Nov 2026: Nil.,Hedging positions through futures as at 30 Nov 2026: Nil.,,post_grand_total_disclosure
+nippon_sc,305,Total % of existing assets hedged through futures: Nil.,Total % of existing assets hedged through futures: Nil.,,post_grand_total_disclosure
+nippon_sc,306,For the Month ended 30 Nov 2026 following details specified for hedging transactions through futures which have been squared off/expired: Nil.,For the Month ended 30 Nov 2026 following details specified for hedging transactions through futures which have been squared off/expired: Nil.,,post_grand_total_disclosure
+nippon_sc,309,Other than hedging position through futures as at 30 Nov 2026: Nil.,Other than hedging position through futures as at 30 Nov 2026: Nil.,,post_grand_total_disclosure
+nippon_sc,310,Total exposure due to futures (non hedging positions) as a % of net assets: Nil.,Total exposure due to futures (non hedging positions) as a % of net assets: Nil.,,post_grand_total_disclosure
+nippon_sc,311,For the Month ended 30 Nov 2026 following details specified for non-hedging transactions through futures which have been squared off/expired: Nil.,For the Month ended 30 Nov 2026 following details specified for non-hedging transactions through futures which have been squared off/expired: Nil.,,post_grand_total_disclosure
+nippon_sc,313,Hedging position through put options as at 30 Nov 2026: Nil.,Hedging position through put options as at 30 Nov 2026: Nil.,,post_grand_total_disclosure
+nippon_sc,314,Total % of existing assets hedged through put options: Nil.,Total % of existing assets hedged through put options: Nil.,,post_grand_total_disclosure
+nippon_sc,315,For the Month ended 30 Nov 2026 following details specified for hedging transactions through options which have already been exercised/expired: Nil.,For the Month ended 30 Nov 2026 following details specified for hedging transactions through options which have already been exercised/expired: Nil.,,post_grand_total_disclosure
+nippon_sc,317,Other than hedging position through options as at 30 Nov 2026: Nil.,Other than hedging position through options as at 30 Nov 2026: Nil.,,post_grand_total_disclosure
+nippon_sc,318,Total exposure through options as a % of net assets: Nil.,Total exposure through options as a % of net assets: Nil.,,post_grand_total_disclosure
+nippon_sc,319,For the Month ended 30 Nov 2026 following details specified with regard to non-hedging transactions through options which have already been exercised/expired: Nil.,For the Month ended 30 Nov 2026 following details specified with regard to non-hedging transactions through options which have already been exercised/expired: Nil.,,post_grand_total_disclosure
+nippon_sc,321,Hedging positions through swaps as at 30 Nov 2026: Nil.,Hedging positions through swaps as at 30 Nov 2026: Nil.,,post_grand_total_disclosure
+nippon_sc,323,Call options written as at 30 Nov 2026: Nil.,Call options written as at 30 Nov 2026: Nil.,,post_grand_total_disclosure
+nippon_sc,324,Call options written as percentage of total market value of equity shares held in the scheme: Nil.,Call options written as percentage of total market value of equity shares held in the scheme: Nil.,,post_grand_total_disclosure
+nippon_sc,325,For the Month ended 30 Nov 2026 following details specified with regard to call options written which have already been exercised/expired: Nil.,For the Month ended 30 Nov 2026 following details specified with regard to call options written which have already been exercised/expired: Nil.,,post_grand_total_disclosure
+nippon_sc,327,Additional notes,,,post_grand_total_disclosure
+nippon_sc,328,1. “NA” in the NAV per unit (Rs.) refers that either there are no investor(s) in the options/ plans/schemes or the scheme is launched during the current Month period.,,,post_grand_total_disclosure
+nippon_sc,329,2. Classification for Traded or Non Traded instruments are done on the basis of information provided by CRISIL and ICRA for last business day.,,,post_grand_total_disclosure
+nippon_sc,330,3. Debt instruments having structured obligations or credit enhancement features have been denoted with suffix as (SO) or (CE) respectively against the ratings of the instrument,,,post_grand_total_disclosure
+nippon_sc,333,BENCHMARK NAME - NIFTY SMALLCAP 250 TRI,,,post_grand_total_disclosure
+nippon_sc,334,SCHEME RISK-O-METER,SCHEME RISK-O-METER,,post_grand_total_disclosure
+sbi_sc,8,EQUITY & EQUITY RELATED,,,section_header
+sbi_sc,9,a) Listed/awaiting listing on Stock Exchanges,,,section_header
+sbi_sc,10,Equity Shares,,,section_header
+sbi_sc,72,Total,,83.34,subtotal_or_total_row
+sbi_sc,74,Foreign Securities and /or overseas ETF,,NIL,nil_section_placeholder
+sbi_sc,76,b) Unlisted,,NIL,nil_section_placeholder
+sbi_sc,78,DEBT INSTRUMENTS,,,section_header
+sbi_sc,80,a) Listed/awaiting listing on the stock exchanges,,NIL,nil_section_placeholder
+sbi_sc,82,Non-convertible Preference Shares,,NIL,nil_section_placeholder
+sbi_sc,84,Securitised Debt Instruments,,NIL,nil_section_placeholder
+sbi_sc,86,Central Government Securities,,NIL,nil_section_placeholder
+sbi_sc,88,State Government Securities,,NIL,nil_section_placeholder
+sbi_sc,90,b) Privately Placed/Unlisted,,NIL,nil_section_placeholder
+sbi_sc,92,MONEY MARKET INSTRUMENTS,,,section_header
+sbi_sc,93,Commercial Paper,,NIL,nil_section_placeholder
+sbi_sc,95,Certificate of Deposits,,NIL,nil_section_placeholder
+sbi_sc,97,Treasury Bills,,,section_header
+sbi_sc,106,Total,,2.47,subtotal_or_total_row
+sbi_sc,108,STRIPS,,NIL,nil_section_placeholder
+sbi_sc,110,Bills Re- Discounting,,NIL,nil_section_placeholder
+sbi_sc,112,OTHERS,,,section_header
+sbi_sc,113,Mutual Fund Units / Exchange Traded Funds,,NIL,nil_section_placeholder
+sbi_sc,115,Alternative Investment Funds,,NIL,nil_section_placeholder
+sbi_sc,117,Short Term Deposits,,NIL,nil_section_placeholder
+sbi_sc,119,Term Deposits Placed as Margins,,NIL,nil_section_placeholder
+sbi_sc,121,TREPS / Reverse Repo Investments,,,section_header
+sbi_sc,123,Total,,14.63,subtotal_or_total_row
+sbi_sc,125,Other Current Assets / (Liabilities),,,section_header
+sbi_sc,128,Total,,-0.44,subtotal_or_total_row
+sbi_sc,130,GRAND TOTAL (AUM),,100,grand_total_row
+sbi_sc,132,DERIVATIVES,,,post_grand_total_disclosure
+sbi_sc,133,Name of the Instrument,Long / Short,% to AUM,post_grand_total_disclosure
+sbi_sc,134,Index Futures,,,post_grand_total_disclosure
+sbi_sc,135,Nifty Index 29-12-2026,Long,6.84,post_grand_total_disclosure
+sbi_sc,136,Derivatives Total,,6.84,post_grand_total_disclosure
+sbi_sc,138,Notes & Symbols :-,,,post_grand_total_disclosure
+sbi_sc,139,# -> Less Than 0.005% ; A** -> Awaiting Listing on Stock Exchanges ; T** -> Thinly Traded Securities ; N** -> Non Traded Securities ; I** -> Illiquid Shares ; R** -> Rights Entitlement ; P** Preference Shares ; W** Warrants ; PP* Partly Paid; S** --> Suspended forTrading,,,post_grand_total_disclosure
+sbi_sc,140,1. Non Convertible Debentures and Bonds are considered as Traded based on information provided by external agencies.,,,post_grand_total_disclosure
+sbi_sc,141,"2. ^Industry classification as recommended by AMFI and wherever not available, internal classification has been used.",,,post_grand_total_disclosure
+sbi_sc,142,"3. ## YTC represents Yield to Call. It is disclosed for Perpetual Bond issued by Banks (i.e. AT-1 Bond / Tier 1 Bond / Tier 2 Bond), as per AMFI Best Practices Guidelines Circular no. 91/2020-21 dated March 24, 2021 on Valuation of AT-1 Bonds and Tier 2 Bonds. As per SEBI Circular SEBI/HO/IMD/PoD1/CIR/P/2024/106 dated August 05, 2024, valuation of AT-1 Bonds are done on Yield to Call basis w.e.f. August 07, 2024. YTC of AT-1 Bonds are now same as it’s YTM% and hence it is not disclosed separately under YTC%.",,,post_grand_total_disclosure
+sbi_sc,143,4. Total number of instances of deviation in valuation of securities of the scheme from the valuation price given by the valuation agencies during the period are: Nil,,,post_grand_total_disclosure
+sbi_sc,145,(A) Securities is in default beyond its maturity date and its percentage to NAV :,,,post_grand_total_disclosure
+sbi_sc,147,(B) Total value and percentage of illiquid equity shares :,,,post_grand_total_disclosure
+sbi_sc,149,"(C) NAV at the beginning and end of the month period and dividend bonus etc, if applicable, declared during the period :",,,post_grand_total_disclosure
+sbi_sc,151,(i) NAV at the beginning and end of the month period :,,,post_grand_total_disclosure
+sbi_sc,152,Plan Name:,NAV as on 31.10.2026 (Rs.),,post_grand_total_disclosure
+sbi_sc,153,Regular Plan - IDCW Option,101.0967,,post_grand_total_disclosure
+sbi_sc,154,Regular Plan - Growth Option,171.123,,post_grand_total_disclosure
+sbi_sc,155,Direct Plan - IDCW Option,135.0622,,post_grand_total_disclosure
+sbi_sc,156,Direct Plan - Growth Option,197.8812,,post_grand_total_disclosure
+sbi_sc,157,"IDCW: IDCW stands for ‘Income Distribution cum Capital Withdrawal’. Investors may note that the amounts can be distributed out of investors’ capital (Equalization Reserve), which is part of the sale price that represents realized gains. In line with SEBI Circular no. SEBI/HO/IMD/DF3/CIR/P/2020/194 dated October 5, 2020, nomenclature of Dividend plans / options has been rephrased with Income Distribution cum Capital Withdrawal (IDCW) options w.e.f April 1, 2021. For details on IDCW, please refer notice cum addendum dated March 27, 2021.",,,post_grand_total_disclosure
+sbi_sc,159,"(ii) Dividend declared by the Scheme during the month ending November 30, 2026:",,,post_grand_total_disclosure
+sbi_sc,161,"(iii) Bonus declared by the Scheme during the month ending November 30, 2026:",,,post_grand_total_disclosure
+sbi_sc,163,(D) Total outstanding exposure in derivative instruments at the end of the period :,,,post_grand_total_disclosure
+sbi_sc,165,Hedging Positions through Futures as on 30-November-2026 :,,,post_grand_total_disclosure
+sbi_sc,166,Underlying,Series,Margin maintained in Rs. Lakhs,post_grand_total_disclosure
+sbi_sc,167,Nil,,,post_grand_total_disclosure
+sbi_sc,169,Total %age of existing assets hedged through futures: Nil,,,post_grand_total_disclosure
+sbi_sc,171,"For the period 01-November-2026 to 30-November-2026, the following details specified for hedging transactions through futures which have been squared off/expired :",,,post_grand_total_disclosure
+sbi_sc,172,Total Number of contracts where futures were bought (opening balance),,,post_grand_total_disclosure
+sbi_sc,173,Total Number of contracts where futures were bought,,,post_grand_total_disclosure
+sbi_sc,174,Total Number of contracts where futures were sold (opening balance),,,post_grand_total_disclosure
+sbi_sc,175,Total Number of contracts where futures were sold,,,post_grand_total_disclosure
+sbi_sc,176,Gross Notional Value of contracts where futures were bought (opening balance) Rs.,,,post_grand_total_disclosure
+sbi_sc,177,Gross Notional Value of contracts where futures were bought Rs.,,,post_grand_total_disclosure
+sbi_sc,178,Gross Notional Value of contracts where futures were sold (opening balance) Rs.,,,post_grand_total_disclosure
+sbi_sc,179,Gross Notional Value of contracts where futures were sold Rs.,,,post_grand_total_disclosure
+sbi_sc,180,Net Profit/Loss value on all contracts combined Rs.,,,post_grand_total_disclosure
+sbi_sc,183,Other than Hedging Positions through Futures as on 30-November-2026 :,,,post_grand_total_disclosure
+sbi_sc,184,Underlying,Series,Margin maintained in Rs. Lakhs,post_grand_total_disclosure
+sbi_sc,185,Nifty Index 29-12-2026,2026-12-29 00:00:00,32354.4663,post_grand_total_disclosure
+sbi_sc,187,Total exposure due to futures (non hedging positions) as a %age of net assets : 6.84%,,,post_grand_total_disclosure
+sbi_sc,189,"For the period 01-November-2026 to 30-November-2026, the following details specified for non-hedging transactions through futures which have been squared off/expired :",,,post_grand_total_disclosure
+sbi_sc,190,Total Number of contracts where futures were bought (opening balance),,,post_grand_total_disclosure
+sbi_sc,191,Total Number of contracts where futures were bought,,,post_grand_total_disclosure
+sbi_sc,192,Total Number of contracts where futures were sold (opening balance),,,post_grand_total_disclosure
+sbi_sc,193,Total Number of contracts where futures were sold,,,post_grand_total_disclosure
+sbi_sc,194,Gross Notional Value of contracts where futures were bought (opening balance) Rs.,,,post_grand_total_disclosure
+sbi_sc,195,Gross Notional Value of contracts where futures were bought Rs.,,,post_grand_total_disclosure
+sbi_sc,196,Gross Notional Value of contracts where futures were sold (opening balance) Rs.,,,post_grand_total_disclosure
+sbi_sc,197,Gross Notional Value of contracts where futures were sold Rs.,,,post_grand_total_disclosure
+sbi_sc,198,Net Profit/Loss value on all contracts combined Rs.,,,post_grand_total_disclosure
+sbi_sc,200,Hedging Position through Put Option as on 30-November-2026 :,,,post_grand_total_disclosure
+sbi_sc,201,Underlying,Number of Contracts,,post_grand_total_disclosure
+sbi_sc,202,Nil,,,post_grand_total_disclosure
+sbi_sc,203,Total %age of existing assets hedged through put options: Nil,,,post_grand_total_disclosure
+sbi_sc,205,"For the period 01-November-2026 to 30-November-2026, the following details specified for hedging transactions through options which have already been exercised/expired :",,,post_grand_total_disclosure
+sbi_sc,206,Total Number of contracts entered into,,,post_grand_total_disclosure
+sbi_sc,207,Gross Notional Value of contracts entered into Rs.,,,post_grand_total_disclosure
+sbi_sc,208,Net Profit/Loss value on all contracts (treat premium paid as loss) Rs.,,,post_grand_total_disclosure
+sbi_sc,209,Exposure created due to over hedging through options (quantity of hedging position exceeding the quantity of existing position being hedged) is reported in the next table.,,,post_grand_total_disclosure
+sbi_sc,211,Other than Hedging Positions through Options as on 30-November-2026 :,,,post_grand_total_disclosure
+sbi_sc,212,Underlying,Call/Put,,post_grand_total_disclosure
+sbi_sc,213,Nil,,,post_grand_total_disclosure
+sbi_sc,214,Total exposure through options as a % of net assets : Nil,,,post_grand_total_disclosure
+sbi_sc,216,"For the period 01-November-2026 to 30-November-2026, the following details specified for non-hedging transactions through options which have already been exercised/expired :",,,post_grand_total_disclosure
+sbi_sc,217,Total Number of contracts entered into,,,post_grand_total_disclosure
+sbi_sc,218,Gross Notional Value of contracts entered into Rs.,,,post_grand_total_disclosure
+sbi_sc,219,Net Profit/Loss value on all contracts (treat premium paid as loss) Rs.,,,post_grand_total_disclosure
+sbi_sc,221,Hedging Positions through Swaps as on 30-November-2026 : Nil,,,post_grand_total_disclosure
+sbi_sc,223,(E) Total investments in foreign securities / ADRs / GDRs at the end of the period :,,,post_grand_total_disclosure
+sbi_sc,225,(F) Portfolio turnover ratio (Equity Schemes) :,,,post_grand_total_disclosure
+sbi_sc,227,(G) The Average maturity period (Debt Schemes) :,,,post_grand_total_disclosure
+sbi_sc,229,"(H) Repo transactions in corporate debt securities during the month ending November 30, 2026 :",,,post_grand_total_disclosure
+sbi_sc,231,"Portfolio Turnover Ratio = Lower of purchases or sales of securities during the twelve months ended November 30, 2026 / Average Net Assets during the twelve months ended November 30, 2026.",,,post_grand_total_disclosure
+sbi_sc,233,Scheme Risk-O-Meter,,,post_grand_total_disclosure
+sbi_sc,234,Benchmark Name : BSE 250 SMALLCAP INDEX TRI,,,post_grand_total_disclosure
+sbi_elss,8,EQUITY & EQUITY RELATED,,,section_header
+sbi_elss,9,a) Listed/awaiting listing on Stock Exchanges,,,section_header
+sbi_elss,10,Equity Shares,,,section_header
+sbi_elss,98,Total,,95.79,subtotal_or_total_row
+sbi_elss,100,Foreign Securities and /or overseas ETF,,NIL,nil_section_placeholder
+sbi_elss,102,b) Unlisted,,,section_header
+sbi_elss,104,Total,,#,subtotal_or_total_row
+sbi_elss,106,DEBT INSTRUMENTS,,,section_header
+sbi_elss,107,a) Listed/awaiting listing on the stock exchanges,,NIL,nil_section_placeholder
+sbi_elss,109,Non-convertible Preference Shares,,,section_header
+sbi_elss,111,Total,,0.04,subtotal_or_total_row
+sbi_elss,113,Securitised Debt Instruments,,NIL,nil_section_placeholder
+sbi_elss,115,Central Government Securities,,NIL,nil_section_placeholder
+sbi_elss,117,State Government Securities,,NIL,nil_section_placeholder
+sbi_elss,119,b) Privately Placed/Unlisted,,NIL,nil_section_placeholder
+sbi_elss,121,MONEY MARKET INSTRUMENTS,,,section_header
+sbi_elss,122,Commercial Paper,,NIL,nil_section_placeholder
+sbi_elss,124,Certificate of Deposits,,NIL,nil_section_placeholder
+sbi_elss,126,Treasury Bills,,,section_header
+sbi_elss,128,Total,,0.11,subtotal_or_total_row
+sbi_elss,130,STRIPS,,NIL,nil_section_placeholder
+sbi_elss,132,Bills Re- Discounting,,NIL,nil_section_placeholder
+sbi_elss,134,OTHERS,,,section_header
+sbi_elss,135,Mutual Fund Units / Exchange Traded Funds,,NIL,nil_section_placeholder
+sbi_elss,137,Alternative Investment Funds,,NIL,nil_section_placeholder
+sbi_elss,139,Short Term Deposits,,NIL,nil_section_placeholder
+sbi_elss,141,Term Deposits Placed as Margins,,NIL,nil_section_placeholder
+sbi_elss,143,TREPS / Reverse Repo Investments,,,section_header
+sbi_elss,145,Total,,3.67,subtotal_or_total_row
+sbi_elss,147,Other Current Assets / (Liabilities),,,section_header
+sbi_elss,148,Margin amount for Derivative positions,,NIL,nil_section_placeholder
+sbi_elss,150,Total,,0.39,subtotal_or_total_row
+sbi_elss,152,GRAND TOTAL (AUM),,100.00000000000001,grand_total_row
+sbi_elss,155,Notes & Symbols :-,,,post_grand_total_disclosure
+sbi_elss,156,# -> Less Than 0.005% ; A** -> Awaiting Listing on Stock Exchanges ; T** -> Thinly Traded Securities ; N** -> Non Traded Securities ; I** -> Illiquid Shares ; R** -> Rights Entitlement ; P** Preference Shares ; W** Warrants ; PP* Partly Paid; S** --> Suspended forTrading,,,post_grand_total_disclosure
+sbi_elss,157,1. Non Convertible Debentures and Bonds are considered as Traded based on information provided by external agencies.,,,post_grand_total_disclosure
+sbi_elss,158,"2. ^Industry classification as recommended by AMFI and wherever not available, internal classification has been used.",,,post_grand_total_disclosure
+sbi_elss,159,"3. ## YTC represents Yield to Call. It is disclosed for Perpetual Bond issued by Banks (i.e. AT-1 Bond / Tier 1 Bond / Tier 2 Bond), as per AMFI Best Practices Guidelines Circular no. 91/2020-21 dated March 24, 2021 on Valuation of AT-1 Bonds and Tier 2 Bonds. As per SEBI Circular SEBI/HO/IMD/PoD1/CIR/P/2024/106 dated August 05, 2024, valuation of AT-1 Bonds are done on Yield to Call basis w.e.f. August 07, 2024. YTC of AT-1 Bonds are now same as it’s YTM% and hence it is not disclosed separately under YTC%.",,,post_grand_total_disclosure
+sbi_elss,160,4. Total number of instances of deviation in valuation of securities of the scheme from the valuation price given by the valuation agencies during the period are: Nil,,,post_grand_total_disclosure
+sbi_elss,161,"5. $ Quantity 600343 shares are under lock, release date May 20, 2027",,,post_grand_total_disclosure
+sbi_elss,163,(A) Securities is in default beyond its maturity date and its percentage to NAV :,,,post_grand_total_disclosure
+sbi_elss,165,(B) Total value and percentage of illiquid equity shares :,,,post_grand_total_disclosure
+sbi_elss,167,"(C) NAV at the beginning and end of the month period and dividend bonus etc, if applicable, declared during the period :",,,post_grand_total_disclosure
+sbi_elss,169,(i) NAV at the beginning and end of the month period :,,,post_grand_total_disclosure
+sbi_elss,170,Plan Name:,NAV as on 31.10.2026 (Rs.),,post_grand_total_disclosure
+sbi_elss,171,Regular Plan - IDCW Option,82.2398,,post_grand_total_disclosure
+sbi_elss,172,Regular Plan - Growth Option,405.6411,,post_grand_total_disclosure
+sbi_elss,173,Direct Plan - IDCW Option,109.4597,,post_grand_total_disclosure
+sbi_elss,174,Direct Plan - Growth Option,441.9245,,post_grand_total_disclosure
+sbi_elss,175,"IDCW: IDCW stands for ‘Income Distribution cum Capital Withdrawal’. Investors may note that the amounts can be distributed out of investors’ capital (Equalization Reserve), which is part of the sale price that represents realized gains. In line with SEBI Circular no. SEBI/HO/IMD/DF3/CIR/P/2020/194 dated October 5, 2020, nomenclature of Dividend plans / options has been rephrased with Income Distribution cum Capital Withdrawal (IDCW) options w.e.f April 1, 2021. For details on IDCW, please refer notice cum addendum dated March 27, 2021.",,,post_grand_total_disclosure
+sbi_elss,177,"(ii) Dividend declared by the Scheme during the month ending November 30, 2026:",,,post_grand_total_disclosure
+sbi_elss,179,"(iii) Bonus declared by the Scheme during the month ending November 30, 2026:",,,post_grand_total_disclosure
+sbi_elss,181,(D) Total outstanding exposure in derivative instruments at the end of the period :,,,post_grand_total_disclosure
+sbi_elss,183,(E) Total investments in foreign securities / ADRs / GDRs at the end of the period :,,,post_grand_total_disclosure
+sbi_elss,185,(F) Portfolio turnover ratio (Equity Schemes) :,,,post_grand_total_disclosure
+sbi_elss,187,(G) The Average maturity period (Debt Schemes) :,,,post_grand_total_disclosure
+sbi_elss,189,"(H) Repo transactions in corporate debt securities during the month ending November 30, 2026 :",,,post_grand_total_disclosure
+sbi_elss,191,"Portfolio Turnover Ratio = Lower of purchases or sales of securities during the twelve months ended November 30, 2026 / Average Net Assets during the twelve months ended November 30, 2026.",,,post_grand_total_disclosure
+sbi_elss,193,Scheme Risk-O-Meter,,,post_grand_total_disclosure
+sbi_elss,194,Benchmark Name : BSE 500 TRI,,,post_grand_total_disclosure
+hdfc_n50,6,EQUITY & EQUITY RELATED,,,section_header
+hdfc_n50,7,(a) Listed / awaiting listing on Stock Exchanges,,,section_header
+hdfc_n50,8,Equity,,,section_header
+hdfc_n50,59,Sub Total,Sub Total,100.02000000000001,subtotal_or_total_row
+hdfc_n50,60,Total,Total,100.02000000000001,subtotal_or_total_row
+hdfc_n50,61,MONEY MARKET INSTRUMENTS,,,section_header
+hdfc_n50,62,TREPS - Tri-party Repo,,,section_header
+hdfc_n50,64,Sub Total,Sub Total,0.07,subtotal_or_total_row
+hdfc_n50,65,Total,Total,0.07,subtotal_or_total_row
+hdfc_n50,66,OTHERS,,,section_header
+hdfc_n50,67,Net Current Assets,,,section_header
+hdfc_n50,69,Sub Total,Sub Total,-0.09,subtotal_or_total_row
+hdfc_n50,70,Total,Total,-0.09,subtotal_or_total_row
+hdfc_n50,72,Grand Total,Grand Total,100,grand_total_row
+hdfc_n50,73,Top Seven Holdings,Top Ten Holdings,,post_grand_total_disclosure
+hdfc_n50,74,+ Industry Classification as recommended by AMFI,+ Industry Classification as recommended by AMFI,,post_grand_total_disclosure
+hdfc_n50,75,£ - Sponsor Company,£ - Sponsor Company,,post_grand_total_disclosure
+hdfc_n50,76,"** Thinly Traded/ Non-Traded Securities (Equity) as on November 30, 2026","** Thinly Traded/ Non-Traded Securities (Equity) as on November 30, 2026",,post_grand_total_disclosure
+hdfc_n50,77,"^ Non-Traded Securities (Debt) as on November 30, 2026","^ Non-Traded Securities (Debt) as on November 30, 2026",,post_grand_total_disclosure
+hdfc_n50,78,# Non Sensex Scrips,# Non Sensex Scrips,,post_grand_total_disclosure
+hdfc_n50,79,@ Less than 0.01%.,@ Less than 0.01%.,,post_grand_total_disclosure
+hdfc_n50,80,~ YTC i.e. Yield to Call is disclosed at security level only for Additional Tier 1 Bonds and Tier 2 Bonds issued by Banks as per AMFI Best Practices Notification 135/BP/91/2020-21 read with SEBI circular SEBI/HO/IMD/DF4/CIR/P/2021/034,~ YTC i.e. Yield to Call is disclosed at security level only for Additional Tier 1 Bonds and Tier 2 Bonds issued by Banks as per AMFI Best Practices Notification 135/BP/91/2020-21 read with SEBI circular SEBI/HO/IMD/DF4/CIR/P/2021/034,,post_grand_total_disclosure
+hdfc_n50,82,Portfolio Classification by Industry(%),Portfolio Classification by Industry(%),,post_grand_total_disclosure
+hdfc_n50,83,31.5,Banks,,post_grand_total_disclosure
+hdfc_n50,84,7.91,IT - Software,,post_grand_total_disclosure
+hdfc_n50,85,7.65,Petroleum Products,,post_grand_total_disclosure
+hdfc_n50,86,6.4,Automobiles,,post_grand_total_disclosure
+hdfc_n50,87,5.4,Telecom - Services,,post_grand_total_disclosure
+hdfc_n50,88,5.09,Finance,,post_grand_total_disclosure
+hdfc_n50,89,4.07,Construction,,post_grand_total_disclosure
+hdfc_n50,90,4.0600000000000005,Diversified FMCG,,post_grand_total_disclosure
+hdfc_n50,91,3.2,Retailing,,post_grand_total_disclosure
+hdfc_n50,92,3.1,Pharmaceuticals & Biotechnology,,post_grand_total_disclosure
+hdfc_n50,93,2.56,Consumer Durables,,post_grand_total_disclosure
+hdfc_n50,94,2.37,Power,,post_grand_total_disclosure
+hdfc_n50,95,2.27,Cement & Cement Products,,post_grand_total_disclosure
+hdfc_n50,96,2.2,Ferrous Metals,,post_grand_total_disclosure
+hdfc_n50,97,1.42,Healthcare Services,,post_grand_total_disclosure
+hdfc_n50,98,1.37,Capital Markets,,post_grand_total_disclosure
+hdfc_n50,99,1.23,Insurance,,post_grand_total_disclosure
+hdfc_n50,100,1.22,Aerospace & Defense,,post_grand_total_disclosure
+hdfc_n50,101,1.2,Transport Infrastructure,,post_grand_total_disclosure
+hdfc_n50,102,1.11,Non - Ferrous Metals,,post_grand_total_disclosure
+hdfc_n50,103,1.06,Transport Services,,post_grand_total_disclosure
+hdfc_n50,104,0.79,Food Products,,post_grand_total_disclosure
+hdfc_n50,105,0.78,Consumable Fuels,,post_grand_total_disclosure
+hdfc_n50,106,0.74,Metals & Minerals Trading,,post_grand_total_disclosure
+hdfc_n50,107,0.72,Oil,,post_grand_total_disclosure
+hdfc_n50,108,0.6,Agricultural Food & Other Products,,post_grand_total_disclosure
+hdfc_n50,109,-0.01999999999999999,"Cash, Cash Equivalents and Net Current Assets",,post_grand_total_disclosure
+hdfc_n50,112,Notes :,Notes :,,post_grand_total_disclosure
+hdfc_n50,113,1) NAV History,1) NAV History,,post_grand_total_disclosure
+hdfc_n50,114,"October 30, 2026",NAVs per unit (Rs.),,post_grand_total_disclosure
+hdfc_n50,115,220.3016,Growth Option,,post_grand_total_disclosure
+hdfc_n50,116,225.6639,Direct Plan - Growth Option,,post_grand_total_disclosure
+hdfc_n50,119,"Dividend History - Dividend declared during the month ended November 30, 2026 : Nil","Dividend History - Dividend declared during the month ended November 30, 2026 : Nil",,post_grand_total_disclosure
+hdfc_n50,121,"Bonus History - Bonus declared during the month ended November 30, 2026: Nil","Bonus History - Bonus declared during the month ended November 30, 2026: Nil",,post_grand_total_disclosure
+hdfc_n50,123,2) Total below investment grade or default provided for and its percentage to NAV : Nil,2) Total below investment grade or default provided for and its percentage to NAV : Nil,,post_grand_total_disclosure
+hdfc_n50,124,3) Total investments in Foreign Securities / Overseas ETFs / ADRs / GDRs : Nil,3) Total investments in Foreign Securities / Overseas ETFs / ADRs / GDRs : Nil,,post_grand_total_disclosure
+hdfc_n50,125,4) Repo in Corporate Debt : Nil,4) Repo in Corporate Debt : Nil,,post_grand_total_disclosure
+hdfc_n50,126,"5) Total outstanding exposure in Derivative Instruments as on Nov 30, 2026 : Nil","5) Total outstanding exposure in Derivative Instruments as on Nov 30, 2026 : Nil",,post_grand_total_disclosure
+hdfc_n50,127,6) Portfolio Turnover Ratio : 6.07%,6) Portfolio Turnover Ratio : 6.07%,,post_grand_total_disclosure
+hdfc_n50,128,7) IDCW stands for Income Distribution cum Capital Withdrawal,7) IDCW stands for Income Distribution cum Capital Withdrawal,,post_grand_total_disclosure
+hdfc_n50,129,"8) Riskometer based on Scheme Portfolio and Portfolio Benchmark ""NIFTY 50 TRI"" as on Nov 30, 2026","8) Riskometer based on Scheme Portfolio and Portfolio Benchmark ""NIFTY 50 TRI"" as on Nov 30, 2026",,post_grand_total_disclosure
+hdfc_n50,130,9) Please follow this link for Scheme Performances: https://www.hdfcfund.com/statutory-disclosure/scheme-performance,9) Please follow this link for Scheme Performances: https://www.hdfcfund.com/statutory-disclosure/scheme-performance,,post_grand_total_disclosure
+hdfc_n50,132,Scheme Riskometer:,Scheme Riskometer:,,post_grand_total_disclosure
+hdfc_n50,148,Benchmark Riskometer:,Benchmark Riskometer:,,post_grand_total_disclosure

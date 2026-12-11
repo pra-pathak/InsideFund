@@ -17,6 +17,8 @@ from ui_helpers import (
 
 def test_indian_rupee_formatting() -> None:
     assert format_inr_exact(4051461.18) == "₹40,51,461"
+    assert format_inr_exact(99.996, decimals=2) == "₹100.00"
+    assert format_inr_exact(-99.996, decimals=2) == "-₹100.00"
     assert format_inr_exact(-123456.0) == "-₹1,23,456"
     assert format_inr(4051461.18) == "₹40.51 L"
     assert format_inr(12500000.0) == "₹1.25 Cr"
@@ -94,5 +96,6 @@ def test_prepare_exposure_export_csv_and_findings() -> None:
     findings = generate_rule_based_findings(port_res, exp_res, ov_mat, {"A": "Fund A", "B": "Fund B"})
     assert len(findings) == 5
     assert "40.51 L" in findings[0]
+    assert "5.0% non-equity" in findings[3]
     assert "66.0%" in findings[4]
 

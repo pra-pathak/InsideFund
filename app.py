@@ -1044,6 +1044,9 @@ def _render_overlap_page(
             xaxis_tickangle=-25,
         )
         selection = st.plotly_chart(_style_plotly(fig_hm, height=500), on_select="rerun", key="overlap_hm")
+        st.caption(
+            "Diagonal cells show each fund's total equity weight (100% minus cash, debt, REITs/InvITs, and derivatives)."
+        )
 
     default_a = ranked.iloc[0]["fund_a"] if not ranked.empty else fund_ids[0]
     default_b = ranked.iloc[0]["fund_b"] if not ranked.empty else fund_ids[1]
@@ -1301,7 +1304,7 @@ def _render_data_method_page(
         [
             {"label": "Holdings As-Of Date", "value": data["holdings_as_of"], "sub": "AMC monthly disclosures", "accent": ""},
             {"label": "Portfolio Valuation Date", "value": valuation_date, "sub": "Latest common NAV date", "accent": "teal"},
-            {"label": "AMFI Market Cap List", "value": "2026-06-30", "sub": "ISIN-only rank join", "accent": "slate"},
+            {"label": "AMFI Market Cap List", "value": data.get("amfi_as_of", "2026-06-30"), "sub": "ISIN-only rank join", "accent": "slate"},
             {"label": "91-Day T-Bill Yield", "value": format_pct(rf_decimal, na_label="Not set"), "sub": "Editable in Controls", "accent": "amber"},
         ]
     )
@@ -1463,6 +1466,7 @@ def main() -> None:
         template_findings = generate_rule_based_findings(
             port_res, exposure_res, overlap_matrix, fund_names
         )
+        fund_benchmarks = {f.fund_id: f"{f.benchmark_name} TRI" for f in funds}
         facts = build_facts_json(
             port_res,
             exposure_res,
@@ -1473,6 +1477,7 @@ def main() -> None:
             valuation_date=val_date_str,
             rf_decimal=ctrl_state["rf_decimal"],
             sip_months=ctrl_state["sip_months"],
+            fund_benchmarks=fund_benchmarks,
         )
         model_name = str(data["app_config"].get("llm", {}).get("model", "gemini-2.5-flash"))
         insights_res = get_cached_ai_insights(

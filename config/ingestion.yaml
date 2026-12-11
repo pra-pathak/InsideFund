@@ -3,6 +3,7 @@
 
 amfi:
   path: "data/raw/amfi_marketcap.xlsx"
+  as_of_date: "2026-06-30"
   sheet_name: "FINAL"
   header_row: 2  # 1-indexed Excel row
   rank_column: "Sr. No."

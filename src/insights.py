@@ -42,6 +42,7 @@ def build_facts_json(
     valuation_date: str,
     rf_decimal: float | None = None,
     sip_months: int = 36,
+    fund_benchmarks: dict[str, str] | None = None,
 ) -> dict[str, Any]:
     """Assemble a compact, strictly factual JSON payload from computed portfolio results."""
     net_inv = float(portfolio_res.get("net_invested", 0.0))
@@ -88,6 +89,7 @@ def build_facts_json(
         row_dict: dict[str, Any] = {
             "fund_id": fid,
             "scheme_name": fund_names.get(fid, fid),
+            "benchmark_name": (fund_benchmarks or {}).get(fid, ""),
             "cagr_1y_pct": round(pres["cagr"]["1y"]["fund"] * 100.0, 2)
             if pres["cagr"]["1y"]["fund"] is not None
             else None,
