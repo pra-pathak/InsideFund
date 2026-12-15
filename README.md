@@ -1,5 +1,7 @@
 # InsideFund — Mutual Fund Look-Through Analyzer
 
+**Live App:** https://insidefund-s6klfxxaiwmlm9e7zymfba.streamlit.app/
+
 **InsideFund** is a Python & Streamlit portfolio look-through analyzer built to audit a 10-fund Indian equity mutual fund portfolio against AMFI market-cap classifications and NSE Nifty Total Returns Index (TRI) benchmarks. It separates offline data ingestion and deterministic calculations from the interactive UI and fact-grounded Gemini AI insights.
 
 ---
