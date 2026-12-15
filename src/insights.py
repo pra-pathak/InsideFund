@@ -6,6 +6,7 @@ import json
 import logging
 import math
 import re
+import time
 from typing import Any
 
 import pandas as pd
@@ -23,6 +24,73 @@ _BUY_SELL_PATTERN = re.compile(
 )
 _NUMBER_PATTERN = re.compile(r"(?<![A-Za-z0-9_])[-+]?\d[\d,]*(?:\.\d+)?(?![A-Za-z0-9_])")
 _LEADING_BULLET_PATTERN = re.compile(r"^\s*\d+[.)]\s+")
+DEFAULT_FALLBACK_MODELS: tuple[str, ...] = ("gemini-3.5-flash", "gemini-3.7-flash")
+_TRANSIENT_ERR_MARKERS = ("503", "unavailable", "high demand", "overloaded", "429", "resource_exhausted", "404", "not_found")
+
+
+def _is_retryable_model_error(exc: Exception) -> bool:
+    """Return True if an exception represents transient capacity/rate/availability errors."""
+    msg = str(exc).lower()
+    return any(m in msg for m in _TRANSIENT_ERR_MARKERS)
+
+
+def call_gemini_with_model_fallback(
+    prompt: str,
+    *,
+    api_key: str | None,
+    model_name: str,
+    fallback_models: tuple[str, ...] | list[str] = DEFAULT_FALLBACK_MODELS,
+    response_schema: Any = None,
+    client: Any = None,
+    retry_delay_s: float = 0.4,
+) -> tuple[str, str]:
+    """Call Gemini with transient 503/429 retry and fallback model rotation; returns (text, used_model)."""
+    if client is not None:
+        resp = client.models.generate_content(model=model_name, contents=prompt)
+        raw_text = str(getattr(resp, "text", "") or "").strip()
+        if not raw_text:
+            raise ValueError("Empty response from Gemini model")
+        return raw_text, model_name
+
+    from google import genai
+    from google.genai import types
+
+    genai_client = genai.Client(api_key=api_key)
+    config_kwargs: dict[str, Any] = {
+        "temperature": 0.2,
+        "response_mime_type": "application/json",
+    }
+    if response_schema is not None:
+        config_kwargs["response_schema"] = response_schema
+    config = types.GenerateContentConfig(**config_kwargs)
+
+    candidates: list[str] = []
+    for m in [model_name, *list(fallback_models)]:
+        if m and m not in candidates:
+            candidates.append(m)
+
+    last_exc: Exception | None = None
+    for idx, cand in enumerate(candidates):
+        attempts = 2 if idx == 0 else 1
+        for attempt in range(attempts):
+            try:
+                resp = genai_client.models.generate_content(
+                    model=cand, contents=prompt, config=config
+                )
+                raw_text = str(getattr(resp, "text", "") or "").strip()
+                if not raw_text:
+                    raise ValueError("Empty response from Gemini model")
+                return raw_text, cand
+            except Exception as exc:
+                last_exc = exc
+                if not _is_retryable_model_error(exc):
+                    raise
+                if attempt + 1 < attempts and retry_delay_s > 0:
+                    time.sleep(retry_delay_s)
+        logger.warning("Gemini model %s unavailable (%s); trying next fallback.", cand, last_exc)
+
+    assert last_exc is not None
+    raise last_exc
 
 
 class _FindingsPayload(BaseModel):
@@ -360,7 +428,8 @@ def generate_ai_insights(
     template_findings: list[str],
     *,
     api_key: str | None = None,
-    model_name: str = "gemini-2.5-flash",
+    model_name: str = "gemini-3.5-flash-lite",
+    fallback_models: tuple[str, ...] | list[str] = DEFAULT_FALLBACK_MODELS,
     client: Any = None,
 ) -> dict[str, Any]:
     """Generate 5 AI findings via google-genai, falling back to template_findings on any failure."""
@@ -372,30 +441,17 @@ def generate_ai_insights(
             "facts": facts,
         }
 
+    used_model = model_name
     try:
-        if client is None:
-            from google import genai
-            from google.genai import types
-
-            genai_client = genai.Client(api_key=api_key)
-            config = types.GenerateContentConfig(
-                temperature=0.2,
-                response_mime_type="application/json",
-                response_schema=_FindingsPayload,
-            )
-        else:
-            genai_client = client
-            config = None
-
         prompt = build_prompt(facts)
-        kwargs: dict[str, Any] = {"model": model_name, "contents": prompt}
-        if config is not None:
-            kwargs["config"] = config
-        response = genai_client.models.generate_content(**kwargs)
-        raw_text = str(getattr(response, "text", "") or "").strip()
-        if not raw_text:
-            raise ValueError("Empty response from Gemini model")
-
+        raw_text, used_model = call_gemini_with_model_fallback(
+            prompt,
+            api_key=api_key,
+            model_name=model_name,
+            fallback_models=fallback_models,
+            response_schema=_FindingsPayload,
+            client=client,
+        )
         parsed = json.loads(raw_text)
         findings = [str(x).strip() for x in parsed.get("findings", [])]
     except Exception as exc:
@@ -419,7 +475,7 @@ def generate_ai_insights(
 
     return {
         "source": "gemini",
-        "model": model_name,
+        "model": used_model,
         "findings": findings,
         "reason": "verified",
         "facts": facts,

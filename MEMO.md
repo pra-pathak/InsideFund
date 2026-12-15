@@ -18,7 +18,7 @@ Across `2024-01-01` to `2026-12-01` (`360` instalments totaling **₹36.00 L** n
 ## 3. What Was Built
 - **Validated Ingestion Pipeline (`src/nav.py`, `src/ingest.py`, `src/validate.py`):** Automated `api.mfapi.in` Direct-Growth NAV retrieval with gap/drop logging; config-driven ingestion of 10 AMC disclosures (`1,020` clean holdings rows, `796` excluded headers/subtotals/footnotes explicitly logged in `excluded_rows.csv`), ISIN-only AMFI rank join, and verified Nifty TRI validation (`2020-01-01` to `2026-12-10`, `1,725` trading dates).
 - **Pure-Python Calculation Engine (`src/cashflows.py`, `src/exposure.py`, `src/overlap.py`, `src/performance.py`):** Zero-Streamlit math engine implementing exact PRD §5 formulas with inner-joined common trading dates and `pytest` coverage across synthetic acceptance/edge cases and live data.
-- **InsideFund Dashboard & Fact-Grounded AI (`app.py`, `ui_helpers.py`, `src/insights.py`):** 5-page Streamlit dashboard with collapsible `Portfolio Controls` (editable SIPs, transaction CSV upload, user-defined T-bill yield), Indian `₹` formatting, CSV export, and `gemini-2.5-flash` insights strictly checked against the computed JSON with deterministic fallback.
+- **InsideFund Dashboard & Fact-Grounded AI (`app.py`, `ui_helpers.py`, `src/insights.py`):** 5-page Streamlit dashboard with collapsible `Portfolio Controls` (editable SIPs, transaction CSV upload, user-defined T-bill yield), Indian `₹` formatting, CSV export, and `gemini-3.5-flash-lite` insights strictly checked against the computed JSON with deterministic fallback.
 
 ## 4. How AI Was Used and Where It Was Wrong
 AI assisted with scaffolding pure modules, parser rules, Plotly styling, and generating plain-English summary prose (`google-genai`) solely from pre-computed JSON facts — never calculating metrics. Key AI/automation errors caught and fixed during development:
@@ -36,3 +36,4 @@ AI assisted with scaffolding pure modules, parser rules, Plotly styling, and gen
 1. Deploy the committed repo (`data/clean/` tracked, `data/raw/` and secrets excluded) to Streamlit Community Cloud with `GEMINI_API_KEY` set in Cloud Secrets.
 2. Add an optional pre-market scheduled refresh script (`src/nav.py` + monthly `ingest.py`) when December 2026 AMC disclosures and the next semi-annual AMFI list publish.
 3. Expand portfolio analytics to support multi-scheme tax-lot capital-gains estimation (STCG/LTCG) for CSV upload mode in a future release.
+

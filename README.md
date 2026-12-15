@@ -11,7 +11,7 @@
 - **Pairwise Fund Overlap (`Overlap`):** Renders a 10×10 interactive heatmap of pairwise equity overlap ($\sum_s \min(h_{As}, h_{Bs})$ over `domestic_equity` + `foreign_equity`), ranks the most similar fund pairs, and provides a common-stock drilldown.
 - **Risk & Return vs Benchmark (`Risk and Returns`):** Computes 1Y/3Y/5Y CAGRs (`365.25` day count), Rolling 1-Year returns, annualized Volatility ($\times\sqrt{252}$), Beta, Tracking Error, Max Drawdown, and CAGR-based Sharpe, Sortino, and Alpha (enabled once the user sets the 91-day Indian T-bill yield). All metrics inner-join fund NAV and benchmark TRI on common trading dates before computation.
 - **Methodology & Validation Disclosures (`Data and Method`):** Displays separate **Holdings As-Of Date** (`2026-11-30`) and **Portfolio Valuation Date** (`2026-12-09`), exact formulas, benchmark TRI verification status, per-fund weight validation totals, `Unclassified` ISINs, and the complete logged excluded-rows audit (`data/clean/excluded_rows.csv`).
-- **Fact-Grounded AI Insights:** Sends a compact JSON of computed facts to `google-genai` (`gemini-2.5-flash`), enforces strict numeric grounding and a no-buy/sell-advice filter, and falls back deterministically to rule-based summary findings if the API key is missing, the API fails, or any ungrounded number appears.
+- **Fact-Grounded AI Insights:** Sends a compact JSON of computed facts to `google-genai` (`gemini-3.5-flash-lite`), enforces strict numeric grounding and a no-buy/sell-advice filter, and falls back deterministically to rule-based summary findings if the API key is missing, the API fails, or any ungrounded number appears.
 
 ---
 
@@ -133,3 +133,4 @@ streamlit run app.py
    ```
    (If omitted, the app runs normally using deterministic rule-based findings.)
 5. Click **Deploy** — Streamlit Cloud will install `requirements.txt` and serve InsideFund directly from `data/clean/`.
+

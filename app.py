@@ -3,8 +3,11 @@
 from __future__ import annotations
 
 import html
+import importlib
+import inspect
 import json
 import os
+import sys
 from typing import Any
 
 import pandas as pd
@@ -21,6 +24,31 @@ from src.exposure import compute_exposure_breakdown
 from src.insights import build_facts_json, generate_ai_insights
 from src.overlap import compute_overlap_matrix, get_common_stocks, rank_similar_pairs
 from src.performance import compute_fund_performance
+from src.scenarios import (
+    STRESS_ASSUMPTION,
+    WHAT_IF_DISCLOSURE,
+    compute_stress_test,
+    compute_what_if_exclusion,
+    search_stock_exposure,
+)
+from src.chat import answer_portfolio_question
+
+# Guard against stale sys.modules if Streamlit hot-reloads app.py without a full server restart.
+if not hasattr(sys.modules["src.scenarios"], "compute_portfolio_value_on_date"):
+    _scen_mod = importlib.reload(sys.modules["src.scenarios"])
+    compute_stress_test = _scen_mod.compute_stress_test
+    compute_what_if_exclusion = _scen_mod.compute_what_if_exclusion
+    search_stock_exposure = _scen_mod.search_stock_exposure
+if "fallback_models" not in inspect.signature(generate_ai_insights).parameters:
+    _ins_mod = importlib.reload(sys.modules["src.insights"])
+    build_facts_json = _ins_mod.build_facts_json
+    generate_ai_insights = _ins_mod.generate_ai_insights
+if (
+    "fallback_models" not in inspect.signature(answer_portfolio_question).parameters
+    or "nav_by_fund" not in inspect.signature(answer_portfolio_question).parameters
+):
+    _chat_mod = importlib.reload(sys.modules["src.chat"])
+    answer_portfolio_question = _chat_mod.answer_portfolio_question
 from ui_helpers import (
     format_inr,
     format_inr_exact,
@@ -44,6 +72,8 @@ PAGES = [
     "Exposure",
     "Overlap",
     "Risk and Returns",
+    "What-If & Stress",
+    "Portfolio Q&A",
     "Data and Method",
 ]
 
@@ -419,17 +449,81 @@ def get_cached_workspace_data() -> dict[str, Any]:
 
 @st.cache_data(show_spinner=False)
 def get_cached_overlap_matrix(
-    holdings_df: pd.DataFrame,
+    _holdings_df: pd.DataFrame,
     fund_ids: tuple[str, ...],
 ) -> pd.DataFrame:
     """Compute and cache the 10x10 pairwise equity overlap matrix."""
-    return compute_overlap_matrix(holdings_df, list(fund_ids))
+    return compute_overlap_matrix(_holdings_df, list(fund_ids))
+
+
+@st.cache_data(show_spinner=False)
+def get_cached_sip_portfolio(
+    sip_items: tuple[tuple[str, float], ...],
+    sip_months: int,
+    holdings_as_of: str,
+    _nav_by_fund: dict[str, pd.DataFrame],
+    _tri_by_bench: dict[str, pd.DataFrame],
+    _fund_to_bench: dict[str, str],
+) -> tuple[dict[str, Any], pd.Timestamp]:
+    """Build SIP transactions, evaluate cash flows & XIRR, and cache by SIP inputs."""
+    sip_map = dict(sip_items)
+    txns_df, val_dt = build_sip_transactions(
+        _nav_by_fund,
+        sip_amounts=sip_map,
+        months=sip_months,
+    )
+    port_res = evaluate_portfolio_cashflows(
+        txns_df,
+        _nav_by_fund,
+        _tri_by_bench,
+        _fund_to_bench,
+        valuation_date=val_dt,
+    )
+    return port_res, val_dt
+
+
+@st.cache_data(show_spinner=False)
+def get_cached_csv_portfolio(
+    csv_bytes: bytes,
+    _txns_df: pd.DataFrame,
+    _nav_by_fund: dict[str, pd.DataFrame],
+    _tri_by_bench: dict[str, pd.DataFrame],
+    _fund_to_bench: dict[str, str],
+) -> tuple[dict[str, Any], pd.Timestamp]:
+    """Evaluate uploaded transaction CSV cash flows and cache by raw CSV bytes."""
+    active_ids = sorted(_txns_df["fund_id"].unique().tolist())
+    active_navs = {fid: _nav_by_fund[fid] for fid in active_ids}
+    active_f2b = {fid: _fund_to_bench[fid] for fid in active_ids}
+    val_dt = get_latest_common_nav_date(active_navs)
+    port_res = evaluate_portfolio_cashflows(
+        _txns_df,
+        active_navs,
+        _tri_by_bench,
+        active_f2b,
+        valuation_date=val_dt,
+    )
+    return port_res, val_dt
+
+
+@st.cache_data(show_spinner=False)
+def get_cached_exposure_breakdown(
+    weights_items: tuple[tuple[str, float], ...],
+    total_portfolio_value: float,
+    holdings_as_of: str,
+    _holdings_df: pd.DataFrame,
+) -> dict[str, Any]:
+    """Compute and cache look-through stock/sector/market-cap/asset exposures."""
+    return compute_exposure_breakdown(
+        _holdings_df,
+        dict(weights_items),
+        total_portfolio_value=total_portfolio_value,
+    )
 
 
 @st.cache_data(show_spinner="Computing fund vs benchmark risk & return metrics...")
 def get_cached_performance_all(
     fund_ids: tuple[str, ...],
-    fund_to_bench: dict[str, str],
+    _fund_to_bench: dict[str, str],
     _nav_by_fund: dict[str, pd.DataFrame],
     _tri_by_bench: dict[str, pd.DataFrame],
     rf: float | None,
@@ -442,7 +536,7 @@ def get_cached_performance_all(
         fid: compute_fund_performance(
             fid,
             _nav_by_fund[fid],
-            _tri_by_bench[fund_to_bench[fid]],
+            _tri_by_bench[_fund_to_bench[fid]],
             rf=rf,
             risk_window_years=risk_window_years,
             end_date=end_dt,
@@ -451,22 +545,31 @@ def get_cached_performance_all(
     }
 
 
-@st.cache_data(show_spinner="Generating grounded portfolio findings...")
 def get_cached_ai_insights(
     facts_json_str: str,
     template_findings: tuple[str, ...],
     model_name: str,
+    fallback_models: tuple[str, ...],
     has_key: bool,
 ) -> dict[str, Any]:
-    """Generate and cache 5 grounded insights (Gemini when key present, else template)."""
+    """Generate and session-cache 5 grounded insights (never pinning transient API failures)."""
+    cache_key = (facts_json_str, model_name, fallback_models, has_key)
+    cache_store = st.session_state.setdefault("_ai_insights_cache", {})
+    if cache_key in cache_store:
+        return cache_store[cache_key]
+
     facts = json.loads(facts_json_str)
     api_key = _get_gemini_api_key() if has_key else None
-    return generate_ai_insights(
+    res = generate_ai_insights(
         facts,
         list(template_findings),
         api_key=api_key,
         model_name=model_name,
+        fallback_models=fallback_models,
     )
+    if res.get("source") == "gemini" or not has_key:
+        cache_store[cache_key] = res
+    return res
 
 
 def _render_hero_banner(
@@ -527,6 +630,7 @@ def _render_controls_drawer(data: dict[str, Any]) -> dict[str, Any]:
 
     sip_amounts: dict[str, float] = {}
     uploaded_txns_df: pd.DataFrame | None = None
+    uploaded_bytes: bytes = b""
     upload_error: str | None = None
 
     with st.sidebar:
@@ -590,8 +694,9 @@ def _render_controls_drawer(data: dict[str, Any]) -> dict[str, Any]:
                 upload_error = "Upload a transaction CSV in Portfolio Controls (left bar), or switch back to Monthly SIP."
             else:
                 try:
+                    uploaded_bytes = uploaded.getvalue()
                     uploaded_txns_df = parse_uploaded_transactions_bytes(
-                        uploaded.getvalue(),
+                        uploaded_bytes,
                         valid_fund_ids={f.fund_id for f in funds},
                     )
                 except ValueError as exc:
@@ -618,6 +723,7 @@ def _render_controls_drawer(data: dict[str, Any]) -> dict[str, Any]:
         "sip_amounts": sip_amounts,
         "sip_months": default_months,
         "uploaded_txns_df": uploaded_txns_df,
+        "uploaded_bytes": uploaded_bytes,
         "upload_error": upload_error,
         "rf_decimal": rf_decimal,
     }
@@ -700,7 +806,7 @@ def _render_portfolio_page(
         if insights_res.get("source") == "gemini":
             badge_html = (
                 f'<span class="source-badge ai">'
-                f"Gemini AI ({html.escape(str(insights_res.get('model', 'gemini-2.5-flash')))}) &bull; Verified"
+                f"Gemini AI ({html.escape(str(insights_res.get('model', 'gemini-3.5-flash-lite')))}) &bull; Verified"
                 f"</span>"
             )
         else:
@@ -804,7 +910,113 @@ def _render_portfolio_page(
         st.dataframe(display_df, hide_index=True)
 
 
-def _render_exposure_page(exposure_res: dict[str, Any]) -> None:
+def _render_stock_search_panel(
+    holdings_df: pd.DataFrame,
+    port_res: dict[str, Any],
+    exposure_res: dict[str, Any],
+    fund_names: dict[str, str],
+    *,
+    key_prefix: str,
+) -> None:
+    """Render Stock Search showing rupee exposure, portfolio %, and holding funds."""
+    with st.container(border=True):
+        st.subheader("Stock Lookup: Exposure & Holding Funds")
+        eq_exp = exposure_res["equity_exposure"]
+        default_pick = str(eq_exp.iloc[0]["instrument_name"]) if not eq_exp.empty else ""
+        top_picks = eq_exp["instrument_name"].astype(str).head(50).tolist() if not eq_exp.empty else []
+
+        c1, c2 = st.columns([2, 3])
+        with c1:
+            quick_pick = st.selectbox(
+                "Quick-select top stock",
+                [""] + top_picks,
+                index=1 if top_picks else 0,
+                format_func=lambda v: "Type custom search on right →" if v == "" else v,
+                key=f"{key_prefix}_stock_pick",
+            )
+        with c2:
+            custom_q = st.text_input(
+                "Or search by stock name / ISIN",
+                value="",
+                placeholder="e.g. HDFC Bank, Infosys, INE040A01034",
+                key=f"{key_prefix}_stock_query",
+            )
+
+        effective_query = custom_q.strip() if custom_q.strip() else quick_pick.strip()
+        if not effective_query:
+            st.info("Enter a stock name or ISIN (or pick one from the dropdown) to inspect exposure and holding funds.")
+            return
+
+        res = search_stock_exposure(
+            holdings_df,
+            port_res["fund_weights"],
+            port_res["current_value"],
+            effective_query,
+            fund_names=fund_names,
+        )
+        if res["match_count"] == 0:
+            st.warning(f"No held instruments matched '{effective_query}'.")
+            return
+
+        bd = res["fund_breakdown"]
+        holding_fund_cnt = int(bd["fund_id"].nunique()) if not bd.empty else 0
+        _render_kpi_cards(
+            [
+                {
+                    "label": "Total Rupee Exposure",
+                    "value": format_inr_exact(res["total_value_inr"]),
+                    "sub": format_inr(res["total_value_inr"]),
+                    "accent": "",
+                },
+                {
+                    "label": "% of Portfolio",
+                    "value": format_pct(res["total_exposure"]),
+                    "sub": f"Across {res['match_count']} matched instrument(s)",
+                    "accent": "teal",
+                },
+                {
+                    "label": "Holding Funds",
+                    "value": f"{holding_fund_cnt}",
+                    "sub": f"Out of {sum(1 for w in port_res['fund_weights'].values() if w > 0)} active funds",
+                    "accent": "emerald",
+                },
+            ]
+        )
+
+        matches_disp = pd.DataFrame(
+            {
+                "ISIN": res["stock_matches"]["isin"].replace("", "—"),
+                "Instrument": res["stock_matches"]["instrument_name"],
+                "Industry": res["stock_matches"]["industry"].replace("", "—"),
+                "Market Cap": res["stock_matches"]["market_cap"],
+                "Rupee Exposure": res["stock_matches"]["value_inr"].map(format_inr_exact),
+                "% of Portfolio": res["stock_matches"]["exposure"].map(format_pct),
+                "# Funds": res["stock_matches"]["contributing_fund_count"],
+            }
+        )
+        st.dataframe(matches_disp, hide_index=True)
+
+        st.markdown("**Fund-Level Breakdown for Matched Stock(s)**")
+        bd_disp = pd.DataFrame(
+            {
+                "ISIN": bd["isin"].replace("", "—"),
+                "Instrument": bd["instrument_name"],
+                "Fund": bd["scheme_name"],
+                "Fund Portfolio Weight": bd["fund_weight_in_portfolio"].map(format_pct),
+                "Stock Weight in Fund": bd["weight_in_fund"].map(format_pct),
+                "Portfolio Exposure (%)": bd["portfolio_exposure"].map(format_pct),
+                "Rupee Exposure (₹)": bd["value_inr"].map(format_inr_exact),
+            }
+        )
+        st.dataframe(bd_disp, hide_index=True)
+
+
+def _render_exposure_page(
+    holdings_df: pd.DataFrame,
+    port_res: dict[str, Any],
+    exposure_res: dict[str, Any],
+    fund_names: dict[str, str],
+) -> None:
     all_exp = exposure_res["all_holdings_exposure"]
     eq_exp = exposure_res["equity_exposure"]
     non_eq_weight = exposure_res["total_exposure"] - exposure_res["total_equity_weight"]
@@ -932,6 +1144,14 @@ def _render_exposure_page(exposure_res: dict[str, Any]) -> None:
             )
             fig_asset.update_yaxes(dtick=1)
             st.plotly_chart(_style_plotly(fig_asset, height=238))
+
+    _render_stock_search_panel(
+        holdings_df,
+        port_res,
+        exposure_res,
+        fund_names,
+        key_prefix="exp_page",
+    )
 
     with st.container(border=True):
         st.subheader("Look-Through Holdings Table")
@@ -1358,6 +1578,360 @@ def _render_data_method_page(
             st.dataframe(data["excluded_df"], hide_index=True)
 
 
+def _render_what_if_and_stress_page(
+    holdings_df: pd.DataFrame,
+    port_res: dict[str, Any],
+    exposure_res: dict[str, Any],
+    fund_map: dict[str, Any],
+    fund_names: dict[str, str],
+) -> None:
+    """Render What-If Exclusion, Stress Test, and Stock Search tabs."""
+    tab_wi, tab_stress, tab_search = st.tabs(
+        ["1. What-If: Exclude Funds", "2. Stress Test (Stock / Sector)", "3. Stock Search"]
+    )
+
+    fund_values = {
+        fid: float(r["current_value"])
+        for fid, r in port_res["per_fund"].items()
+    }
+    active_ids = [fid for fid, val in fund_values.items() if val > 0.0]
+
+    with tab_wi:
+        st.info(WHAT_IF_DISCLOSURE)
+        excluded_ids = st.multiselect(
+            "Select fund(s) to exclude from the portfolio",
+            options=active_ids,
+            default=[],
+            format_func=lambda fid: fund_map[fid].scheme_name,
+            key="what_if_excluded_funds",
+        )
+
+        try:
+            wi_res = compute_what_if_exclusion(
+                holdings_df,
+                fund_values,
+                excluded_ids,
+                all_fund_ids=active_ids,
+            )
+        except ValueError as exc:
+            st.warning(str(exc))
+        else:
+            b = wi_res["before"]
+            a = wi_res["after"]
+            eff_delta = a["effective_stocks"] - b["effective_stocks"]
+            top10_delta_pp = (a["top_10_concentration"] - b["top_10_concentration"]) * 100.0
+            avg_ov_delta_pp = (a["avg_overlap"] - b["avg_overlap"]) * 100.0
+            max_ov_delta_pp = (a["max_overlap"] - b["max_overlap"]) * 100.0
+
+            _render_kpi_cards(
+                [
+                    {
+                        "label": "Remaining Value",
+                        "value": format_inr(a["portfolio_value"]),
+                        "sub": f"Before: {format_inr(b['portfolio_value'])} ({a['fund_count']}/{b['fund_count']} funds)",
+                        "accent": "slate",
+                    },
+                    {
+                        "label": "Effective Stocks (After)",
+                        "value": format_ratio(a["effective_stocks"], decimals=1),
+                        "sub": f"Before: {b['effective_stocks']:.1f} ({eff_delta:+.1f} stocks)",
+                        "sub_cls": "pos" if eff_delta >= 0 else "neg",
+                        "accent": "teal",
+                    },
+                    {
+                        "label": "Top-10 Concentration",
+                        "value": format_pct(a["top_10_concentration"]),
+                        "sub": f"Before: {format_pct(b['top_10_concentration'])} ({top10_delta_pp:+.2f} pp)",
+                        "accent": "amber",
+                    },
+                    {
+                        "label": "Avg Pairwise Overlap",
+                        "value": format_pct(a["avg_overlap"]),
+                        "sub": f"Before: {format_pct(b['avg_overlap'])} ({avg_ov_delta_pp:+.2f} pp)",
+                        "sub_cls": "pos" if avg_ov_delta_pp <= 0 else "neg",
+                        "accent": "",
+                    },
+                    {
+                        "label": "Highest Pair Overlap",
+                        "value": format_pct(a["max_overlap"]),
+                        "sub": f"Before: {format_pct(b['max_overlap'])} ({max_ov_delta_pp:+.2f} pp)",
+                        "accent": "emerald",
+                    },
+                ]
+            )
+
+            col_w, col_s = st.columns([1, 1])
+            with col_w:
+                with st.container(border=True):
+                    st.subheader("Fund Weights: Before vs After")
+                    wdf = wi_res["weights_comparison"].copy()
+                    w_disp = pd.DataFrame(
+                        {
+                            "Scheme": wdf["fund_id"].map(lambda fid: SHORT_LABELS.get(fid, fid)),
+                            "Status": wdf["status"],
+                            "Before Weight": wdf["weight_before"].map(format_pct),
+                            "After Weight": wdf["weight_after"].map(format_pct),
+                            "Change (pp)": wdf["weight_change"].map(lambda x: f"{x * 100:+.2f} pp"),
+                        }
+                    )
+                    st.dataframe(w_disp, hide_index=True)
+
+            with col_s:
+                with st.container(border=True):
+                    sec_cmp = wi_res["sector_comparison"].head(10).copy()
+                    sec_melt = sec_cmp.melt(
+                        id_vars=["industry"],
+                        value_vars=["exposure_before", "exposure_after"],
+                        var_name="State",
+                        value_name="Exposure",
+                    )
+                    sec_melt["State"] = sec_melt["State"].replace(
+                        {"exposure_before": "Before", "exposure_after": "After"}
+                    )
+                    sec_melt["Weight (%)"] = sec_melt["Exposure"] * 100.0
+                    fig_wi_sec = px.bar(
+                        sec_melt,
+                        y="industry",
+                        x="Weight (%)",
+                        color="State",
+                        barmode="group",
+                        orientation="h",
+                        title="Top 10 Equity Sectors: Before vs After (%)",
+                        color_discrete_sequence=["#94A3B8", "#2563EB"],
+                    )
+                    fig_wi_sec.update_traces(marker_cornerradius=4)
+                    fig_wi_sec.update_layout(yaxis_title="", xaxis_title="Portfolio Weight (%)")
+                    fig_wi_sec.update_yaxes(autorange="reversed", dtick=1)
+                    st.plotly_chart(_style_plotly(fig_wi_sec, height=400))
+
+            with st.container(border=True):
+                st.subheader("Full Sector Mix Comparison (Before vs After)")
+                sec_full = wi_res["sector_comparison"]
+                sec_disp = pd.DataFrame(
+                    {
+                        "Sector": sec_full["industry"],
+                        "Before Weight": sec_full["exposure_before"].map(format_pct),
+                        "After Weight": sec_full["exposure_after"].map(format_pct),
+                        "Change (pp)": sec_full["exposure_change"].map(lambda x: f"{x * 100:+.2f} pp"),
+                        "After Value (₹)": sec_full["value_after"].map(format_inr_exact),
+                    }
+                )
+                st.dataframe(sec_disp, hide_index=True)
+
+    with tab_stress:
+        st.info(f"**Assumption:** {STRESS_ASSUMPTION}")
+        sc1, sc2, sc3 = st.columns([1, 2, 1])
+        with sc1:
+            target_type = st.radio(
+                "Stress Target Type",
+                ["Sector", "Stock"],
+                horizontal=True,
+                key="stress_target_type",
+            )
+        with sc2:
+            if target_type == "Sector":
+                sector_opts = exposure_res["sector_exposure"]["industry"].astype(str).tolist()
+                target_val = st.selectbox("Choose Sector", sector_opts, key="stress_sector_pick")
+            else:
+                eq_df = exposure_res["equity_exposure"]
+                stock_options = eq_df["isin"].astype(str).tolist()
+                stock_labels = {
+                    str(r["isin"]): f"{r['instrument_name']} ({r['isin']} — {r['exposure'] * 100:.2f}%)"
+                    for _, r in eq_df.iterrows()
+                }
+                target_val = st.selectbox(
+                    "Choose Equity Stock",
+                    stock_options,
+                    format_func=lambda k: stock_labels.get(k, k),
+                    key="stress_stock_pick",
+                )
+        with sc3:
+            fall_pct_input = st.slider(
+                "Hypothetical Fall (%)",
+                min_value=1,
+                max_value=100,
+                value=20,
+                step=1,
+                key="stress_fall_pct",
+            )
+
+        if target_val:
+            st_res = compute_stress_test(
+                holdings_df,
+                port_res["fund_weights"],
+                port_res["current_value"],
+                target_type=target_type.lower(),
+                target_value=target_val,
+                fall_pct=float(fall_pct_input) / 100.0,
+            )
+            _render_kpi_cards(
+                [
+                    {
+                        "label": "Selected Exposure",
+                        "value": format_pct(st_res["target_exposure"]),
+                        "sub": f"{st_res['target_label']} ({format_inr(st_res['target_value_inr'])})",
+                        "accent": "slate",
+                    },
+                    {
+                        "label": "Estimated Rupee Impact",
+                        "value": format_inr_exact(st_res["rupee_impact"]),
+                        "sub": f"{format_inr(st_res['rupee_impact'])} at -{fall_pct_input}% shock",
+                        "sub_cls": "neg",
+                        "accent": "amber",
+                    },
+                    {
+                        "label": "Portfolio Impact",
+                        "value": format_pct(st_res["portfolio_impact_pct"]),
+                        "sub": "Assuming nothing else moves",
+                        "sub_cls": "neg",
+                        "accent": "",
+                    },
+                    {
+                        "label": "Post-Stress Value",
+                        "value": format_inr(st_res["post_stress_portfolio_value"]),
+                        "sub": f"Down from {format_inr(st_res['pre_stress_portfolio_value'])}",
+                        "accent": "teal",
+                    },
+                ]
+            )
+
+            fc = st_res["fund_contributions"]
+            with st.container(border=True):
+                st.subheader("Fund-Level Contribution to Stress Impact")
+                fc_disp = pd.DataFrame(
+                    {
+                        "Fund": fc["fund_id"].map(lambda fid: fund_names.get(fid, fid)),
+                        "Exposure to Target": fc["portfolio_contrib"].map(format_pct),
+                        "Target Value (₹)": fc["target_value_inr"].map(format_inr_exact),
+                        "Estimated Rupee Impact (₹)": fc["stressed_rupee_impact"].map(format_inr_exact),
+                    }
+                )
+                st.dataframe(fc_disp, hide_index=True)
+
+            if target_type == "Sector":
+                with st.container(border=True):
+                    st.subheader(f"Top Affected Stocks in {st_res['target_label']}")
+                    ah = st_res["affected_holdings"]
+                    ah_disp = pd.DataFrame(
+                        {
+                            "ISIN": ah["isin"].replace("", "—"),
+                            "Stock": ah["instrument_name"],
+                            "Portfolio Weight": ah["exposure"].map(format_pct),
+                            "Current Value (₹)": ah["value_inr"].map(format_inr_exact),
+                            "Estimated Impact (₹)": ah["stressed_rupee_impact"].map(format_inr_exact),
+                        }
+                    )
+                    st.dataframe(ah_disp, hide_index=True)
+
+    with tab_search:
+        _render_stock_search_panel(
+            holdings_df,
+            port_res,
+            exposure_res,
+            fund_names,
+            key_prefix="tools_page",
+        )
+
+
+def _render_portfolio_qa_page(
+    holdings_df: pd.DataFrame,
+    port_res: dict[str, Any],
+    exposure_res: dict[str, Any],
+    overlap_matrix: pd.DataFrame,
+    perf_by_fund: dict[str, dict[str, Any]],
+    nav_by_fund: dict[str, pd.DataFrame],
+    facts: dict[str, Any],
+    fund_names: dict[str, str],
+    fund_benchmarks: dict[str, str],
+    model_name: str,
+    fallback_models: tuple[str, ...],
+) -> None:
+    """Render the interactive fact-grounded Portfolio Q&A chat panel."""
+    if "portfolio_chat_history" not in st.session_state:
+        st.session_state["portfolio_chat_history"] = []
+
+    with st.container(border=True):
+        c_title, c_clear = st.columns([5, 1])
+        with c_title:
+            st.subheader("Ask InsideFund (Fact-Grounded Portfolio Q&A)")
+            st.caption(
+                "Ask about any stock, sector, fund overlap, SIP/CAGR return, what-if exclusion, or stress shock. "
+                "Every number is computed in Python and verified before display—no invented numbers and no buy/sell advice."
+            )
+        with c_clear:
+            if st.button("Clear chat", width="stretch", key="qa_clear_btn"):
+                st.session_state["portfolio_chat_history"] = []
+                st.rerun()
+
+        sample_prompts = [
+            "What is my HDFC Bank exposure?",
+            "What happens if Banks fall 20%?",
+            "What is the overlap between ICICI Large Cap and HDFC Nifty 50?",
+            "What if I exclude HDFC Nifty 50?",
+            "Which fund had the highest 3Y CAGR?",
+        ]
+        st.caption("Try a sample question:")
+        chip_cols = st.columns(len(sample_prompts))
+        queued_prompt: str | None = None
+        for idx, sp in enumerate(sample_prompts):
+            with chip_cols[idx]:
+                if st.button(sp, key=f"qa_chip_{idx}", width="stretch"):
+                    queued_prompt = sp
+
+    for msg in st.session_state["portfolio_chat_history"]:
+        with st.chat_message(msg["role"]):
+            st.markdown(msg["content"])
+            if msg["role"] == "assistant":
+                src = msg.get("source", "rule_based")
+                reason = msg.get("reason", "")
+                used_m = msg.get("model", model_name)
+                badge = (
+                    f"Source: Gemini AI ({used_m}) • Verified"
+                    if src == "gemini"
+                    else f"Source: Deterministic Python facts ({reason or 'rule_based'})"
+                )
+                st.caption(badge)
+                if msg.get("context"):
+                    with st.expander("Inspect computed context JSON"):
+                        st.json(msg["context"])
+
+    typed_prompt = st.chat_input("Ask a question about your portfolio...")
+    user_prompt = typed_prompt or queued_prompt
+    if user_prompt:
+        st.session_state["portfolio_chat_history"].append(
+            {"role": "user", "content": user_prompt}
+        )
+        with st.chat_message("user"):
+            st.markdown(user_prompt)
+
+        reply = answer_portfolio_question(
+            user_prompt,
+            holdings_df=holdings_df,
+            port_res=port_res,
+            exposure_res=exposure_res,
+            overlap_matrix=overlap_matrix,
+            perf_by_fund=perf_by_fund,
+            facts=facts,
+            fund_names=fund_names,
+            fund_benchmarks=fund_benchmarks,
+            nav_by_fund=nav_by_fund,
+            api_key=_get_gemini_api_key(),
+            model_name=model_name,
+            fallback_models=fallback_models,
+        )
+        st.session_state["portfolio_chat_history"].append(
+            {
+                "role": "assistant",
+                "content": reply["answer"],
+                "source": reply["source"],
+                "model": reply.get("model", model_name),
+                "reason": reply.get("reason", ""),
+                "context": reply.get("context", {}),
+            }
+        )
+        st.rerun()
+
+
 def main() -> None:
     """Run the InsideFund Streamlit application."""
     _inject_custom_css()
@@ -1393,31 +1967,23 @@ def main() -> None:
 
     try:
         if ctrl_state["input_mode"] == "Monthly SIP (Default 36M)":
-            txns_df, val_dt = build_sip_transactions(
-                data["nav_by_fund"],
-                sip_amounts=ctrl_state["sip_amounts"],
-                months=ctrl_state["sip_months"],
-            )
-            port_res = evaluate_portfolio_cashflows(
-                txns_df,
+            port_res, val_dt = get_cached_sip_portfolio(
+                tuple(sorted(ctrl_state["sip_amounts"].items())),
+                ctrl_state["sip_months"],
+                data["holdings_as_of"],
                 data["nav_by_fund"],
                 data["tri_by_bench"],
                 fund_to_bench,
-                valuation_date=val_dt,
             )
             mode_label = f"{ctrl_state['sip_months']}M Monthly SIP"
         else:
             txns_df = ctrl_state["uploaded_txns_df"]
-            active_ids = sorted(txns_df["fund_id"].unique().tolist())
-            active_navs = {fid: data["nav_by_fund"][fid] for fid in active_ids}
-            active_f2b = {fid: fund_to_bench[fid] for fid in active_ids}
-            val_dt = get_latest_common_nav_date(active_navs)
-            port_res = evaluate_portfolio_cashflows(
+            port_res, val_dt = get_cached_csv_portfolio(
+                ctrl_state["uploaded_bytes"],
                 txns_df,
-                active_navs,
+                data["nav_by_fund"],
                 data["tri_by_bench"],
-                active_f2b,
-                valuation_date=val_dt,
+                fund_to_bench,
             )
             mode_label = f"Uploaded CSV ({len(txns_df)} transactions)"
     except ValueError as exc:
@@ -1444,29 +2010,41 @@ def main() -> None:
         st.warning("Current portfolio value is ₹0.00. Open Portfolio Controls (top-left) to enter a positive SIP or upload buy transactions.")
         st.stop()
 
-    exposure_res = compute_exposure_breakdown(
-        data["holdings_df"],
-        port_res["fund_weights"],
-        total_portfolio_value=port_res["current_value"],
-    )
     fund_ids_tuple = tuple(f.fund_id for f in funds)
-    overlap_matrix = get_cached_overlap_matrix(data["holdings_df"], fund_ids_tuple)
-    risk_yrs = int(data["app_config"].get("defaults", {}).get("risk_window_years", 3))
-    perf_by_fund = get_cached_performance_all(
-        fund_ids_tuple,
-        fund_to_bench,
-        data["nav_by_fund"],
-        data["tri_by_bench"],
-        ctrl_state["rf_decimal"],
-        risk_yrs,
-        val_date_str,
+    fund_benchmarks = {f.fund_id: f"{f.benchmark_name} TRI" for f in funds}
+    llm_cfg = data["app_config"].get("llm", {})
+    model_name = str(llm_cfg.get("model", "gemini-3.5-flash-lite"))
+    fallback_models = tuple(
+        str(m) for m in llm_cfg.get("fallback_models", ["gemini-3.5-flash", "gemini-3.7-flash"])
     )
 
-    if page == "Portfolio":
-        template_findings = generate_rule_based_findings(
-            port_res, exposure_res, overlap_matrix, fund_names
+    exposure_res: dict[str, Any] | None = None
+    if page in ("Portfolio", "Exposure", "What-If & Stress", "Portfolio Q&A"):
+        exposure_res = get_cached_exposure_breakdown(
+            tuple(sorted(port_res["fund_weights"].items())),
+            float(port_res["current_value"]),
+            data["holdings_as_of"],
+            data["holdings_df"],
         )
-        fund_benchmarks = {f.fund_id: f"{f.benchmark_name} TRI" for f in funds}
+
+    overlap_matrix: pd.DataFrame | None = None
+    if page in ("Portfolio", "Overlap", "Portfolio Q&A"):
+        overlap_matrix = get_cached_overlap_matrix(data["holdings_df"], fund_ids_tuple)
+
+    perf_by_fund: dict[str, dict[str, Any]] | None = None
+    if page in ("Portfolio", "Risk and Returns", "Portfolio Q&A"):
+        risk_yrs = int(data["app_config"].get("defaults", {}).get("risk_window_years", 3))
+        perf_by_fund = get_cached_performance_all(
+            fund_ids_tuple,
+            fund_to_bench,
+            data["nav_by_fund"],
+            data["tri_by_bench"],
+            ctrl_state["rf_decimal"],
+            risk_yrs,
+            val_date_str,
+        )
+
+    if page in ("Portfolio", "Portfolio Q&A"):
         facts = build_facts_json(
             port_res,
             exposure_res,
@@ -1479,20 +2057,43 @@ def main() -> None:
             sip_months=ctrl_state["sip_months"],
             fund_benchmarks=fund_benchmarks,
         )
-        model_name = str(data["app_config"].get("llm", {}).get("model", "gemini-2.5-flash"))
+
+    if page == "Portfolio":
+        template_findings = generate_rule_based_findings(
+            port_res, exposure_res, overlap_matrix, fund_names
+        )
         insights_res = get_cached_ai_insights(
             json.dumps(facts, sort_keys=True),
             tuple(template_findings),
             model_name,
+            fallback_models,
             _get_gemini_api_key() is not None,
         )
         _render_portfolio_page(port_res, insights_res, fund_map)
     elif page == "Exposure":
-        _render_exposure_page(exposure_res)
+        _render_exposure_page(data["holdings_df"], port_res, exposure_res, fund_names)
     elif page == "Overlap":
         _render_overlap_page(data["holdings_df"], overlap_matrix, fund_map)
     elif page == "Risk and Returns":
         _render_risk_returns_page(perf_by_fund, ctrl_state["rf_decimal"], fund_map)
+    elif page == "What-If & Stress":
+        _render_what_if_and_stress_page(
+            data["holdings_df"], port_res, exposure_res, fund_map, fund_names
+        )
+    elif page == "Portfolio Q&A":
+        _render_portfolio_qa_page(
+            data["holdings_df"],
+            port_res,
+            exposure_res,
+            overlap_matrix,
+            perf_by_fund,
+            data["nav_by_fund"],
+            facts,
+            fund_names,
+            fund_benchmarks,
+            model_name,
+            fallback_models,
+        )
     elif page == "Data and Method":
         _render_data_method_page(data, val_date_str, ctrl_state["rf_decimal"])
 

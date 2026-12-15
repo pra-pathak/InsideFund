@@ -101,6 +101,40 @@
 - **What went wrong & how it was caught:**
   - No defects occurred in Phase 7 documentation generation or secret scanning; every metric quoted in `MEMO.md` was verified against fresh Python calculation runs prior to writing.
 
+## Feature Extension — What-If Exclusion, Stress Test, and Stock Search
+- **What was asked:**
+  - Add three pure-Python features without changing existing formulas: (1) What-if fund exclusion recomputing weights, overlap, top-10 concentration, effective stocks, and sector mix before vs after (with forecast/advice disclaimer); (2) Stock or sector stress test showing estimated rupee impact assuming nothing else moves; and (3) Stock search showing rupee exposure, % of portfolio, and holding funds. Keep logic in pure functions with hand-checkable tests, run all tests, and stop.
+- **What was built:**
+  - `src/scenarios.py` (no Streamlit imports): `compute_what_if_exclusion`, `compute_stress_test`, and `search_stock_exposure`, reusing `compute_exposure_breakdown`, `compute_overlap_matrix`, and `rank_similar_pairs` without altering any PRD formula.
+  - `tests/test_scenarios.py`: 3 hand-checkable unit tests covering fund exclusion re-normalization (`50/50 -> 100/0` and `40/40/20 -> 66.7/33.3`), stock and sector rupee shock impact + validation bounds, and multi-fund stock lookup (`Alpha Tech` and multi-match `Bank`).
+  - `app.py`: Added `"What-If & Stress"` page (`1. What-If: Exclude Funds`, `2. Stress Test (Stock / Sector)`, `3. Stock Search`) and embedded the shared stock lookup panel directly on the `Exposure` page.
+- **What went wrong & how it was caught:**
+  - No failures occurred during implementation or test execution; all 34 tests compiled and passed on the first full run.
+
+## Feature Extension — Interactive Fact-Grounded Portfolio Q&A Chat Panel
+- **What was asked:**
+  - Add an interactive Q&A chat panel where users can ask questions about their portfolio while staying strictly grounded in computed data with zero invented numbers.
+- **What was built:**
+  - `src/chat.py` (no Streamlit imports): Deterministic `resolve_question_context` (matching funds, stocks/ISINs, equity sectors, pairwise overlaps, what-if fund exclusions, and stress shocks directly against computed portfolio outputs), rule-based answer builder (`_build_deterministic_answer`), strict numeric & buy/sell-advice verifier (`verify_chat_response`), and `answer_portfolio_question` integrating `google-genai` (`gemini-2.5-flash`) with deterministic fallback.
+  - `tests/test_chat.py`: 3 unit tests covering offline deterministic answers (stock exposure, sector stress test, fund exclusion, pairwise overlap), invented-number (`99.99%`) + buy/sell-advice rejection with fallback, and verified Gemini responses.
+  - `app.py`: Added the `Portfolio Q&A` page with sample-question buttons, chat history, verified source badge, expandable computed context JSON, and `st.chat_input`.
+- **What went wrong & how it was caught:**
+  - Initial `tests/test_chat.py` run surfaced two bugs in `src/chat.py`: (1) substring matching on short `fund_id` `"A"` falsely matched `"what"` in `"What if I exclude Fund Beta?"` (fixed with `\b...\b` word boundaries); and (2) `verify_chat_response` allowed `99.99` when `100.0` existed because tolerance was `0.011` (`|99.99 - 100.0| = 0.01 <= 0.011`) (tightened tolerance to `1e-4` since `extract_allowed_numbers` pre-populates 0/1/2 decimal roundings). Also verified `TypeError: build_facts_json() got an unexpected keyword argument 'fund_benchmarks'` in the user's screenshot was caused by a long-running Streamlit process holding pre-Phase-6 `src.insights` in `sys.modules` while hot-reloading `app.py`.
+
+## Performance Optimization & Live Gemini Key Configuration
+- **What was asked:**
+  - Investigate slow Streamlit reloads/page switches, explain how to configure `GEMINI_API_KEY`, and add the user-provided key locally.
+- **What was built / fixed:**
+  - Profiled page execution (`10.300s` total uncached) and identified `evaluate_portfolio_cashflows` (`6.897s` from 720 repeated DataFrame sorts inside `simulate_fund_cashflows`), uncached `compute_exposure_breakdown` (`1.690s`), and uncached `build_sip_transactions` (`0.415s`) running on every page switch.
+  - Optimized `simulate_fund_cashflows` in `src/cashflows.py` with once-per-fund `DatetimeIndex.searchsorted` lookups (`6.897s` -> `0.378s` with identical outputs), added `@st.cache_data` wrappers in `app.py` (`get_cached_sip_portfolio`, `get_cached_csv_portfolio`, `get_cached_exposure_breakdown`), underscored unhashed DataFrames/dicts on cache keys, and deferred `overlap_matrix`/`perf_by_fund` to pages that use them.
+  - Saved `GEMINI_API_KEY` locally into gitignored `.streamlit/secrets.toml` (never committed).
+- **What went wrong & how it was caught:**
+  - Testing the live API key against `gemini-2.5-flash` returned `404 NOT_FOUND` stating new users must use `gemini-3.5-flash-lite`; updated `config/funds.yaml`, `app.py`, `src/insights.py`, `src/chat.py`, `README.md`, and `MEMO.md` to `gemini-3.5-flash-lite` and verified live grounded Q&A (`source: gemini | reason: verified`) plus transient `503` template fallback on insights.
+  - Added transient retry and fallback model rotation (`call_gemini_with_model_fallback`: `gemini-3.5-flash-lite` -> `gemini-3.5-flash` -> `gemini-3.7-flash`) shared by Insights and Q&A, prevented poisoning `_ai_insights_cache` on temporary `503` errors, added an automatic stale-module `importlib.reload` guard in `app.py`, and implemented `compute_portfolio_value_on_date` (`src/scenarios.py`, `src/chat.py`) so historical date valuation questions (e.g. `2025-11-12`) compute from exact ledgers and pass date-token verification (catching and fixing standalone-year stripping order via `test_chat_answers_historical_date_valuation`, 39 total tests passing).
+
+
+
+
 
 
 

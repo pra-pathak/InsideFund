@@ -218,6 +218,43 @@ def _lookup_price_on_or_before(
     return matched_date, float(on_or_before[price_col].iloc[-1])
 
 
+def _prepare_sorted_price_series(
+    price_df: pd.DataFrame,
+    price_col: str,
+) -> tuple[pd.DatetimeIndex, np.ndarray]:
+    """Pre-sort normalized dates and float prices once per fund for O(log N) lookups."""
+    ordered = price_df.sort_values("date", kind="mergesort").reset_index(drop=True)
+    dates = pd.DatetimeIndex(pd.to_datetime(ordered["date"]).dt.normalize())
+    prices = ordered[price_col].to_numpy(dtype=float)
+    return dates, prices
+
+
+def _lookup_sorted_on_or_after(
+    dates: pd.DatetimeIndex,
+    prices: np.ndarray,
+    target_date: pd.Timestamp,
+    label: str,
+) -> tuple[pd.Timestamp, float]:
+    """Binary-search exact date price, or next available trading date on/after target_date."""
+    idx = int(dates.searchsorted(target_date, side="left"))
+    if idx >= len(dates):
+        raise ValueError(f"{label}: no price available on or after {target_date.strftime('%Y-%m-%d')}")
+    return pd.Timestamp(dates[idx]).normalize(), float(prices[idx])
+
+
+def _lookup_sorted_on_or_before(
+    dates: pd.DatetimeIndex,
+    prices: np.ndarray,
+    target_date: pd.Timestamp,
+    label: str,
+) -> tuple[pd.Timestamp, float]:
+    """Binary-search exact date price, or latest available price on/before target_date."""
+    idx = int(dates.searchsorted(target_date, side="right")) - 1
+    if idx < 0:
+        raise ValueError(f"{label}: no price available on or before {target_date.strftime('%Y-%m-%d')}")
+    return pd.Timestamp(dates[idx]).normalize(), float(prices[idx])
+
+
 def simulate_fund_cashflows(
     fund_id: str,
     txns_df: pd.DataFrame,
@@ -229,11 +266,14 @@ def simulate_fund_cashflows(
     val_dt = pd.Timestamp(valuation_date).normalize()
     fund_txns = txns_df[txns_df["fund_id"] == fund_id].sort_values("date")
 
-    nav_end_dt, nav_end = _lookup_price_on_or_before(
-        fund_nav_df, "nav", val_dt, f"Fund {fund_id}"
+    nav_dates, nav_prices = _prepare_sorted_price_series(fund_nav_df, "nav")
+    tri_dates, tri_prices = _prepare_sorted_price_series(bench_tri_df, "tri")
+
+    nav_end_dt, nav_end = _lookup_sorted_on_or_before(
+        nav_dates, nav_prices, val_dt, f"Fund {fund_id}"
     )
-    tri_end_dt, tri_end = _lookup_price_on_or_before(
-        bench_tri_df, "tri", val_dt, f"Benchmark for {fund_id}"
+    tri_end_dt, tri_end = _lookup_sorted_on_or_before(
+        tri_dates, tri_prices, val_dt, f"Benchmark for {fund_id}"
     )
 
     units = 0.0
@@ -243,26 +283,28 @@ def simulate_fund_cashflows(
     ledger_rows: list[dict[str, Any]] = []
     bench_cf_rows: list[tuple[pd.Timestamp, float]] = []
 
-    for _, row in fund_txns.iterrows():
-        req_date = pd.Timestamp(row["date"]).normalize()
-        if req_date > val_dt:
+    req_dates = pd.to_datetime(fund_txns["date"]).dt.normalize().tolist()
+    amounts = fund_txns["amount"].astype(float).tolist()
+    txn_types = fund_txns["type"].astype(str).str.lower().tolist()
+
+    for req_date, amt, txn_type in zip(req_dates, amounts, txn_types):
+        req_ts = pd.Timestamp(req_date)
+        if req_ts > val_dt:
             raise ValueError(
-                f"Fund {fund_id}: transaction date {req_date.strftime('%Y-%m-%d')} "
+                f"Fund {fund_id}: transaction date {req_ts.strftime('%Y-%m-%d')} "
                 f"is after valuation date {val_dt.strftime('%Y-%m-%d')}"
             )
-        amt = float(row["amount"])
-        txn_type = str(row["type"]).lower()
 
-        trade_dt, nav = _lookup_price_on_or_after(
-            fund_nav_df, "nav", req_date, f"Fund {fund_id}"
+        trade_dt, nav = _lookup_sorted_on_or_after(
+            nav_dates, nav_prices, req_ts, f"Fund {fund_id}"
         )
         if trade_dt > val_dt:
             raise ValueError(
                 f"Fund {fund_id}: matched trade date {trade_dt.strftime('%Y-%m-%d')} "
                 f"exceeds valuation date {val_dt.strftime('%Y-%m-%d')}"
             )
-        _, tri = _lookup_price_on_or_after(
-            bench_tri_df, "tri", trade_dt, f"Benchmark for {fund_id}"
+        _, tri = _lookup_sorted_on_or_after(
+            tri_dates, tri_prices, trade_dt, f"Benchmark for {fund_id}"
         )
 
         delta_units = amt / nav
@@ -288,7 +330,7 @@ def simulate_fund_cashflows(
         ledger_rows.append(
             {
                 "fund_id": fund_id,
-                "requested_date": req_date,
+                "requested_date": req_ts,
                 "date": trade_dt,
                 "type": txn_type,
                 "amount": amt,
